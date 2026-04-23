@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/twentyfourvideo.py
+# hypothesis_version: 6.131.9
+
+[1275937857, './/video', '1044982', '20100607', '24video', 'Downloading init XML', 'SUPERTELO', 'adult', 'age_limit', 'comment count', 'comment_count', 'description', 'dislike_count', 'duration', 'ext', 'formats', 'host', 'id', 'info_dict', 'like_count', 'md5', 'mp4', 'only_matching', 'ratingMinus', 'ratingPlus', 'thumbnail', 'timestamp', 'title', 'true', 'upload date', 'upload_date', 'uploader', 'url', 'video', 'video URL', 'view count', 'view_count']

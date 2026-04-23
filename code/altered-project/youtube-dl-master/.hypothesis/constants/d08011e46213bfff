@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\polskieradio.py
+# hypothesis_version: 6.131.9
+
+[2364, 1456594200, '1540576', '1587943', '1635803', '20160227', '214', '4143', '4807', '5102', 'Downloading page %s', 'HISTORIA ŻYWA', 'Kierunek Kraków', 'Muzyka', 'audio', 'content', 'desc', 'description', 'duration', 'ext', 'file', 'href', 'http:', 'id', 'info_dict', 'length', 'md5', 'mp3', 'none', 'only_matching', 'playlist', 'playlist_mincount', 'provider', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'vcodec']

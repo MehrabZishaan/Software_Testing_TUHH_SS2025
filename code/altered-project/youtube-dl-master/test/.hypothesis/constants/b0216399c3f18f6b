@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\platzi.py
+# hypothesis_version: 6.135.16
+
+[360, 420, '%sError', '12074', '1311', '13430', '1367', 'Background', 'Codestream Course', 'Curso de Next.js', 'Logging in', 'Referer', 'Unable to log in', 'Unable to login: %s', '_type', 'chapter', 'chapter_id', 'chapter_number', 'client data', 'concepts', 'content', 'course', 'dash', 'data', 'description', 'duration', 'email', 'error', 'ext', 'formats', 'hls', 'id', 'ie_key', 'info_dict', 'initialProps', 'initialState', 'login', 'm3u8_native', 'material', 'material_type', 'materials', 'md5', 'mp4', 'name', 'nonFields', 'params', 'password', 'platzi', 'platzi.com/login', 'playlist_count', 'skip', 'skip_download', 'title', 'url', 'url_transparent', 'utf-8', 'video', 'videos']

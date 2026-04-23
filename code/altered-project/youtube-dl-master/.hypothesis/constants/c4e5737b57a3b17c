@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\ninenow.py
+# hypothesis_version: 6.131.9
+
+[1000, 1468421266, '%sCache', '16801', '20160713', '4460760524001', '9now.com.au', 'AU', 'BrightcoveNew', '_type', 'brightcoveId', 'clip', 'current%sKey', 'description', 'drm', 'duration', 'episode', 'ext', 'geo_countries', 'id', 'ie_key', 'image', 'info_dict', 'md5', 'mp4', 'name', 'only_matching', 'page data', 'ref:', 'referenceId', 'sizes', 'skip', 'thumbnails', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'url_transparent', 'video', 'width', '{}']

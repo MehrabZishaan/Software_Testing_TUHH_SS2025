@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\clipchamp.py
+# hypothesis_version: 6.135.16
+
+[1680805580, '20230406', 'Alexander Schwartz', 'Untitled video', 'bestvideo', 'cf_stream', 'created_at', 'creator', 'dash', 'download_url', 'ext', 'first_name', 'format', 'formats', 'gRXZ4ZhdDaU', 'hls', 'id', 'info_dict', 'last_name', 'm3u8', 'mp4', 'mpd', 'pageProps', 'params', 'parentOrigin', 'project', 'project_name', 'props', 're:^https?://.+\\.jpg', 'sd', 'skip_download', 'storage_location', 'subdomain', 'thumbnail', 'thumbnail_url', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'video']

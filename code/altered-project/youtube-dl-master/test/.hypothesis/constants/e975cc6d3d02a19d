@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\nhl.py
+# hypothesis_version: 6.135.16
+
+[1454544904, 1461288600, 1467242866, '-%dp', '20160204', '20160422', '20160629', '40784403', '43663503', '44315003', '_(\\d+)[kK]', 'bitrate', 'cuts', 'date', 'description', 'duration', 'ext', 'format_id', 'formats', 'height', 'hls', 'http', 'id', 'image', 'info_dict', 'item/', 'm3u8', 'm3u8_native', 'md5', 'media', 'mlb', 'mp4', 'name', 'nhl.bamcontent.com', 'nhl.com', 'only_matching', 'playbacks', 'src', 'tbr', 'thumbnails', 'timestamp', 'title', 'type', 'upload_date', 'url', 'video', 'videos', 'width']

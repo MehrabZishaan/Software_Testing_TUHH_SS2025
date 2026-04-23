@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\dispeak.py
+# hypothesis_version: 6.135.16
+
+['%s video', '-(\\d+)\\.mp4', './%sVideo', './MBRVideos/MBRVideo', './akamaiHost', './audios/audio', './mp4video', '.flv', '840376_BQRC', 'abr', 'bitrate', 'code', 'creator', 'duration', 'endTime', 'ext', 'flv', 'format_id', 'format_note', 'formats', 'http://%s/', 'httpHost', 'id', 'info_dict', 'md5', 'metadata', 'mp4', 'mp4\\:(?P<path>.*)', 'none', 'only_matching', 'path', 'play_path', 'preference', 'quality', 'root', 'slide', 'slides', 'speaker', 'streamName', 'tbr', 'title', 'url', 'vbr', 'vcodec']

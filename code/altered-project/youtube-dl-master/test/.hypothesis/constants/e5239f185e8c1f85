@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\vyborymos.py
+# hypothesis_version: 6.135.16
+
+['%s, %s', '13636', 'address', 'camera%d-host%d', 'description', 'ext', 'format_id', 'format_note', 'formats', 'id', 'info_dict', 'is_live', 'mp4', 'name', 'only_matching', 'params', 'skip_download', 'title', 'url']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/huffpost.py
+# hypothesis_version: 6.131.9
+
+[1549, '.', '.*-([0-9]+x[0-9]+)\\.', '/', '20140124', '5min:%s', '?hdcore=2.9.5', 'Huffington Post', 'audio/', 'data', 'description', 'duration', 'expected_warnings', 'ext', 'f4m', 'fivemin_id', 'format', 'format_id', 'formats', 'hds', 'hls', 'id', 'images', 'info_dict', 'live', 'live_again', 'm3u8', 'md5', 'mp4', 'none', 'params', 'resolution', 'running_time', 'schedule', 'skip_download', 'sources', 'starts_at', 'thumbnails', 'title', 'upload_date', 'url', 'vcodec']

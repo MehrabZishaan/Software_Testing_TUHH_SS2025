@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\arkena.py
+# hypothesis_version: 6.135.16
+
+[1429.162667, 1000, 1608285912, '20201218', 'Invalid URL', 'accountId', 'account_id', 'acodec', 'application/dash+xml', 'application/hds+xml', 'application/smil+xml', 'asr', 'asset', 'audios', 'bitrate', 'codec', 'count:3', 'created', 'description', 'duration', 'en', 'ext', 'fields', 'filesize', 'format_id', 'formats', 'hds', 'height', 'hls', 'href', 'id', 'image', 'index', 'info_dict', 'language', 'links', 'm3u8_native', 'md5', 'mediaId', 'metadata', 'mimeType', 'mp4', 'mss', 'only_matching', 'renditions', 'resources', 'sampleRate', 'size', 'subtitle', 'subtitles', 'sv', 'tags', 'tbr', 'thumbnails', 'timestamp', 'title', 'type', 'upload_date', 'url', 'vcodec', 'video', 'videos', 'width']

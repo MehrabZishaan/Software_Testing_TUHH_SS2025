@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\hbo.py
+# hypothesis_version: 6.131.9
+
+[224, 360, 400, 432, 640, 720, 768, 1280, '%s - %s', '-%dp', '-(\\d+)k/', './/path', '.tar', '/base_index.m3u8', '/base_index_w8.m3u8', '/manifest.mpd', '1920', '22113301', '640', 'app', 'captionUrl', 'dash', 'data-state="({.+?})"', 'duration', 'duration/tv14', 'en', 'episode', 'expected_warnings', 'ext', 'flv', 'format_id', 'formats', 'hbo', 'height', 'high3g', 'highwifi', 'hls', 'http', 'http%s', 'http-%s', 'id', 'info_dict', 'locationUrl', 'm3u8_native', 'md5', 'med3g', 'medwifi', 'mp4', 'none', 'path', 'play_path', 'playpath', 'pro5', 'pro6', 'pro7', 'program', 'rtmp', 'series', 'size', 'sources', 'state', 'subtitles', 'tarball', 'tbr', 'thumbnails', 'title', 'titleCardSizes', 'ttml', 'url', 'vcodec', 'video', 'videos', 'width']

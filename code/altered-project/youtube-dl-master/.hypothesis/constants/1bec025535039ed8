@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\awaan.py
+# hypothesis_version: 6.131.9
+
+[2041, 1227504126, 1420588800, '17375', '20081124', '20150107', '6', '71', '7910', 'AWAANSeason', 'AWAANVideo', 'Content-Type', 'DENY', 'MangomoloLive', 'MangomoloVideo', 'Origin', 'Q0M=', '_type', 'awaan:live', 'awaan:season', 'awaan:video', 'channelid', 'countries', 'create_time', 'default_season', 'description', 'description_ar', 'description_en', 'duration', 'ext', 'filter', 'http://awaan.ae', 'id', 'ie_key', 'img', 'info_dict', 'is_live', 'md5', 'mp4', 'only_matching', 'params', 'playlist_mincount', 'season', 'seasons', 'show_id', 'signature', 'skip_download', 'thumbnail', 'timestamp', 'title', 'title_ar', 'title_en', 'upload_date', 'uploader_id', 'url', 'url_transparent', 'user_id', 'videos']

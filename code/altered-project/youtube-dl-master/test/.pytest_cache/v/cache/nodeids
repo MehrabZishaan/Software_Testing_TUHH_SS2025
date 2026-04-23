@@ -1,0 +1,6 @@
+[
+  "test_logic_real_extract_task4_partB_improved.py::TestRealExtractLogic::test_jwplayer_path",
+  "test_logic_real_extract_task4_partB_improved.py::TestRealExtractLogic::test_no_video_id_in_info",
+  "test_logic_real_extract_task4_partB_improved.py::TestRealExtractLogic::test_provider_not_matched",
+  "test_logic_real_extract_task4_partB_improved.py::TestRealExtractLogic::test_youtube_path"
+]

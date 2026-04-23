@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\mychannels.py
+# hypothesis_version: 6.135.16
+
+['/id/([a-zA-Z0-9]+)', 'Miss Holland', '_type', 'channel', 'description', 'ext', 'id', 'image', 'info_dict', 'md5', 'minoto id', 'minoto-id', 'minoto:%s', 'mp4', 'thumbnail', 'title', 'uploader', 'url', 'url_transparent', 'video data', 'video-src', 'wUUDZZep6vQD']

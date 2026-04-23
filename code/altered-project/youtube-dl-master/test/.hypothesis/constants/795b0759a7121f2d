@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\abcnews.py
+# hypothesis_version: 6.135.16
+
+[180, 1380454200, 1462442280, '1', '20130929', '20160505', '20411932', '38897857', '51286501', 'AbcNewsVideo', '_type', 'abcnews', 'abcnews:video', 'add_ie', 'articleContents', 'attrs', 'content', 'data', 'description', 'display_id', 'duration', 'everscroll', 'ext', 'featuredVideo', 'feed', 'headline', 'id', 'ie_key', 'iframe', 'images', 'imgDefault', 'imgSrc', 'info_dict', 'inlines', 'mp4', 'name', 'only_matching', 'page', 'params', 'playlist_count', 'playlist_items', 'skip_download', 'src', 'story', 'subHead', 'thumbnail', 'timestamp', 'title', 'type', 'uploadDate', 'upload_date', 'url', 'video']

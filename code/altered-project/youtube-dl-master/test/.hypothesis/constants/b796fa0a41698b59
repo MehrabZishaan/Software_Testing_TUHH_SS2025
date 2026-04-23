@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\cpac.py
+# hypothesis_version: 6.135.16
+
+[1644901200, '%d', '/emission?', '/l-episode?', '/program?', '/rechercher?', '20220215', '50', '=', 'Headline Politics', 'bestvideo', 'category', 'category_%s_t', 'cpac', 'cpac:playlist', 'description', 'description_%s_t', 'details', 'en', 'ext', 'format', 'formats', 'fr', 'hls', 'hls_prefer_native', 'hudson', 'id', 'id=6', 'image_%s_s', 'info_dict', 'is_live', 'item', 'itemList', 'key=hudson', 'language', 'language_preference', 'live', 'liveDateTime', 'md5', 'mp4', 'only_matching', 'page', 'params', 'playlist_count', 'program', 'programId=50', 'search', 'searchResult', 'thumbnail', 'timestamp', 'title', 'title_%s_t', 'totalPages', 'type', 'upload_date', 'url', 'url_%s_s', 'videoUrl']

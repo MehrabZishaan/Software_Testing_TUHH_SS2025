@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\streamable.py
+# hypothesis_version: 6.135.16
+
+[61.516, 1454964157.35115, 1000, 1426115495, '20150311', '20160208', 'bitrate', 'date_added', 'description', 'dnd1', 'duration', 'ext', 'files', 'filesize', 'format_id', 'formats', 'fps', 'framerate', 'height', 'id', 'info_dict', 'md5', 'moo', 'mp4', 'only_matching', 'owner', 'plays', 're:https?://.*\\.jpg$', 'reddit_title', 'size', 'src', 'status', 'teabaker', 'thumbnail', 'thumbnail_url', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'user_name', 'vbr', 'view_count', 'width']

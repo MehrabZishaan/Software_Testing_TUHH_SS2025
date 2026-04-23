@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\pornhd.py
+# hypothesis_version: 6.135.16
+
+['%s said: %s', '(\\d+) views\\s*<', '(\\d+)</span>\\s*likes', '1962', '9864', '^(\\d+)[pP]', 'age_limit', 'description', 'display_id', 'error message', 'ext', 'format_id', 'formats', 'height', 'id', 'info_dict', 'like count', 'like_count', 'md5', 'mp4', 're:^https?://.*\\.jpg', 'skip', 'sources', 'thumbnail', 'title', 'url', 'value', 'view count', 'view_count', '{}']

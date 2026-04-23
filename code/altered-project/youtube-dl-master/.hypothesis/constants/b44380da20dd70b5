@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/syfy.py
+# hypothesis_version: 6.131.9
+
+[1484345640, '20170113', '2968097', 'NBCU-MPAT', 'TV-14', 'ThePlatform', '_type', 'add_ie', 'auth', 'description', 'display_id', 'drupal settings', 'entitlement', 'episodeTitle', 'ext', 'force_smil_url', 'id', 'ie_key', 'info_dict', 'm3u', 'manifest', 'mbr', 'mp4', 'mpxGUID', 'mpxRating', 'params', 'releaseURL', 'skip_download', 'syfy', 'syfy_mpx', 'timestamp', 'title', 'true', 'upload_date', 'uploader', 'url', 'url_transparent']

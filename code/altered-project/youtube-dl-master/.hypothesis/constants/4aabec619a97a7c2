@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/wakanim.py
+# hypothesis_version: 6.131.9
+
+['2997', 'Episode 02', 'bestvideo', 'cbcs-aapl', 'cenc', 'description', 'encryption', 'episode', 'episode_number', 'ext', 'format', 'formats', 'hls', 'id', 'info_dict', 'm3u8 url', 'm3u8_native', 'mp4', 'only_matching', 'params', 'season_number', 'series', 'skip_download', 'title', 'url']

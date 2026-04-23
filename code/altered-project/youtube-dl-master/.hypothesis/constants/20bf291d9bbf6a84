@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\seznamzpravy.py
+# hypothesis_version: 6.131.9
+
+[241, 1000, '/', '170889', '185688', '35990', '38489', 'Location', 'Svět bez obalu', 'Výzva', 'bandwidth', 'codec', 'contentId', 'dash', 'data', 'description', 'duration', 'ext', 'format_id', 'formats', 'height', 'hls', 'http-%s', 'id', 'info_dict', 'mp4', 'params', 'playlist_count', 'pls', 'poster', 'resolution', 'series', 'skip_download', 'spl2,2,VOD', 'src', 'tbr', 'thumbnail', 'title', 'url', 'width']

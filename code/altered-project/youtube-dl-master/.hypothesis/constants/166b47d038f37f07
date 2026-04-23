@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/teachertube.py
+# hypothesis_version: 6.131.9
+
+[179, ' - TeacherTube', '%s said: %s', '339997', '8805', 'PER ASPERA AD ASTRA', 'TeacherTube', 'description', 'error', 'ext', 'flv', 'formats', 'id', 'info_dict', 'md5', 'mp3', 'mp4', 'only_matching', 'playlist_mincount', 'quality', 'rbhagwati2', 'teachertube', 'thumbnail', 'title', 'url', 'user']

@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\azmedien.py
+# hypothesis_version: 6.131.9
+
+[1538328802, '.', '1719221', '1_anruz3wy', '20180930', 'AZ Medien videos', 'NewsArticle:', 'TVOnline', 'context', 'contextId', 'data', 'ext', 'id', 'info_dict', 'kaltura', 'kaltura:%s:%s', 'kalturaId', 'mainAsset', 'mp4', 'only_matching', 'params', 'skip_download', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'variables', 'video']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\sunporno.py
+# hypothesis_version: 6.135.16
+
+[302, '(\\d+)</b> Comments?', '807778', 'age_limit', 'comment count', 'comment_count', 'description', 'duration', 'ext', 'flv', 'format_id', 'formats', 'id', 'info_dict', 'md5', 'mp4', 'only_matching', 'poster="([^"]+)"', 'quality', 'thumbnail', 'title', 'url', 'view count', 'view_count']

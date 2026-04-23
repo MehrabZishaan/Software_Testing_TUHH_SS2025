@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\byutv.py
+# hypothesis_version: 6.131.9
+
+[1486.486, 11645, 'Ooyala', 'Season 5 Episode 5', '_type', 'add_ie', 'byutv', 'channel', 'contentid', 'dash', 'description', 'display_id', 'duration', 'ext', 'format_id', 'formats', 'hls', 'id', 'ie_key', 'imageThumbnail', 'info_dict', 'length', 'm3u8', 'm3u8_native', 'mp4', 'mpd', 'only_matching', 'ooyala:%s', 'ooyalaVOD', 'params', 'providerId', 're:^https?://.*', 'skip_download', 'thumbnail', 'title', 'url', 'url_transparent', 'videoUrl', 'web$US', 'x-byutv-context', 'x-byutv-platformkey', 'xsaaw9c7y5']

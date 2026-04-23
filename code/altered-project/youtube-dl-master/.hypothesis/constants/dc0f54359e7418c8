@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/aliexpress.py
+# hypothesis_version: 6.131.9
+
+[1000, 1500717600, '20170722', '2800002704436634', 'CASIMA7.22', 'coverUrl', 'ext', 'followBar', 'formats', 'hls', 'id', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'name', 're:https?://.*\\.jpg', 'replyStreamUrl', 'runParams', 'startTimeLong', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'url']

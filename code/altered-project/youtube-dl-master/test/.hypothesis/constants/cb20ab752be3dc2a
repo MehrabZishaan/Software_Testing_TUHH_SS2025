@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\cbs.py
+# hypothesis_version: 6.135.16
+
+[1000, 1495, 1385585425, 2198311517, './/item', './/param', '20131127', '3G', 'CBSI-NEW', 'ClosedCaptionURL', 'DASH_CENC', 'HLS', 'HLS_FPS', 'MPEG4,FLV', 'MPEG4,M3U', 'OnceURL', 'RTMP', 'StreamPack', 'WIFI', '_skip', 'assetType', 'assetTypes', 'cbs', 'contentId', 'description', 'duration', 'en', 'episodeNumber', 'episode_number', 'ext', 'formats', 'id', 'info_dict', 'mbr', 'mp4', 'name', 'only_matching', 'params', 'partner', 'previewImageURL', 'sMPTE-TTCCURL', 'seasonNumber', 'season_number', 'series', 'seriesTitle', 'skip_download', 'subtitles', 'thumbnail', 'timestamp', 'title', 'true', 'tt', 'ttml', 'upload_date', 'uploader', 'url', 'value', 'videoLength', 'videoTitle', 'vtt', 'webVTTCaptionURL']

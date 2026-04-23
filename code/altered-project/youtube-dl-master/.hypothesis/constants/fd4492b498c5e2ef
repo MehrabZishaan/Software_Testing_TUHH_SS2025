@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\atresplayer.py
+# hypothesis_version: 6.131.9
+
+[400, 403, 3413, 'Content-Type', 'Following Target URL', 'Logging in', 'application/dash+xml', 'atresplayer', 'bestvideo', 'channel', 'dash', 'descripcion', 'description', 'display_id', 'duration', 'episodeNumber', 'episode_number', 'error', 'error_description', 'ext', 'format', 'formats', 'heartbeat', 'hls', 'id', 'imgPoster', 'info_dict', 'login', 'm3u8_native', 'mp4', 'omniture', 'only_matching', 'params', 'password', 'required_registered', 'season', 'skip', 'sources', 'src', 'targetUrl', 'thumbnail', 'title', 'titulo', 'type', 'url', 'username']

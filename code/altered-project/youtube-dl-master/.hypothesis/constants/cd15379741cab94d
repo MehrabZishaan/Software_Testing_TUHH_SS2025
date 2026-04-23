@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\showroomlive.py
+# hypothesis_version: 6.131.9
+
+[100, '%s is offline', 'description', 'ext', 'flv', 'format_id', 'format_note', 'formats', 'hls', 'id', 'is_live', 'is_onlive', 'label', 'live_id', 'main_name', 'mp4', 'only_matching', 'page_url', 'performer_name', 'play_path', 'player_url', 'quality', 'room_id', 'room_name', 'rtmp', 'rtmp_live', 'stream_name', 'streaming_url_list', 'timestamp', 'title', 'type', 'uploader', 'uploader_id', 'url', 'view_count', 'view_num']

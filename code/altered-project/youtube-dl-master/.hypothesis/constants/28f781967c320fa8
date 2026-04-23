@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/atvat.py
+# hypothesis_version: 6.131.9
+
+['1698447', '_type', 'config', 'delivery', 'duration', 'entries', 'ext', 'format_id', 'formats', 'hls', 'id', 'info_dict', 'initial_video', 'is_live', 'is_livestream', 'json', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'multi_video', 'only_matching', 'parts', 'player data', 'preview_image_url', 'sources', 'src', 'thumbnail', 'title', 'url']

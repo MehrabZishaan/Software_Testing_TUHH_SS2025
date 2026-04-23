@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\wsj.py
+# hypothesis_version: 6.135.16
+
+[',', '-%d', '20150202', '20170221', 'Wall Street Journal', 'author', 'bitrate', 'categories', 'count', 'creator', 'description', 'duration', 'editor', 'ext', 'fields', 'format_id', 'formats', 'fps', 'guid', 'hds', 'height', 'hls', 'http', 'id', 'info_dict', 'items', 'jdesai', 'keywords', 'm3u8_native', 'md5', 'mp4', 'name', 'only_matching', 'query', 'ralcaraz', 'tbr', 'thumbnailList', 'thumbnails', 'title', 'titletag', 'type', 'upload_date', 'uploader_id', 'url', 'video id', 'videoMP4List', 'videoURL', 'width', 'wsj:%s']

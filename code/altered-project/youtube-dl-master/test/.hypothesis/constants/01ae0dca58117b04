@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\photobucket.py
+# hypothesis_version: 6.135.16
+
+[1367669341, '20130504', 'creationDate', 'ext', 'file=(.+\\.mp4)', 'html', 'id', 'info json', 'info_dict', 'linkcodes', 'md5', 'mp4', 'rachaneronas', 'thumbUrl', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'username', 'zpsc0c3b9fa']

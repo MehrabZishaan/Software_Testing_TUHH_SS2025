@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\infoq.py
+# hypothesis_version: 6.131.9
+
+['/cn/', '<title>(.*?)</title>', 'Key-Pair-Id', 'OpenStack持续交付之路', 'Policy', 'Referer', 'Signature', 'Simple Made Easy', 'Simple-Made-Easy', 'bestaudio', 'description', 'encoded id', 'ext', 'filename', 'flv', 'format', 'format_id', 'formats', 'http_audio', 'http_headers', 'http_video', 'id', 'info_dict', 'key-pair-id', 'md5', 'mp3', 'mp3Form', 'mp4', 'mp4:', 'none', 'only_matching', 'params', 'play_path', 'policy', 'rtmp_video', 'signature', 'title', 'url', 'utf-8', 'vcodec', 'video URL']

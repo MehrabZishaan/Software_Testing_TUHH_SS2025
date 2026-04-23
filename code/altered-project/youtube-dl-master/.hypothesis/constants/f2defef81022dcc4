@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/cartoonnetwork.py
+# hypothesis_version: 6.131.9
+
+[' number', '(?:episodeName|name)', 'CartoonNetwork', 'How to Draw Upgrade', 'Number', '[0-9a-f]{40}', '[^"]+', '\\d+', '_number', 'auth type', 'authType', 'auth_required', 'cartoonnetwork', 'description', 'display_id', 'episode', 'episodeTitle', 'ext', 'id', 'info_dict', 'media id', 'mediaId', 'mp4', 'networkId', 'params', 'partOfSeries', 'propertyName', 'season', 'series', 'showName', 'site_name', 'skip_download', 'title', 'unauth', 'url']

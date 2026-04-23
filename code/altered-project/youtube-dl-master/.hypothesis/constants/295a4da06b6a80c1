@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/deezer.py
+# hypothesis_version: 6.131.9
+
+[-100, '%s - %s', ', ', '1', '176747451', 'ARTISTS', 'ART_ID', 'ART_NAME', 'Anonymous', 'Best!', 'DATA', 'DURATION', 'Deezer said: %s', 'EXPLICIT_LYRICS', 'MD5_ORIGIN', 'MEDIA_VERSION', 'PARENT_USERNAME', 'SNG_ID', 'SNG_TITLE', 'SONGS', 'TITLE', '_type', 'age_limit', 'data', 'data JSON', 'duration', 'entries', 'ext', 'format_id', 'formats', 'geoblocking message', 'id', 'info_dict', 'mp3', 'playlist', 'playlist thumbnail', 'playlist_count', 'preference', 'preview', 'preview URL pattern', 'skip', 'test', 'thumbnail', 'title', 'uploader', 'uploader_id', 'url', '{0}', '{1}', '{2}']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/roosterteeth.py
+# hypothesis_version: 6.131.9
+
+[401, 403, '/videos', '9156', ': ', 'Logging in', 'Unable to login', 'access', 'attributes', 'caption', 'channel_id', 'client_id', 'data', 'description', 'display_id', 'display_title', 'duration', 'episode', 'episode_id', 'episode_image', 'episode_number', 'error', 'error_description', 'ext', 'extra_info', 'formats', 'grant_type', 'hls', 'id', 'images', 'included', 'info_dict', 'large', 'length', 'm3u8_native', 'md5', 'medium', 'mp4', 'number', 'only_matching', 'password', 'roosterteeth', 'rt_access_token', 'season_id', 'season_number', 'series', 'show_title', 'small', 'thumb', 'thumbnail', 'thumbnails', 'title', 'type', 'url', 'username', 'uuid']

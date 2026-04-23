@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\picarto.py
+# hypothesis_version: 6.131.9
+
+['.js', '/stream/json_', 'Setz', 'Stream is offline', 'adult', 'age_limit', 'channel', 'channel_id', 'channel_url', 'data', 'ext', 'formats', 'getLoadBalancerUrl', 'hls', 'html5/video/mp4', 'id', 'info_dict', 'is_live', 'm3u8_native', 'md5', 'mp4', 'online', 'only_matching', 'query', 're:^https?://.*\\.jpg', 'skip', 'source', 'stream_name', 'thumbnail', 'timestamp', 'title', 'type', 'url', 'vod', 'vodThumb']

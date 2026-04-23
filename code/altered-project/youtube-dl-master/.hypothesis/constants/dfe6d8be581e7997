@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/cwtv.py
+# hypothesis_version: 6.131.9
+
+[1263, 2665, 1444107300, 1449122100, '20151006', '20151203', '4', 'Arrow', 'CWTV', 'Jeff Davis 4', 'Legends of Yesterday', 'ThePlatform', '_type', 'age_limit', 'description', 'description_long', 'duration', 'duration_secs', 'episode', 'episode_number', 'ext', 'force_smil_url', 'id', 'ie_key', 'info_dict', 'mp4', 'mpx_url', 'msg', 'ok', 'only_matching', 'params', 'rating', 'result', 'season', 'season_number', 'series', 'series_name', 'skip', 'skip_download', 'start_time', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'url_transparent', 'video']

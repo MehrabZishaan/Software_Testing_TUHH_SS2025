@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\eitb.py
+# hypothesis_version: 6.135.16
+
+[3996.76, 1000, 1381789200, '%s?hdcore=3.7.0', '%s?hdnts=%s', '-%d', '20131014', '4090227752001', 'BROADCST_DATE', 'ENCODING_RATE', 'FRAME_HEIGHT', 'FRAME_WIDTH', 'HDS_SURL', 'HLS_SURL', 'LENGTH', 'NAME_ES', 'NAME_EU', 'PMD_URL', 'RENDITIONS', 'Referer', 'SHORT_DESC_ES', 'SHORT_DESC_EU', 'STILL_URL', 'TAGS', 'THUMBNAIL_URL', 'desc_group', 'description', 'duration', 'eitb.tv', 'euskalsvod', 'euskalvod', 'ext', 'format_id', 'formats', 'hds', 'height', 'hls', 'http', 'id', 'info_dict', 'md5', 'mp4', 'name', 'tags', 'tbr', 'thumbnail', 'timestamp', 'title', 'token', 'upload_date', 'url', 'web_media', 'width']

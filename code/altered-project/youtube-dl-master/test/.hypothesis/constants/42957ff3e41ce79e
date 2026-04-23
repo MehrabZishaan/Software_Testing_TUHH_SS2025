@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\simplecast.py
+# hypothesis_version: 6.135.16
+
+[5343, 1580979475, '20200206', 'audio_file', 'audio_file_size', 'audio_file_url', 'channel url', 'channel_url', 'collection', 'description', 'display_id', 'duration', 'enclosure_url', 'episode', 'episode_id', 'episode_number', 'episode_url', 'episodes/%s', 'ext', 'filesize', 'href', 'id', 'image_url', 'info_dict', 'md5', 'mp3', 'number', 'only_matching', 'playlist_mincount', 'podcast', 'podcasts/%s/episodes', 'published_at', 'season', 'season id', 'season_id', 'season_number', 'series', 'simplecast', 'simplecast:episode', 'simplecast:podcast', 'site', 'size', 'slug', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'webpage_url']

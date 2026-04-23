@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/spreaker.py
+# hypothesis_version: 6.131.9
+
+[1063.42, 100, 118, 1000, 1502250336, '%s_url', '%ss', '%ss_count', '12534508', '20170809', '4652058', '9780658', 'MPEG Layer 3', 'SWM', 'author', 'author_id', 'comment_count', 'container', 'creator', 'description', 'display_id', 'download_url', 'duration', 'episode', 'episode id', 'episode_id', 'ext', 'extractor_key', 'format', 'format_id', 'fullname', 'id', 'image', 'image_medium', 'image_original', 'info_dict', 'last_page', 'length', 'like', 'like_count', 'max_per_page', 'message', 'mp3', 'only_matching', 'page', 'pager', 'permalink', 'play', 'playlist_mincount', 'published_at', 'response', 'results', 'series', 'show', 'show id', 'stats', 'thumbnails', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'view_count']

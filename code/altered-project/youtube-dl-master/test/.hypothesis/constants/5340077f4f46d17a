@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\safari.py
+# hypothesis_version: 6.135.16
+
+[400, 1437758058, '%s-%s', '%s/%s', '0_qbqx90ic', '1926081', '20150724', '29375172', '9780133392838', 'Accept', 'Completing login', 'Content-Type', 'Kaltura', 'Logging in', 'Referer', 'Unable to log in', 'Unable to login: %s', '_%s', 'application/json', 'chapters', 'course_id', 'credentials', 'email', 'ext', 'flashvars[ks]', 'groot_sessionid', 'id', 'info_dict', 'json', 'kaltura reference id', 'kaltura uiconf id', 'kaltura widget id', 'logged_in', 'md5', 'mp4', 'next', 'only_matching', 'orm-jwt', 'orm-rt', 'part', 'password', 'playlist_count', 'redirect_uri', 'reference_id', 'safari', 'safari:api', 'safari:course', 'session', 'skip', 'stork', 'timestamp', 'title', 'uiconf_id', 'upload_date', 'uploader_id', 'url', 'web_url', 'wid']

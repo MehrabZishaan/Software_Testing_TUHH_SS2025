@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/dvtv.py
+# hypothesis_version: 6.131.9
+
+[1103, 1484, 1418760010, 1418792400, 1494514200, 1549289591, '-', '20141216', '20141217', '20170511', '20190204', '\\1', '\\w+?\\((.+)\\)', '^(\\d+)[pP]', 'application/dash+xml', 'dash', 'description', 'duration', 'dvtv', 'ext', 'format_id', 'formats', 'height', 'hls', 'http', 'id', 'image', 'info_dict', 'label', 'liveStarter', 'm3u8', 'm3u8_native', 'md5', 'mediaid', 'mp4', 'mpd', 'only_matching', 'params', 'playlist', 'plugins', 'published time', 'skip_download', 'src', 'thumbnail', 'timestamp', 'title', 'tracks', 'twitter:title', 'type', 'upload_date', 'url', 'video']

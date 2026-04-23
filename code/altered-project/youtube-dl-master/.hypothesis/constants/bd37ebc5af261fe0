@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/dw.py
+# hypothesis_version: 6.131.9
+
+['1', '19105868', '19111941', '19112290', '19274438', '20160310', '20160311', '20160521', 'DW', 'Intelligent light', 'Video removed', 'description', 'display_date', 'duration', 'dw', 'dw:article', 'ext', 'file_duration', 'file_name', 'formats', 'id', 'info_dict', 'md5', 'media url', 'media_id', 'media_title', 'mp3', 'mp4', 'player_type', 'preview_image', 'skip', 'stream_file', 'thumbnail', 'title', 'upload date', 'upload_date', 'url', 'video']

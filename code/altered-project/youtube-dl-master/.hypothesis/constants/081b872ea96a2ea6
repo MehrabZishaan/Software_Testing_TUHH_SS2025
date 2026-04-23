@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/tv5mondeplus.py
+# hypothesis_version: 6.131.9
+
+['%s - %s', '20200130', '<h1>([^<]+)', "C'est la vie", 'Ennemie jurée', 'FR', 'Rendez-vous à Atlit', 'TV5MONDE+', '_', 'data-broadcast', 'data-duration', 'data-image', 'description', 'display_id', 'duration', 'episode', 'ext', 'files', 'format', 'format_id', 'formats', 'hls', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'params', 'rendez-vous-a-atlit', 'series', 'skip_download', 'thumbnail', 'title', 'upload date', 'upload_date', 'url', 'video id', 'video player loader']

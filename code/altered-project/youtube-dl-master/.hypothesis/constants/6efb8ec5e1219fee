@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\camtube.py
+# hypothesis_version: 6.131.9
+
+[1274, 1528018608, '%s/recordings/%s', '%s/rpc/session/new', '20180603', 'Referer', 'age_limit', 'api.camtube.co', 'createdAt', 'creator', 'display_id', 'duration', 'ext', 'format_id', 'formats', 'hls', 'id', 'info_dict', 'likeCount', 'like_count', 'm3u8_native', 'mp4', 'params', 'protocol', 'session', 'skip_download', 'stageName', 'timestamp', 'title', 'token', 'upload_date', 'url', 'uuid', 'viewCount', 'view_count']

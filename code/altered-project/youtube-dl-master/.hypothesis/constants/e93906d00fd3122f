@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\cbsnews.py
+# hypothesis_version: 6.131.9
+
+[205, 317, 334, 1396650660, 1476046464, '20140404', '20161009', 'CBS News', 'CBS News Live Videos', 'CBSI-NEW', 'Cold as Ice', 'Video gone', 'cbsnews', 'cbsnews:embed', 'cbsnews:livevideo', 'description', 'desktop', 'device', 'display_id', 'duration', 'dvr_slug', 'en', 'ext', 'flv', 'formats', 'headline', 'id', 'info_dict', 'items', 'mp4', 'mpxRefId', 'og:description', 'og:title', 'only_matching', 'params', 'playlist_mincount', 'segmentDur', 'skip', 'skip_download', 'subtitles', 'thumbnail', 'thumbnail_url_hd', 'thumbnail_url_sd', 'timestamp', 'title', 'ttml', 'twitter:description', 'twitter:title', 'upload_date', 'uploader', 'url', 'utf-8', 'video', 'video JSON info']

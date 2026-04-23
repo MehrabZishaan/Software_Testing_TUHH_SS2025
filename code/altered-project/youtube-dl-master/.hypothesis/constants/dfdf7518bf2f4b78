@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\imdb.py
+# hypothesis_version: 6.131.9
+
+[152, '009921623', '1080p', '2524815897', '480p', '720p', '<title>(.+?)</title>', 'FORCE_LEGACY', 'Imdb', 'No. 2', 'SD', 'The Bourne Legacy', 'VIDEO_INFO', 'VIDEO_PLAYER', 'alt_title', 'definition', 'description', 'duration', 'ext', 'format_id', 'formats', 'hls', 'http://www.imdb.com', 'id', 'imdb', 'imdb:list', 'info_dict', 'key', 'list description', 'list title', 'm3u8', 'm3u8_native', 'mimeType', 'mp4', 'og:title', 'only_matching', 'playlist_count', 'quality', 'source', 'subType', 'thumbnail', 'title', 'twitter:title', 'type', 'url', 'vi%s', 'video metadata', 'videoDescription', 'videoLegacyEncodings', 'videoRuntime', 'videoSlate', 'videoSubTitle', 'videoTitle']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\reverbnation.py
+# hypothesis_version: 6.135.16
+
+['16965047', '216429', 'ALKILADOS', 'MONA LISA', 'artist', 'ext', 'id', 'image', 'info_dict', 'md5', 'mp3', 'name', 'none', 'preference', 're:^https?://.*\\.jpg', 'thumbnail', 'thumbnails', 'title', 'uploader', 'uploader_id', 'url', 'vcodec']

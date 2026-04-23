@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\bitchute.py
+# hypothesis_version: 6.131.9
+
+[185, '%sextend/', '20170813', '<title>([^<]+)', 'Content-Type', 'Cookie', 'Referer', 'User-Agent', 'Victoria X Rave', 'X-Requested-With', 'XMLHttpRequest', 'csrfmiddlewaretoken', 'csrftoken=%s', 'description', 'ext', 'formats', 'html', 'id', 'info_dict', 'md5', 'mp4', 'name', 'offset', 'only_matching', 'playlist_mincount', 'success', 'szoMrox2JEI', 'thumbnail', 'title', 'twitter:image:src', 'upload date', 'upload_date', 'uploader', 'url', 'victoriaxrave']

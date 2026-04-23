@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\iheart.py
+# hypothesis_version: 6.131.9
+
+[1000, 1000000000, 1597741200, '/episodes', '20200818', '30717896', '70346499', 'It Could Happen Here', '_type', 'data', 'description', 'duration', 'episode', 'episodes/', 'ext', 'id', 'ie_key', 'iheartradio', 'iheartradio:', 'iheartradio:podcast', 'imageUrl', 'info_dict', 'limit', 'md5', 'mediaUrl', 'mp3', 'only_matching', 'playlist_mincount', 'podcasts/', 'startDate', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url']

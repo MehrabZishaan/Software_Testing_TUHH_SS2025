@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\cnbc.py
+# hypothesis_version: 6.135.16
+
+[1459332000, 1531958400, '20160330', '20180719', '3000503714', '7000031301', 'NBCU-CNBC', 'ThePlatform', '_type', 'data', 'description', 'ext', 'force_smil_url', 'id', 'ie_key', 'info_dict', 'mp4', 'page', 'params', 'query', 'skip_download', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'url_transparent', 'vcpsId']

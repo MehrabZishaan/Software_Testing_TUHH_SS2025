@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/hitrecord.py
+# hypothesis_version: 6.131.9
+
+[139.327, 1000, 1471557582, '20160818', '2954362', '362811', 'Zuzi.C12', 'body', 'comment_count', 'comments_count', 'created_at_i', 'description', 'duration', 'ext', 'hearts_count', 'id', 'info_dict', 'like_count', 'md5', 'mp4', 'mp4_url', 'source_url', 'tags', 'text', 'timestamp', 'title', 'total_views_count', 'upload_date', 'uploader', 'uploader_id', 'url', 'user', 'username', 'view_count']

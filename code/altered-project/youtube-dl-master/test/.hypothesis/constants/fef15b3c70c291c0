@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\karrierevideos.py
+# hypothesis_version: 6.135.16
+
+['*', './jwplayer:author', './jwplayer:duration', './jwplayer:file', './jwplayer:streamer', './tracklist/item', '32c91', '5sniu', 'Accept-Encoding', 'AltenpflegerIn', 'description', 'duration', 'ext', 'flv', 'id', 'info_dict', 'jwplayer', 'mp4:%s', 'params', 'play_path', 're:^http://.*\\.png', 'rtmp', 'rtmpt', 'skip_download', 'streamer', 'thumbnail', 'title', 'uploader', 'url', 'video id', 'video title', 'video url']

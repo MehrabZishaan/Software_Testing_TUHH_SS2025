@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\mofosex.py
+# hypothesis_version: 6.135.16
+
+['20121114', '318131', 'Added:</span>([^<]+)', 'age_limit', 'dislike_count', 'display_id', 'ext', 'id', 'info_dict', 'like count', 'like_count', 'md5', 'mp4', 'only_matching', 'thumbnail', 'title', 'upload date', 'upload_date', 'url', 'view count', 'view_count']

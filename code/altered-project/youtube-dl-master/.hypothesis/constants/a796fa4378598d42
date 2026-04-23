@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rtp.py
+# hypothesis_version: 6.131.9
+
+['Paixões Cruzadas', 'audio', 'description', 'e174042', 'ext', 'file', 'fileKey', 'formats', 'hls', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'mediaType', 'mp3', 'mp4', 'none', 'only_matching', 'player config', 'poster', 'preference', 're:^https?://.*\\.jpg', 'thumbnail', 'title', 'twitter:description', 'twitter:title', 'url', 'vcodec']

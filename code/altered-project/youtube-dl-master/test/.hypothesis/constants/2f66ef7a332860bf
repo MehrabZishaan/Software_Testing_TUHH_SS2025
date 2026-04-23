@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\reddit.py
+# hypothesis_version: 6.135.16
+
+[1501941939, '/%s/', '/.json', '20170805', 'Antw87', 'No media found', '_type', 'age_limit', 'author', 'bestvideo', 'children', 'comment_count', 'count:4', 'created_utc', 'dash', 'data', 'dislike_count', 'downs', 'duration', 'ext', 'format', 'formats', 'height', 'hls', 'id', 'images', 'info_dict', 'like_count', 'm3u8_native', 'md5', 'media', 'mp4', 'num_comments', 'only_matching', 'over_18', 'params', 'preview', 'reddit.com/', 'reddit_video', 'resolutions', 'secure_media', 'skip_download', 'source', 'thumbnail', 'thumbnails', 'timestamp', 'title', 'upload_date', 'uploader', 'ups', 'url', 'url_transparent', 'width', 'zv89llsvexdz']

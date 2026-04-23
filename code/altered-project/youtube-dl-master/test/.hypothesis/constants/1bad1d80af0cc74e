@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\kinopoisk.py
+# hypothesis_version: 6.135.16
+
+[4533, '81041', 'RU', 'age_limit', 'bestvideo', 'coverUrl', 'data', 'description', 'descriptscription', 'duration', 'ext', 'filmStatus', 'format', 'formats', 'hls', 'id', 'info_dict', 'kpId', 'm3u8_native', 'md5', 'models', 'mp4', 'only_matching', 'originalTitle', 'params', 'playlistEntity', 'posterUrl', 're:^https?://.*', 'restrictionAge', 'shortDescription', 'thumbnail', 'title', 'uri', 'url']

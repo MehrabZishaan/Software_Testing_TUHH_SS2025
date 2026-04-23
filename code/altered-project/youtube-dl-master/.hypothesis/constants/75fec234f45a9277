@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\sendtonews.py
+# hypothesis_version: 6.131.9
+
+[137.898, 1483649762, '%s-%d', '/(\\d+)k/', '20170105', '240385', 'SC', 'SM_length', 'S_fullStory', 'S_headLine', 'S_sysDate', 'bitrate', 'cmd', 'data_read.php', 'description', 'duration', 'embedplayer.php', 'ext', 'format_id', 'formats', 'height', 'hls', 'id', 'info_dict', 'jwconfiguration', 'loadInitial', 'mp4', 'no_resume', 'normal', 'params', 'playlist', 'playlistData', 'playlist_count', 're:https?://.*\\.jpg$', 'skip_download', 'smThumbnailUrl', 'small', 'tbr', 'thumbnail', 'thumbnailUrl', 'thumbnails', 'timestamp', 'title', 'upload_date', 'url', 'width']

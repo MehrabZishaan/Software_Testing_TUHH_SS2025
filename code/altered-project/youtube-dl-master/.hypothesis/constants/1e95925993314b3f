@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/expressen.py
+# hypothesis_version: 6.131.9
+
+[788, 1526639109, '20180518', '8690962', 'article-data', 'description', 'descriptionRaw', 'display_id', 'duration', 'ext', 'formats', 'hls', 'id', 'image', 'info', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'publishDate', 'socialMediaImage', 'stream', 'thumbnail', 'timestamp', 'title', 'titleRaw', 'totalSecondsDuration', 'upload_date', 'url', 'value', 'video-tracking-info', 'videoId']

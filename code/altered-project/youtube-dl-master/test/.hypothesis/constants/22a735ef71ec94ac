@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\downloader\__init__.py
+# hypothesis_version: 6.135.16
+
+['FileDownloader', 'external_downloader', 'f4m', 'hls_prefer_native', 'http_dash_segments', 'is_live', 'ism', 'm3u8', 'm3u8_native', 'mms', 'niconico_dmc', 'protocol', 'rtmp', 'rtsp']

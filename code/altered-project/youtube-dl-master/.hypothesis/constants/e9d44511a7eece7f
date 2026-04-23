@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\noz.py
+# hypothesis_version: 6.131.9
+
+[215, 1000, '%s-%s', './/title', './bitrate', './height', './id', './name', './width', '25151', '3.4.0', 'config URL', 'description', 'duration', 'edge URL', 'ext', 'format', 'format_id', 'format_name', 'formats', 'hdcore', 'hds', 'height', 'hls', 'http', 'id', 'info_dict', 'm3u8_native', 'meta configuration', 'mp4', 're:^http://.*\\.jpg', 'tbr', 'thumbnail', 'title', 'url', 'url_hd2', 'video configuration', 'video/mp4', 'width']

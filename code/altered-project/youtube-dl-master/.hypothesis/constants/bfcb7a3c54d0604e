@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/fox.py
+# hypothesis_version: 6.131.9
+
+[102, 403, 1005, 1504291893, ', ', '20170901', 'Authorization', 'Bearer ', 'FOX', 'GeoLocationBlocked', 'Gotham', 'SCC', 'US', 'X-Api-Key', 'accessToken', 'age_limit', 'brand', 'contentRating', 'creator', 'datePublished', 'description', 'deviceId', 'documentReleases', 'duration', 'durationInSeconds', 'en', 'entitlementIssues', 'episode', 'episodeNumber', 'episode_number', 'errorCode', 'exception', 'ext', 'format', 'formats', 'hls', 'https://www.fox.com/', 'id', 'info_dict', 'login', 'm3u8_native', 'md5', 'message', 'mp4', 'mvpd-auth', 'name', 'network', 'only_matching', 'params', 'playURL', 'properties', 'releaseYear', 'release_year', 'scc', 'seasonNumber', 'season_number', 'series', 'seriesName', 'show', 'skip_download', 'subtitles', 'timestamp', 'title', 'trackingData', 'upload_date', 'url', 'vodplayer/']

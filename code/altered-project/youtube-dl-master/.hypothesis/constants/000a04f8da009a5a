@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/clippit.py
+# hypothesis_version: 6.131.9
+
+[1472183818, '20160826', 'BattleBots | ABC', 'data-%s-file="(.+?)"', 'data-image="(.+?)"', 'date', 'datetime="(.+?)"', 'description', 'evmgm', 'ext', 'format_id', 'formats', 'hd', 'height', 'id', 'info_dict', 'lizllove', 'md5', 'mp4', 'quality', 'sd', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_url', 'url']

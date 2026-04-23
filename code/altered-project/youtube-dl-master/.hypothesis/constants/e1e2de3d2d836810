@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\webcaster.py
+# hypothesis_version: 6.131.9
+
+['-', './/event_name', './/image', './/iphone/%s', '_', 'event name', 'ext', 'format_note', 'formats', 'hls', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'noise', 'only_matching', 'source_preference', 'thumbnail', 'title', 'track', 'url', 'video', 'video url', 'video_hd']

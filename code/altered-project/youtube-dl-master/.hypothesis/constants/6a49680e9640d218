@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\oktoberfesttv.py
+# hypothesis_version: 6.131.9
+
+['clip', 'ext', 'hb-zelt', 'id', 'info_dict', 'is_live', 'mp4', 'params', 'rtmp base', 'skip_download', 'thumbnail', 'title', 'url']

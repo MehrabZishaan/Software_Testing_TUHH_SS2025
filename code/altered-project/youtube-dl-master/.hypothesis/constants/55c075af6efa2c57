@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/lenta.py
+# hypothesis_version: 6.131.9
+
+['227304', '964400', 'EaglePlatform', 'Generic', 'age_limit', 'description', 'duration', 'eagleplatform id', 'ext', 'id', 'info_dict', 'mp4', 'params', 'skip_download', 'thumbnail', 'title', 'url', 'view_count']

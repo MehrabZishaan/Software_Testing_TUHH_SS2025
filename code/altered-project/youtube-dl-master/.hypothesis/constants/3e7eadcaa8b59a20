@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\bet.py
+# hypothesis_version: 6.131.9
+
+[1534, 1696, '20141125', '20141208', 'A BET News special.', 'data-uri="([^"]+)', 'date', 'description', 'display_id', 'duration', 'en', 'entries', 'ext', 'flv', 'id', 'info_dict', 'mgid', 'mincount:2', 'params', 'skip_download', 'subtitles', 'thumbnail', 'title', 'upload_date', 'url', 'uuid']

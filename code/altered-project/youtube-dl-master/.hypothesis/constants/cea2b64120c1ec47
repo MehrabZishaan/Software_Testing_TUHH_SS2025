@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\pokemon.py
+# hypothesis_version: 6.131.9
+
+[' title', 'LimelightMedia', 'Pokémon', '[a-z0-9]{32}', '_type', 'add_id', 'data-video-episode', 'data-video-id', 'data-video-poster', 'data-video-season', 'data-video-summary', 'data-video-title', 'description', 'episode', 'episode_number', 'ext', 'id', 'ie_key', 'info_dict', 'limelight:media:%s', 'md5', 'mp4', 'only_matching', 'params', 'pkm-title', 'season_number', 'series', 'skip_download', 'thumbnail', 'title', 'url', 'url_transparent', 'video data element']

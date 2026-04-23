@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/ciscolive.py
+# hypothesis_version: 6.131.9
+
+[1530305395, '16B Mezz.', '20180629', '5647924234001', '5803694304001', 'BrightcoveNew', 'Origin', 'Referer', 'Search query', '_type', 'abstract', 'creator', 'description', 'duration', 'eventName', 'ext', 'from', 'fullName', 'id', 'ie_key', 'info_dict', 'items', 'length', 'location', 'md5', 'mp4', 'only_matching', 'participants', 'playlist_count', 'rfApiProfileId', 'rfWidgetId', 'room', 'search', 'sectionList', 'series', 'session', 'size', 'times', 'timestamp', 'title', 'total', 'type', 'upload_date', 'uploader_id', 'url', 'url_transparent', 'videos']

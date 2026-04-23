@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\escapist.py
+# hypothesis_version: 6.135.16
+
+[264, 304, 1000, '%s-%sp', '10044', '6618', 'Referer', 'The Escapist', 'description', 'duration', 'ext', 'files', 'format_id', 'formats', 'hash', 'height', 'id', 'imsVideo', 'info_dict', 'md5', 'mp4', 'only_matching', 'poster', 'publisher', 'res', 'series', 'show', 'src', 'thumbnail', 'title', 'uploader', 'url', 'videoData', 'videoID', 'videos']

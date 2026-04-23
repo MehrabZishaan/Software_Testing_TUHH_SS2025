@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\tennistv.py
+# hypothesis_version: 6.131.9
+
+[1521017381, '20180314', 'ATP %s', 'Email', 'HLSV3', 'Logging in', 'Origin', 'Password', 'Referer', 'SUBSCRIBED', 'VideoUrlType', 'application/json', 'authorization', 'content-type', 'contentUrl', 'description', 'displayText', 'entitlement', 'episode', 'error', 'errorCode', 'errorMessage', 'ext', 'formats', 'id', 'info_dict', 'internal video id', 'mp4', 'params', 'round', 'season', 'seo', 'series', 'sessionToken', 'skip', 'skip_download', 'tennistv', 'thumbnail', 'thumbnailUrl', 'timestamp', 'title', 'tour', 'upload_date', 'url', 'utf-8', 'venue', 'video', 'video=([0-9]+)', 'videoID']

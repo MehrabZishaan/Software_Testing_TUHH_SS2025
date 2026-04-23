@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\internetvideoarchive.py
+# hypothesis_version: 6.135.16
+
+['.f4m', '.ism/', '.mpd', '194487', 'Description', 'Kick-Ass 2', 'Manifest', 'PosterUrl', 'Title', 'VideoUrl', '\\.ism/[^?]+', 'customerid', 'dash', 'description', 'ext', 'formats', 'hds', 'hls', 'id', 'info_dict', 'm3u8_native', 'mp4', 'mss', 'params', 'publishedid', 'skip_download', 'thumbnail', 'title', 'url']

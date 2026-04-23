@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\kommunetv.py
+# hypothesis_version: 6.135.16
+
+['921', 'Accept', 'Bystyremøte', 'application/json', 'ext', 'file', 'formats', 'hls', 'id', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'playlist', 'stream', 'title', 'url']

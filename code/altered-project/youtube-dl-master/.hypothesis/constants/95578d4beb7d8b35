@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/libsyn.py
+# hypothesis_version: 6.131.9
+
+['%s - %s', '20150818', '20180320', '3727166', '6385796', '<h3>([^<]+)</h3>', '<title>(.+?)</title>', 'JSON data block', 'data-title="([^"]+)"', 'description', 'download', 'download_link', 'duration', 'episode title', 'episode-title', 'ext', 'format_id', 'formats', 'id', 'info_dict', 'item_title', 'libsyn', 'main', 'md5', 'media_url', 'media_url_libsyn', 'mp3', 'podcast title', 'podcast-title', 're:^https?://.*', 'release date', 'release_date', 'thumbnail', 'thumbnail_url', 'title', 'upload_date', 'url']

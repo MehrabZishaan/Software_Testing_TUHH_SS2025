@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\cbslocal.py
+# hypothesis_version: 6.131.9
+
+[1463440500, '20160516', '3401037', '3580809', 'Anvato', 'Blue Man Group', 'CBS', 'CBS 2 News Evening', 'CBS 2 News Weekends', 'Cindy Hsu', 'Content\\News', 'Syndication\\AOL', 'Syndication\\Curb.tv', 'Syndication\\MSN', 'Syndication\\NDN', 'Syndication\\Tribune', 'Syndication\\Yahoo', 'categories', 'description', 'display_id', 'en', 'ext', 'id', 'info_dict', 'md5', 'mincount:5', 'mp4', 'params', 'playlist_count', 're:^\\d{8}$', 're:^https?://.*', 'released date', 'skip_download', 'subtitles', 'tags', 'thumbnail', 'timestamp', 'title', 'uploadDate', 'upload_date', 'uploader', 'url', 'video/(?P<id>\\d+)']

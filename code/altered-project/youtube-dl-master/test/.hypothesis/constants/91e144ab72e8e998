@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\telecinco.py
+# hypothesis_version: 6.135.16
+
+[662, 1015, '1', '1876350223', '2907195140', '?', 'Content-Type', 'Origin', 'VID', 'article', 'bbx', 'body', 'caronte', 'cdn', 'cerbero', 'content', 'dataConfig', 'dataDuration', 'dataMediaId', 'dataPoster', 'description', 'dls', 'duration', 'editorialType', 'ext', 'formats', 'gbx', 'hls', 'https?://[^/]+', 'id', 'imageUrl', 'info', 'info_dict', 'leadParagraph', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'opening', 'paragraph', 'params', 'playlist', 'poster', 'services', 'skip_download', 'stream', 'thumbnail', 'title', 'tokens', 'type', 'url', 'video']

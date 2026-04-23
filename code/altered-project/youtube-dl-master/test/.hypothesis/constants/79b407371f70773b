@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\karaoketv.py
+# hypothesis_version: 6.135.16
+
+['58356', 'API play URL', 'app', 'clip', 'ext', 'flv', 'formats', 'id', 'info_dict', 'options', 'page_url', 'params', 'play_path', 'player_url', 'rtmp', 'rtmp://%s', 'rtmp_real_time', 'servers', 'skip_download', 'title', 'url', 'video cdn URL', 'vodcdn', '{}', 'קריוקי של איזון']

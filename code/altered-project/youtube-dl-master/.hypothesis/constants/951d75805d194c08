@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\sexu.py
+# hypothesis_version: 6.131.9
+
+[',', '961791', '\\', '^(\\d+)[pP]', 'age_limit', 'categories', 'description', 'ext', 'file', 'format_id', 'formats', 'height', 'id', 'image', 'info_dict', 'jwvideo', 'keywords', 'label', 'md5', 'mp4', 're:https?://.*\\.jpg$', 'sources', 'thumbnail', 'title', 'url']

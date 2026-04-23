@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\tunein.py
+# hypothesis_version: 6.131.9
+
+['101830576', '2506', '32m', '34682', '816', 'Bandwidth', 'Belgium', 'Lexington, KY', 'Live', 'Location', 'Logo', 'MediaType', 'Reliability', 'Reliability: %d%%', 'StreamUrl', 'Streams', 'Tacoma, WA', 'Title', 'Type', 'Url', '\\1', '^\\s*\\((.*)\\);\\s*$', 'abr', 'acodec', 'ext', 'format_note', 'formats', 'http://', 'http://tun.in/ser7s', 'id', 'info_dict', 'is_live', 'location', 'md5', 'mp3', 'none', 'only_matching', 'params', 'preference', 'skip_download', 'source_preference', 'thumbnail', 'title', 'tunein:clip', 'tunein:program', 'tunein:shortener', 'tunein:station', 'tunein:topic', 'url', 'vcodec']

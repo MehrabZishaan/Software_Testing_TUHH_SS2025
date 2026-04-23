@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/bfmtv.py
+# hypothesis_version: 6.131.9
+
+[1508329950, 1601629620, '20171018', '20201002', '202101060198', '5615950982001', '6196747868001', '876450610001', '876450612001', 'A', 'BrightcoveNew', 'I2qBTln4u', 'V', 'accountid', 'bfmtv', 'bfmtv:article', 'bfmtv:live', 'description', 'ext', 'id', 'info_dict', 'mp4', 'og:description', 'only_matching', 'params', 'playerid', 'playlist_count', 'skip_download', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'video block', 'videoid']

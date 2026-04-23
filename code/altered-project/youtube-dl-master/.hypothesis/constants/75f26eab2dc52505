@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/washingtonpost.py
+# hypothesis_version: 6.131.9
+
+[1290, 2220, 1395440416, 1395441819, 1419972442, 1463775187, '20140321', '20141230', '20160520', 'ArcPublishing', 'WashingtonPost', '_type', 'arcpublishing:wapo:', 'description', 'duration', 'entries', 'ext', 'id', 'info_dict', 'md5', 'mp4', 'only_matching', 'playlist', 'timestamp', 'title', 'upload_date', 'url', 'washingtonpost', 'washingtonpost:%s']

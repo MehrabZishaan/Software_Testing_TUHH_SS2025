@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\dhm.py
+# hypothesis_version: 6.135.16
+
+[660, 'ROLLE 1', 'dc:title="([^"]+)"', 'description', 'duration', 'ext', "file\\s*:\\s*'([^']+)'", 'flv', 'id', 'info_dict', 'md5', 'playlist url', 'rolle-1', 'thumbnail', 'title', 'url']

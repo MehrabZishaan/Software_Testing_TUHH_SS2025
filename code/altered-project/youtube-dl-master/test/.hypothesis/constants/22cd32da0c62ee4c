@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\vrak.py
+# hypothesis_version: 6.135.16
+
+[1488492126, '20170302', '2890187628001', '5345661243001', 'CA', 'VRAK.TV', '_type', 'age_limit', 'brand', 'brightcove id', 'content', 'creator', 'description', 'episode', 'episodeName', 'episodeNumber', 'episode_number', 'ext', 'geo_countries', 'id', 'ie_key', 'info_dict', 'mp4', 'params', 'rating', 'ref id', 'refId', 'seasonNumber', 'season_number', 'series', 'showName', 'skip_download', 'tags', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'url_transparent', '{}']

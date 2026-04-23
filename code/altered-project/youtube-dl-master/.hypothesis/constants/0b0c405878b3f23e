@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\downloader\http.py
+# hypothesis_version: 6.131.9
+
+[0.95, 100, 416, 500, 600, 1024, '-', 'Content-Length', 'Content-Range', 'Content-length', 'Range', 'True', 'ab', 'buffersize', 'bytes=%d-', 'continuedl', 'downloaded_bytes', 'downloader_options', 'downloading', 'elapsed', 'eta', 'filename', 'filetime', 'finished', 'frag_resume_len', 'http_chunk_size', 'http_headers', 'last-modified', 'max_filesize', 'message', 'min_filesize', 'noresizebuffer', 'reason', 'retries', 'speed', 'status', 'test', 'tmpfilename', 'total_bytes', 'updatetime', 'url', 'user.ytdl.filesize', 'utf-8', 'wb', 'xattr_set_filesize']

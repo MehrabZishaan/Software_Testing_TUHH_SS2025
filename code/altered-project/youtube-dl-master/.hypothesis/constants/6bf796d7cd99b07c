@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/zhihu.py
+# hypothesis_version: 6.131.9
+
+[146.333, 1612959715, '1342930761977176064', '20210210', 'asr', 'author', 'bitrate', 'comment_count', 'duration', 'ext', 'filesize', 'format_id', 'formats', 'fps', 'height', 'id', 'image_url', 'info_dict', 'like_count', 'liked_count', 'md5', 'mp4', 'name', 'play_count', 'play_url', 'playlist', 'published_at', 're:^https?://.*\\.jpg', 'sample_rate', 'size', 'tbr', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'uploader_url', 'url', 'url_token', 'video', 'view_count', 'width', '写春联也太难了吧！', '桥半舫']

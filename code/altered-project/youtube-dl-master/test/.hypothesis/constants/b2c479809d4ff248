@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\unistra.py
+# hypothesis_version: 6.135.16
+
+['-HD.mp4', '154', '437', '<title>UTV - (.*?)</', 'HD', 'M!ss Yella', 'SD', 'description', 'ext', 'format_id', 'formats', 'id', 'image: "(.*?)"', 'info_dict', 'md5', 'mp4', 'quality', 'thumbnail', 'title', 'url']

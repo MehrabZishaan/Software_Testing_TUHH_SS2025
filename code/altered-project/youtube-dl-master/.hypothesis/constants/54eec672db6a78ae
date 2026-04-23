@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/redtube.py
+# hypothesis_version: 6.131.9
+
+[596, '20110811', '66418', 'Sucked on a toilet', 'Video %s %s', 'age_limit', 'duration', 'ext', 'format', 'format_id', 'formats', 'has been removed', 'height', 'hls', 'id', 'info_dict', 'is private', 'm3u8', 'm3u8_native', 'md5', 'media definitions', 'mp4', 'only_matching', 'private_video_text', 'quality', 'source', 'thumbnail', 'title', 'upload date', 'upload_date', 'url', 'video URL', 'video-deleted-info', 'video:duration', 'videoUrl', 'view count', 'view_count', '{}']

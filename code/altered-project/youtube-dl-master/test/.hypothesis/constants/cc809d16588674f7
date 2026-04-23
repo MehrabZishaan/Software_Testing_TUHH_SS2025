@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\postprocessor\embedthumbnail.py
+# hypothesis_version: 6.135.16
+
+[b'No changes', b'RIFF', b'WEBP', '#', '%', '--artwork', '-bsf:v', '-c', '-map', '-metadata:s:v', '-o', '-v', '0', '1', 'AtomicParsley', 'atomicparsley', 'copy', 'ext', 'filename', 'filepath', 'jpg', 'm4a', 'mjpeg2jpeg', 'mp3', 'mp4', 'png', 'rb', 'replace', 'temp', 'thumbnails', 'title="Album cover"', 'utf-8', 'verbose', 'webp']

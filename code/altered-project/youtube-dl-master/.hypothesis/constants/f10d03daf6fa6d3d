@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\audiomack.py
+# hypothesis_version: 6.131.9
+
+['.', '/', '/album/', '/song/', '310086', '812251', '837572', '837580', 'Extraordinary', 'Invalid url %s', 'Roosh Williams', 'Soundcloud', '_type', 'add_ie', 'album_id', 'album_title', 'artist', 'audiomack', 'audiomack:album', 'entries', 'error', 'ext', 'id', 'info_dict', 'mp3', 'only_matching', 'params', 'playlist', 'playlist_count', 'playlistend', 'playliststart', 'title', 'uploader', 'url']

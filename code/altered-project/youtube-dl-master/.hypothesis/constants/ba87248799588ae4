@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\tfo.py
+# hypothesis_version: 6.131.9
+
+['%s said: %s', 'CA', 'ErrGeoBlocked', 'LimelightMedia', 'Video Game Hackathon', 'X-tfo-session', '_type', 'code', 'collection', 'data', 'description', 'duration', 'episode', 'episode_number', 'ext', 'http://www.tfo.org/', 'id', 'ie_key', 'info_dict', 'limelight:media:', 'llid', 'md5', 'mp4', 'msg', 'product_id', 'season', 'season_number', 'series', 'success', 'tfo-session', 'title', 'url', 'url_transparent']

@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\tubitv.py
+# hypothesis_version: 6.131.9
+
+[1979, '283829', '560057', 'Content-Type', 'English', 'Penitentiary', 'US', 'Wrong login info', 'description', 'duration', 'ext', 'formats', 'id', 'id="tubi-logout"', 'info_dict', 'lang', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'params', 'password', 'publisher_id', 'release_year', 'skip_download', 'subtitles', 'thumbnails', 'title', 'tubitv', 'uploader_id', 'url', 'username', 'year']

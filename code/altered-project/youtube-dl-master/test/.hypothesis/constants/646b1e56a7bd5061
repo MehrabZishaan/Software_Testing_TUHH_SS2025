@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\gbnews.py
+# hypothesis_version: 6.135.16
+
+['%s/api/%s/stream/%s', '-', '/', '106889', '1069', '404 not found', '52264136', 'GB News Live', 'No API host found', 'No stream data/URL', 'Token', 'Token-Expiry', 'Uvid', 'api_hostname', 'data-env', 'data-expiry', 'data-id', 'data-key', 'data-poster', 'data-token', 'data-type', 'data-uvid', 'description', 'display_id', 'drm', 'env', 'ext', 'formats', 'id', 'info_dict', 'is_live', 'key', 'live', 'm3u8', 'm3u8_native', 'mp4', 'params', 'platform', 'production', 'response', 'safari', 'show', 'skip', 'skip_download', 'stream', 'thumbnail', 'title', 'url', 'video data', 'vod', 'watchlive']

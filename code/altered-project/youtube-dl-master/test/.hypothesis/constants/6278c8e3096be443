@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\stv.py
+# hypothesis_version: 6.135.16
+
+[1000, 1488388054, '/%s/%s', '/episodes/', '/shortform/', '1486976045', '20170301', '5333973339001', 'BrightcoveNew', 'GB', '_subtitles', '_type', 'description', 'duration', 'en', 'episode', 'episodeId', 'episodes', 'ext', 'geo_countries', 'id', 'ie_key', 'info_dict', 'initialReduxState', 'length', 'md5', 'mp4', 'name', 'next data', 'only_matching', 'pageProps', 'playerApiCache', 'programme', 'props', 'results', 'series', 'shortName', 'shortform', 'skip', 'stv:player', 'subtitles', 'summary', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'url_transparent', 'video', 'view_count', 'views', 'vtt', 'webvtt', '{}']

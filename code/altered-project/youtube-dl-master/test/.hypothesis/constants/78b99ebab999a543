@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\nosvideo.py
+# hypothesis_version: 6.135.16
+
+['.//xspf:track', './xspf:file', './xspf:image', './xspf:title', 'Content-type', 'Continue to Video', 'URL', 'XML ID', 'download1', 'ext', 'format_id', 'formats', 'id', 'info_dict', 'md5', 'method_free', 'mp4', 'mu8fle7g7rpq', 'op', 'php\\|([^\\|]+)\\|', 'sd', 'thumbnail', 'title', 'url', 'xspf']

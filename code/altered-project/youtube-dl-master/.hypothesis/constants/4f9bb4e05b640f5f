@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/downloader/dash.py
+# hypothesis_version: 6.131.9
+
+['Range', 'bytes=%s', 'dashsegments', 'filename', 'fragment_base_url', 'fragment_index', 'fragment_retries', 'fragments', 'http_headers', 'path', 'range', 'test', 'total_frags', 'url']

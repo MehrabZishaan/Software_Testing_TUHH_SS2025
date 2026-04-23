@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\joj.py
+# hypothesis_version: 6.135.16
+
+[3118, '%sp', '(\\d+)[pP]', '(\\d+)[pP]\\.', './files/file', 'NOVÉ BÝVANIE', 'bitrates', 'dat/', 'duration', 'ext', 'format_id', 'formats', 'height', 'id', 'info_dict', 'joj:9i1cxv', 'label', 'mp4', 'only_matching', 'path', 'thumbnail', 'title', 'url', '{}']

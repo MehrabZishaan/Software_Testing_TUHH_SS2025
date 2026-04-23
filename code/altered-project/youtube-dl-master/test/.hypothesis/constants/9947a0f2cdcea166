@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\eagleplatform.py
+# hypothesis_version: 6.135.16
+
+[200, 216, "'O Sole Mio", '12820', '227304', 'Downloading mp4 JSON', 'Georestricted', 'Referer', 'age_limit', 'age_restriction', 'allow_all', 'auto', 'custom_host', 'data', 'description', 'duration', 'errors', 'ext', 'format_id', 'formats', 'height', 'hls', 'host', 'http', 'http-%s', 'http:', 'id', 'info_dict', 'm3u8_native', 'm3u8|hlsvod|hls|f4m', 'md5', 'medialist', 'mp4', 'mp4s', 'only_matching', 'playlist', 'protocol', 'referrer', 'secure_m3u8', 'skip', 'snapshot', 'sources', 'status', 'thumbnail', 'title', 'url', 'utf-8', 'view_count', 'viewports', 'views']

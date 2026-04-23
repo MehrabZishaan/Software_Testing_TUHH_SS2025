@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/pr0gramm.py
+# hypothesis_version: 6.131.9
+
+[' by ', '20221221', '5466437', 'by\\W+([\\w-]+)\\W+', 'day', 'ext', 'formats', 'g11st', 'id', 'info_dict', 'md5', 'mon', 'mp4', 'oof', 'pr0gramm-%s%s', 'title', 'upload_date', 'uploader', 'url', 'year']

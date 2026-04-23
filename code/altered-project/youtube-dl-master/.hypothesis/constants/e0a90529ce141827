@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\radiobremen.py
+# hypothesis_version: 6.131.9
+
+[178, 512, '141876', 'Downloading metadata', 'description', 'duration', 'ext', 'formats', 'id', 'info_dict', 'mp4', 'radiobremen', 're:https?://.*\\.jpg$', 'secret', 'thumbnail', 'title', 'url', 'width']

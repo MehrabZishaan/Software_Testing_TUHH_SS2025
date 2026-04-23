@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\tvplayer.py
+# hypothesis_version: 6.135.16
+
+['%s said: %s', '89', 'Content-Type', 'channel element', 'data-id', 'data-name', 'display_id', 'error', 'ext', 'firefox', 'formats', 'gen', 'id', 'info_dict', 'is_live', 'key', 'mp4', 'params', 'platform', 'resource', 'response', 'service', 'skip_download', 'stream', 'title', 'token', 'tvplayer', 'url', 'validate']

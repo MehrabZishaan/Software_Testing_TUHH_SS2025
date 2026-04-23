@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/tv2hu.py
+# hypothesis_version: 6.131.9
+
+[9.0, 16.0, '-%d', '/vod/(\\d{8})/', '20160826', '217679', '\\.(\\d+)p\\.mp4', 'backupBitrates', 'bitrates', 'ext', 'format_id', 'formats', 'height', 'hls', 'http', 'id', 'info_dict', 'json url', 'md5', 'mp4', 'only_matching', 'rtmp', 'rtsp', 'thumbnail', 'title', 'tv2.hu', 'upload_date', 'url', 'width']

@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\dlive.py
+# hypothesis_version: 6.131.9
+
+[1000, 1562011015, '20190701', '3mTzOl4WR', 'content', 'createdAt', 'data', 'description', 'dlive:stream', 'dlive:vod', 'ext', 'formats', 'id', 'info_dict', 'is_live', 'livestream', 'm3u8_native', 'mp4', 'only_matching', 'pastBroadcast', 'pdp', 'playbackUrl', 'query', 'thumbnail', 'thumbnailUrl', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'userByDisplayName', 'username', 'viewCount', 'view_count', 'watchingCount']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\urort.py
+# hypothesis_version: 6.135.16
+
+['$id', '%d-%s', '%s-%s', '20100323', '33124-24', 'BandId', 'BandName', 'FileRef', 'FileType', 'Files', 'Gerilja', 'Image', 'NRK P3 Urørt', 'Quality', 'Released', 'The Bomb', 'Title', '^The Bomb$', '_type', 'entries', 'ext', 'format_id', 'formats', 'id', 'info_dict', 'matchtitle', 'md5', 'mp3', 'params', 'playlist', 'preference', 're:^https?://.+\\.jpg', 'tbr', 'thumbnail', 'title', 'upload_date', 'uploader', 'uploader_id', 'url']

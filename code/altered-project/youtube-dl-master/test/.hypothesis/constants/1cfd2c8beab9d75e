@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\ruhd.py
+# hypothesis_version: 6.135.16
+
+['207', 'description', 'divx', 'ext', 'http://www.ruhd.ru', 'id', 'info_dict', 'md5', 're:^http://.*\\.jpg$', 'thumbnail', 'title', 'url', 'video url', 'КОТ бааааам', 'классный кот)']

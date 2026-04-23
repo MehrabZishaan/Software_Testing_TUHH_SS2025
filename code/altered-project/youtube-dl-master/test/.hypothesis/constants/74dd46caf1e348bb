@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rottentomatoes.py
+# hypothesis_version: 6.135.16
+
+['11028566', 'Toy Story 3', '_type', 'description', 'ext', 'id', 'ie_key', 'info_dict', 'mp4', 'publishedid=(\\d+)', 'thumbnail', 'title', 'url', 'url_transparent']

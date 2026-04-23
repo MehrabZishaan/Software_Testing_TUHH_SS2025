@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\franceinter.py
+# hypothesis_version: 6.135.16
+
+['%02d', '20160907', 'description', 'ext', 'formats', 'fr', 'id', 'info_dict', 'md5', 'mp3', 'none', 'og:image', 're:^https?://.*\\.jpg', 'thumbnail', 'title', 'twitter:image', 'upload date', 'upload_date', 'url', 'vcodec', 'video url']

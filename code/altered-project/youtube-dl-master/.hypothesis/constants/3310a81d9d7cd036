@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\scte.py
+# hypothesis_version: 6.131.9
+
+['%smobile/data.js', "'", './/asset', '.mp4', '31484', '<h1>(.+?)</h1>', '>Sign Out<', 'Logging in', 'Unable to log in', 'Unable to login: %s', "\\'", 'asset id', 'class=["\\\']welcome\\b', 'context-(\\d+)', 'data', 'error message', 'id', 'info_dict', 'kind', 'on', 'only_matching', 'playlist_count', 'scorm', 'scte', 'skip', 'title', 'url', 'video_([^_]+)_', '|pageRedirect|']

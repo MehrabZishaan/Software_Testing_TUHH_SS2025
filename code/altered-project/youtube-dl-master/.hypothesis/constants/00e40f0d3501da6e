@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/spotify.py
+# hypothesis_version: 6.131.9
+
+[2083.605, 1000, 1000000000, '20201217', 'Bearer ', 'Episode', 'MinimalShow', 'ShowEpisodes', 'abr', 'accessToken', 'audio', 'audioPreview', 'authorization', 'coverArt', 'data', 'description', 'duration', 'episode', 'episodes', 'ext', 'extensions', 'externallyHosted', 'format', 'format_id', 'formats', 'height', 'id', 'info_dict', 'isoString', 'items', 'limit', 'md5', 'mp3', 'name', 'none', 'offset', 'operationName', 'persistedQuery', 'playlist_mincount', 'podcast', 'query', 'releaseDate', 'release_date', 'series', 'sha256Hash', 'show', 'sources', 'spotify', 'spotify:episode:', 'spotify:show', 'spotify:show:', 'thumbnails', 'title', 'totalMilliseconds', 'uri', 'url', 'variables', 'vcodec', 'width']

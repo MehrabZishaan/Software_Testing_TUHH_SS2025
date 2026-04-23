@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/bokecc.py
+# hypothesis_version: 6.131.9
+
+['%s_%s', './copy', './video/quality', 'BokeCC Video', 'CC视频', 'Invalid URL', 'ext', 'flv', 'format_id', 'formats', 'id', 'info_dict', 'player params', 'playurl', 'preference', 'query', 'siteid', 'title', 'uid', 'url', 'value', 'vid']

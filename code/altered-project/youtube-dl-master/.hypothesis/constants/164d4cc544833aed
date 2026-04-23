@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/dlf.py
+# hypothesis_version: 6.131.9
+
+[187, 252, 291, 336, 602, 3298, '03a3eb19', '1fc5d64a', '2ada145f', '47e1a096', '5e55e8c9', 'Deutschlandfunk', 'Deutschlandfunk Nova', 'On Stage', 'Sport', 'Sport am Samstag', 'button', 'channel', 'd9cc1856', 'data-audio', 'data-audio-diraid', 'data-audio-duration', 'data-audio-producer', 'data-audio-series', 'data-audio-src', 'data-audio-title', 'data-audioduration', 'data-audioimage', 'data-audioreference', 'data-audiotitle', 'description', 'deutschlandfunk', 'deutschlandfunk-nova', 'dlf', 'dlf:corpus', 'duration', 'ext', 'formats', 'id', 'info_dict', 'm3u8', 'm4a', 'mp3', 'none', 'og:description', 'og:title', 'params', 'playlist', 'playlist_mincount', 'series', 'skip', 'skip_download', 'thumbnail', 'title', 'twitter:description', 'twitter:title', 'uploader', 'url', 'vcodec', 'webpage_url']

@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\allocine.py
+# hypothesis_version: 6.131.9
+
+[144, 1385659800, 1397589900, 1404273600, ' - AlloCiné', '18635087', '19540403', '19544709', '19546517', '19550147', '20131128', '20140415', '20140702', 'Path', '_', 'added_at', 'data model', 'data-model="([^"]+)"', 'date', 'description', 'display_id', 'duration', 'ext', 'format_id', 'formats', 'hd', 'id', 'info_dict', 'ld', 'md', 'md5', 'mp4', 'quality', 're:http://.*\\.jpg', 'sources', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'video', 'videos', 'view_count']

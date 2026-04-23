@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\hentaistigma.py
+# hypothesis_version: 6.135.16
+
+['Inyouchuu Etsu Bonus', 'age_limit', 'ext', 'file\\s*:\\s*"([^"]+)"', 'id', 'info_dict', 'inyouchuu-etsu-bonus', 'md5', 'mp4', 'title', 'url', 'video url', 'wrapper url']

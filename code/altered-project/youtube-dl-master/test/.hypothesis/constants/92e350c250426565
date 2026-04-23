@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rockstargames.py
+# hypothesis_version: 6.135.16
+
+[1464876000, '11544', '20160602', 'Youtube', '^(\\d+)[pP]$', 'created', 'description', 'en_us', 'ext', 'files_processed', 'format_id', 'formats', 'height', 'id', 'info_dict', 'locale', 'md5', 'mp4', 'only_matching', 'resolution', 'screencap', 'src', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'video', 'video/mp4', 'youtube_id']

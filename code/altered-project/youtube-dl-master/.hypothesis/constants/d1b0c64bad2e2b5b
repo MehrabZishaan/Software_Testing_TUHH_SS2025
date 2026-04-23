@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\uol.py
+# hypothesis_version: 6.131.9
+
+[1470421860, 1470674520, '1080p', '15951931', '15954259', '20160805', '20160808', '360p', '720p', 'HLS', 'Large', 'Medium', 'Small', 'WEBM', 'Wlarge', 'Wmedium', 'Xlarge', 'description', 'duration', 'ext', 'format_id', 'formats', 'hls', 'id', 'info_dict', 'item', 'm3u8_native', 'md5', 'mediaId', 'mobile', 'mp4', 'only_matching', 'preference', 'publishDate', 'quality', 'r', 'revision', 'secureUrl', 'sign', 'tags', 'thumb', 'thumbnails', 'timestamp', 'title', 'token', 'uol.com.br', 'upload_date', 'url', 'ver', 'view_count', 'viewsQtty']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\techtalks.py
+# hypothesis_version: 6.135.16
+
+['-slides', '57758', '57758-slides', '_type', 'class', 'entries', 'ext', 'flv', 'id', 'info_dict', 'only_matching', 'params', 'play_path', 'playlist', 'presenter play path', 'rtmp url', 'skip_download', 'title', 'url']

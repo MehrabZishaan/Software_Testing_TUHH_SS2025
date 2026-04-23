@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\box.py
+# hypothesis_version: 6.131.9
+
+[1566320259, '20190820', '235196876', '510727257538', 'Authorization', 'Bearer ', 'Box config', 'BoxApi', 'Content-Type', 'MLS Video', 'X-Box-EndUser-API', 'X-Rep-Hints', 'X-Request-Token', '[dash]', 'access_token', 'application/json', 'created_at', 'created_by', 'description', 'download', 'ext', 'extension', 'fields', 'fileIDs', 'filesize', 'format_id', 'formats', 'id', 'info_dict', 'md5', 'mp4', 'name', 'read', 'requestToken', 'sharedName=', 'shared_link', 'shared_link=', 'size', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url']

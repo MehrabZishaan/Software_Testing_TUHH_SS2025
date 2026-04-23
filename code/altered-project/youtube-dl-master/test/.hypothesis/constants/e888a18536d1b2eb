@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\telegraaf.py
+# hypothesis_version: 6.135.16
+
+[1572805527, '-%s', '20191103', 'User-Agent', 'adaptive', 'article', 'dash', 'data', 'datecreated', 'description', 'duration', 'ext', 'format_id', 'formats', 'gaMItuoSeUg2', 'height', 'hls', 'http', 'id', 'info_dict', 'items', 'label', 'locations', 'm3u8', 'mp4', 'mpd', 'params', 'poster', 'progressive', 'query', 're:^https?://.*\\.jpg', 'skip_download', 'sources', 'src', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'videoId', 'videos', 'width']

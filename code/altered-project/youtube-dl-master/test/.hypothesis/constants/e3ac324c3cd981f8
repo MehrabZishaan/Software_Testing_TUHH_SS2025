@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\streamcloud.py
+# hypothesis_version: 6.135.16
+
+[b'Content-Type', b'application/x-www-form-urlencoded', '%s said: %s', '<h1[^>]*>([^<]+)<', '>File Not Found<', 'Referer', 'ext', 'file:\\s*"([^"]+)"', 'http_headers', 'id', 'image:\\s*"([^"]+)"', 'info_dict', 'md5', 'message', 'mp4', 'only_matching', 'skip', 'skp9j99s4bpz', 'streamcloud.eu', 'thumbnail', 'thumbnail URL', 'title', 'url', 'video URL']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/egghead.py
+# hypothesis_version: 6.131.9
+
+[304, 1481296768, '/lessons', '1196', '20161209', '432655', 'Downloading %s JSON', 'bestvideo', 'count:2', 'course', 'course lessons', 'dash', 'description', 'display_id', 'duration', 'egghead.io course', 'egghead.io lesson', 'egghead:course', 'egghead:lesson', 'ext', 'format', 'formats', 'hls', 'http_url', 'id', 'info_dict', 'lesson', 'lessons/', 'm3u8', 'media_urls', 'mp4', 'mpd', 'only_matching', 'params', 'playlist_count', 'plays_count', 'published_at', 're:^https?:.*\\.jpg$', 'series', 'series/', 'skip_download', 'summary', 'tag_list', 'tags', 'thumb_nail', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'view_count']

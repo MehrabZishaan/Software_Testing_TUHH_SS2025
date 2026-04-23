@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/walla.py
+# hypothesis_version: 6.131.9
+
+[3600, './duration', './items/item', './preview_pic', './qualities/quality', './src', './subtitles/subtitle', './synopsis', './title', '2642630', '^(?P<height>\\d+)[Pp]', 'description', 'display_id', 'duration', 'ext', 'flv', 'format_id', 'formats', 'heb', 'height', 'id', 'info_dict', 'page_url', 'params', 'play_path', 'player_url', 're:^https?://.*\\.jpg', 'skip_download', 'srt', 'subtitles', 'thumbnail', 'title', 'url', 'עברית']

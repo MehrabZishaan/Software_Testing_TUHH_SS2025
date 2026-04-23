@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\zapiks.py
+# hypothesis_version: 6.131.9
+
+[528, 1359044972, './channel/item', './jwplayer:image', './jwplayer:source', '20130124', '80798', 'UserComments:(\\d+)', 'UserPlays:(\\d+)', '^(?P<height>\\d+)[pP]', 'comment count', 'comment_count', 'description', 'display_id', 'duration', 'ext', 'file', 'format_id', 'formats', 'height', 'id', 'info_dict', 'jwplayer', 'label', 'md5', 'mp4', 'only_matching', 'thumbnail', 'timestamp', 'title', 'upload date', 'uploadDate', 'upload_date', 'url', 'video id', 'view count', 'view_count']

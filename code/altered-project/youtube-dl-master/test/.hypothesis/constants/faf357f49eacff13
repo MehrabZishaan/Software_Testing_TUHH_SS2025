@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\clipsyndicate.py
+# hypothesis_version: 6.135.16
+
+[612, './/param', '4629301', 'Brick Briscoe', 'Downlaoding player', 'duration', 'ext', 'flvars', 'flvars: "(.*?)"', 'id', 'info_dict', 'location', 'md5', 'mp4', 'name', 'only_matching', 're:^https?://.+\\.jpg', 'thumbnail', 'title', 'trackList/track', 'url', 'value']

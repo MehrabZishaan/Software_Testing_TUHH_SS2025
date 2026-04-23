@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/yapfiles.py
+# hypothesis_version: 6.131.9
+
+['_hd', 'deleted.jpg', 'duration', 'ext', 'file%s', 'format_id', 'formats', 'hd', 'height', 'https?:%s', 'id', 'info_dict', 'json', 'length', 'main', 'md5', 'mp4', 'only_matching', 'player', 'player url', 'playlist', 'poster', 'quality', 'ref', 'sd', 'thumbnail', 'title', 'type', 'url', 'vMDE1NjcyNDUt0413', 'Ролик удален']

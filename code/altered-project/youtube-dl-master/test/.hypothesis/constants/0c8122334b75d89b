@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\theweatherchannel.py
+# hypothesis_version: 6.135.16
+
+[1469018835, '$in', '-', '20160720', 'Content-Type', '_', 'application/json', 'assetName', 'cc_url', 'dal', 'data', 'description', 'display_id', 'duration', 'en-US', 'ext', 'f4m', 'format_id', 'formats', 'id', 'info_dict', 'jpg', 'language', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'name', 'og:description', 'only_matching', 'params', 'providerid', 'providername', 'publishdate', 'query', 'seometa', 'subtitles', 'thumbnails', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'variants']

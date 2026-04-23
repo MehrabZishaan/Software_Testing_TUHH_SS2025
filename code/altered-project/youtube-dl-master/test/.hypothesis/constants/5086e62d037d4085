@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\swrmediathek.py
+# hypothesis_version: 6.135.16
+
+[2602, 3366, 5305, '20140515', '20140516', '20140520', '284670', '990030', '?hdcore=3.7.0', 'Audio', 'SWR 2', 'SWR Fernsehen', 'SWR odysso', 'Video', 'acodec', 'attr', 'channel_idkey', 'channel_title', 'description', 'duration', 'entry_descl', 'entry_durat', 'entry_etype', 'entry_image_16_9', 'entry_media', 'entry_pdatet', 'entry_title', 'ext', 'f4m', 'format_id', 'formats', 'hds', 'hls', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'mp3', 'mp4', 'name', 'none', 'quality', 're:^http:.*\\.jpg$', 're:http://.*\\.jpg', 'skip', 'sub', 'thumbnail', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'val0', 'val1', 'val2', 'vcodec']

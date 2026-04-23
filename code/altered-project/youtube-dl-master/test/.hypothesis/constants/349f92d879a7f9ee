@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rumble.py
+# hypothesis_version: 6.135.16
+
+[1571611968, '%s-%sp', '20191020', 'author', 'bitrate', 'channel', 'channel_url', 'duration', 'ext', 'format_id', 'formats', 'height', 'i', 'id', 'info_dict', 'md5', 'mp4', 'name', 'only_matching', 'pubDate', 'request', 'tbr', 'thumbnail', 'timestamp', 'title', 'ua', 'upload_date', 'url', 'v', 'v5pv5f', 'video']

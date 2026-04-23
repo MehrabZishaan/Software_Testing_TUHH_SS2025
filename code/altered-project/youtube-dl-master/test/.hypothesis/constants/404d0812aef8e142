@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\academicearth.py
+# hypothesis_version: 6.135.16
+
+['AcademicEarth:Course', 'Laws of Nature', '_type', 'description', 'entries', 'id', 'info_dict', 'laws-of-nature', 'playlist', 'playlist_count', 'title', 'url']

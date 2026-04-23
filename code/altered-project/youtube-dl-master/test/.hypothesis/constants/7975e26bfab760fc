@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\traileraddict.py
+# hypothesis_version: 6.135.16
+
+[' - Trailer Addict', '%3F', '&fileurl=(.+)', '&image=(.+?)&', ',', '/', '76184', '<title>(.+?)</title>', '?', 'Download url', 'description', 'ext', 'fvar', 'fvarhd', 'id', 'info_dict', 'md5', 'movie', 'mp4', 'thumbnail', 'thumbnail url', 'title', 'trailer_name', 'url', 'video id', 'video title', 'view count', 'view_count']

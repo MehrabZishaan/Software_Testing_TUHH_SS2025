@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/tiktok.py
+# hypothesis_version: 6.131.9
+
+[10216, 1538248586, '%sAddr', '%sCount', '188294915489964032', '20180929', '6606727368545406213', 'Referer', 'Setting up session', 'Zureeal', '_', '_signature', 'author', 'aweme_list', 'comment', 'comment_count', 'cover', 'createTime', 'data', 'desc', 'description', 'digg', 'download', 'duration', 'ext', 'extractor_key', 'formats', 'height', 'http_headers', 'id', 'info_dict', 'itemInfo', 'itemStruct', 'like_count', 'md5', 'mp4', 'nickname', 'pageProps', 'play', 'playlist_mincount', 'props', 're:^https?://.*', 'repost_count', 'share', 'stats', 'statusCode', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'video', 'view_count', 'width']

@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\sonyliv.py
+# hypothesis_version: 6.131.9
+
+[185, 403, 1000, 2016, 1586632091, ' - ', '%s-%d', '.m3u8', '.mpd', '/DASH/', '/HLS/', '1.4', '1.5', '1.6', '1000022678', '20200411', 'ALL/GETTOKEN', 'Achaari Cheese Toast', 'Geoblocked Country', 'IN', 'IN/DETAIL/', 'containers', 'creationDate', 'dash', 'description', 'duration', 'episode', 'episodeNumber', 'episodeTitle', 'episode_number', 'ext', 'formats', 'hls', 'http_headers', 'id', 'info_dict', 'isEncrypted', 'longDescription', 'message', 'metadata', 'mp4', 'only_matching', 'params', 'posterURL', 'release_year', 'resultObj', 'season', 'season_number', 'security_token', 'shortDescription', 'skip_download', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'videoURL', 'year']

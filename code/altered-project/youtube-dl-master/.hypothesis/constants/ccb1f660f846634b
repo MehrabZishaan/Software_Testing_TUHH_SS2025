@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/funimation.py
+# hypothesis_version: 6.131.9
+
+[401, 403, '%s - %s', '%s said: %s', '/player/(\\d+)', '210051', '91144', 'Authorization', 'Logging in', 'Token %s', 'al:web:url', 'description', 'detail', 'display_id', 'episode', 'episodeNum', 'episode_number', 'error', 'errors', 'ext', 'format_id', 'formats', 'funimation', 'hls', 'id', 'info_dict', 'items', 'm3u8', 'mp4', 'og:description', 'og:video:secure_url', 'og:video:url', 'only_matching', 'params', 'password', 'pinst_id', 're:https?://.*\\.jpg', 'role-play', 'season', 'seasonNum', 'season_id', 'season_number', 'series', 'seriesId', 'showName', 'skip_download', 'src', 'thumbnail', 'title', 'title data', 'token', 'url', 'username', 'video id', 'videoTitle', 'videoType', 'video_id']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/xbef.py
+# hypothesis_version: 6.131.9
+
+['./file', './image', '5119', '<h1[^>]*>(.*?)</h1>', 'Retrieving config', 'age_limit', 'ext', 'id', 'info_dict', 'md5', 'mp4', 're:^http://.*\\.jpg', 'thumbnail', 'title', 'url']

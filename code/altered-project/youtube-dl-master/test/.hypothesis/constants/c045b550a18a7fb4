@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\bravotv.py
+# hypothesis_version: 6.135.16
+
+[1552591860, '/', '20190314', 'HNK2IC', 'NBCU-BRAV', 'ThePlatform', '_type', 'account_pid', 'adobePassRequestorId', 'adobePassResourceId', 'auth', 'bravo', 'bravotv', 'default_clip', 'description', 'drupal settings', 'entitlement', 'epL0pmK1kQlT', 'episode_num', 'episode_number', 'ext', 'force_smil_url', 'guid', 'id', 'ie_key', 'info_dict', 'ls_playlist', 'ls_tve', 'm3u', 'manifest', 'mbr', 'md5', 'mp4', 'only_matching', 'progressive', 'rating', 'release_pid', 'season_num', 'season_number', 'switch', 'timestamp', 'title', 'true', 'tve_adobe_auth', 'upload_date', 'uploader', 'url', 'url_transparent', 'video_metadata']

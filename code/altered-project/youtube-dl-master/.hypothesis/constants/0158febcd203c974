@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/radiode.py
+# hypothesis_version: 6.131.9
+
+['abr', 'acodec', 'asr', 'bitRate', 'broadcast', 'description', 'ext', 'formats', 'id', 'info_dict', 'is_live', 'logo100x100', 'mp3', 'name', 'ndr2', 'params', 'picture4TransUrl', 'picture4Url', 'radio.de', 're:^https?://.*\\.png', 'sampleRate', 'shortDescription', 'skip_download', 'streamContentFormat', 'streamUrl', 'streamUrls', 'thumbnail', 'title', 'url']

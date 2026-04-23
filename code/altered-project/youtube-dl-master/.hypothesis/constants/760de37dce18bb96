@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\skynewsarabia.py
+# hypothesis_version: 6.131.9
+
+[281.6, 2119, 1448559336, 1448697198, '1200', '1600', '20151126', '20151128', '794549', '794844', '794902', 'LimelightMedia', 'VIDEO', '_type', 'article', 'categories', 'date', 'description', 'duration', 'ext', 'flv', 'headline', 'id', 'ie_key', 'imageUrl', 'info_dict', 'inlineItems', 'limelight media id', 'limelight:media:%s', 'mediaAsset', 'params', 'playlist_mincount', 'runTime', 'skip_download', 'skynewsarabia:video', 'summary', 'tags', 'thumbnail', 'timestamp', 'title', 'topicTitle', 'type', 'upload_date', 'url', 'url_transparent', 'video', 'videoUrl', 'webpage_url']

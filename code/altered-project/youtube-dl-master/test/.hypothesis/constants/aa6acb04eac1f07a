@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\springboardplatform.py
+# hypothesis_version: 6.135.16
+
+[193, 1409132328, '(https?://)cdn\\.', './/item', './description', './title', '.m3u8', '20140827', '981017', '\\1hls.', 'bitrate', 'content', 'description', 'duration', 'error_video.mp4', 'ext', 'fileSize', 'filesize', 'format_id', 'formats', 'height', 'hls', 'http', 'id', 'id_2', 'index', 'index_2', 'info_dict', 'item', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'protocol', 'tbr', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'width']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/cloudflarestream.py
+# hypothesis_version: 6.131.9
+
+['.', 'bytehighway.net', 'bytehighway.net/', 'dash', 'ext', 'formats', 'hls', 'https://%s/%s/', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'manifest/video.', 'mp4', 'mpd', 'only_matching', 'params', 'skip_download', 'sub', 'thumbnail', 'title', 'url', 'videodelivery.net']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/tf1.py
+# hypothesis_version: 6.131.9
+
+[1738, 1560273989, '13641379', '20190611', 'Replay', '_type', 'bestvideo', 'data', 'date', 'decoration', 'description', 'duration', 'episode', 'episode_number', 'ext', 'format', 'id', 'image', 'info_dict', 'intégrale', 'label', 'mp4', 'only_matching', 'params', 'programLabel', 'programSlug', 'publicPlayingInfos', 'quotidien', 'season', 'season_number', 'series', 'skip_download', 'slug', 'sources', 'streamId', 'tags', 'thumbnails', 'timestamp', 'title', 'upload_date', 'url', 'url_transparent', 'variables', 'videoBySlug', 'wat:', 'width']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/discoveryvr.py
+# hypothesis_version: 6.131.9
+
+['%s - %s', 'allVideos', 'bootstrap data', 'cdnUriM3U8', 'description', 'display_id', 'duration', 'episode', 'ext', 'format_id', 'formats', 'hd', 'id', 'info_dict', 'md5', 'mobi', 'mp4', 'runTime', 'sd', 'series', 'showTitle', 'slug', 'thumbnail', 'title', 'unicode_escape', 'url', 'utf-8', 'videos', 'webVideoUrlHd', 'webVideoUrlSd']

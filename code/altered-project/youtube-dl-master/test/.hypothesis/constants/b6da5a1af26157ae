@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\beeg.py
+# hypothesis_version: 6.135.16
+
+[383, 1391813355, ',', '-', '1546225636701', '20140207', '5416503', 'Sultry Striptease', '^(\\d+)[pP]$', 'age_limit', 'api.', 'beeg version', 'code', 'data=pc_XX__%s_0', 'date', 'desc', 'description', 'display_id', 'duration', 'e', 'ext', 'format_id', 'formats', 'height', 'https:', 'id', 'info_dict', 'md5', 'mp4', 'only_matching', 'ps_name', 's', 'series', 't', 'tags', 'timestamp', 'title', 'upload_date', 'url', 'v', '{DATA_MARKERS}']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/lego.py
+# hypothesis_version: 6.131.9
+
+[128, 180, 270, 320, 360, 451, 480, 540, 640, 720, 960, 1280, '%s_%s', '-', 'AgeFrom', 'De kleine puppy', 'Description', 'Episode', 'F4M', 'Format', 'GeneratedCoverImage', 'GeneratedThumbnail', 'High', 'Highest', 'Id', 'InvariantId', 'Length', 'Low', 'Lowest', 'M3U8', 'Medium', 'NetstoragePath', 'Quality', 'Season', 'SeasonTitle', 'SubFileId', 'Title', 'Url', 'Video', 'VideoFileId', 'VideoFormats', 'VideoVersion', 'abr', 'age_limit', 'countries', 'description', 'duration', 'episode_number', 'ext', 'format_id', 'formats', 'height', 'id', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'nl', 'params', 'quality', 're:^https://.+\\.srt$', 'season', 'season_number', 'skip_download', 'srt', 'subtitles', 'thumbnail', 'title', 'url', 'videoId', 'width']

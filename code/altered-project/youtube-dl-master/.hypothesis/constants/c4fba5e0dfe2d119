@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\downloader\hls.py
+# hypothesis_version: 6.131.9
+
+['#', '#ANVATO-SEGMENT-INFO', '#EXT-X-BYTERANGE', '#EXT-X-KEY', '#EXT-X-MAP:', '#UPLYNK-SEGMENT', ',ad', ',segment', '>8xq', '@', 'AES-128', 'IV', 'KEY', 'METHOD', 'NONE', 'Range', 'URI', '^https?://', '_decryption_key_url', 'ad_frags', 'bytes=%d-%d', 'end', 'filename', 'fragment_index', 'fragment_retries', 'hlsnative', 'http_headers', 'ignore', 'is_live', 'start', 'test', 'total_frags', 'type=ad', 'type=master', 'url', 'utf-8']

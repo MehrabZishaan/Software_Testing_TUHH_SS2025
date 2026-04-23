@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/rtvnh.py
+# hypothesis_version: 6.131.9
+
+[200, '%s/%s', '/manifest.f4m', '/playlist.m3u8', '131946', 'ext', 'format_id', 'formats', 'hds', 'hls', 'http://', 'id', 'image', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'play_path', 'protocol', 're:^https?:.*\\.jpg$', 'rtmp', 'rtmp://', 'rtsp', 'rtsp://', 'status', 'thumbnail', 'title', 'url']

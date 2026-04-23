@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/performgroup.py
+# hypothesis_version: 6.131.9
+
+[1000, 1511533477, '-%d', '20171124', '?hdcore', 'Origin', 'Referer', '_fmt', 'abr', 'audioRate', 'bitrate', 'bootstrap', 'config', 'content', 'dataSource', 'description', 'duration', 'ext', 'fileSize', 'filesize', 'format_id', 'formats', 'fps', 'hds', 'height', 'hls', 'http', 'id', 'info_dict', 'json', 'm3u8_native', 'md5', 'media', 'mp4', 'poster', 'publishedTime', 'sourceItems', 'tbr', 'thumbnail', 'timestamp', 'title', 'type', 'upload_date', 'url', 'uuid', 'vbr', 'vcodec', 'video', 'videoFrameRate', 'videoRate', 'videos', 'vod', 'width']

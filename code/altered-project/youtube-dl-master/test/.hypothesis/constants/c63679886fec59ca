@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\litv.py
+# hypothesis_version: 6.135.16
+
+['%s said: %s', 'Accept', 'Content-Type', 'VOD data', 'VOD00041606', 'VOD00041610', 'VOD00044841', 'application/json', 'assetId', 'categories', 'category', 'contentId', 'contentType', 'description', 'episode', 'episode_number', 'errorMessage', 'ext', 'force_noplaylist', 'formats', 'fullpath', 'hls', 'http_headers', 'id', 'imageFile', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'name', 'noplaylist', 'params', 'playlist_count', 're:https?://.*\\.jpg$', 'seasonList', 'secondaryMark', 'skip', 'thumbnail', 'title', 'url', 'utf-8', 'video data', 'watchDevices', '{}', '芈月傳第1集\u3000霸星芈月降世楚國', '花千骨', '花千骨第1集']

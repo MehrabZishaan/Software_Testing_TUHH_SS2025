@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\imggaming.py
+# hypothesis_version: 6.131.9
+
+[403, '/vod/', '?eventId=', 'Accept-Encoding', 'Authorization', 'Bearer ', 'Content-Type', 'Logging in', 'Realm', 'Url', 'application/json', 'authorisationToken', 'dash', 'dce.', 'description', 'duration', 'en_US', 'event/', 'formats', 'hls', 'http_headers', 'https://%s/video/%s', 'id', 'identity', 'is_live', 'lang', 'live', 'login', 'm3u8', 'm3u8_native', 'messages', 'mp4', 'name', 'noplaylist', 'playerUrlCallback', 'playlist', 'secret', 'stream', 'subtitles', 'tags', 'thumbnail', 'thumbnailUrl', 'title', 'url', 'video', 'videos', 'vod/playlist/', 'vods', 'x-api-key']

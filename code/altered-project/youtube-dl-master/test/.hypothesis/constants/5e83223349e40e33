@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\reuters.py
+# hypothesis_version: 6.135.16
+
+['"%s"\\s*:\\s*"([^"]+)"', ',/(\\d+)\\?f=(\\d+)', '368575562', '3gp', 'container', 'duration', 'ext', 'flv', 'format_id', 'formats', 'hls', 'id', 'info_dict', 'm3u8_native', 'md5', 'method', 'mobile', 'mp4', 'seconds', 'thumb', 'thumbnail', 'title', 'url', 'video data']

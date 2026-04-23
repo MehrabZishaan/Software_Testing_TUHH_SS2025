@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\corus.py
+# hypothesis_version: 6.135.16
+
+[1000, 1486392197, '.', '20170206', '870923331648', 'Accept', 'CA', 'Failed to parse JSON', 'GeoLocationBlocked', 'Number', 'application/json', 'availableDate', 'bestvideo', 'bigbrothercanada', 'byId', 'defaultThumbnailUrl', 'description', 'disneychannel', 'disneyen', 'disneyfr', 'disneylachaine', 'drm', 'duration', 'en', 'episode', 'episode_number', 'etcanada', 'exception', 'expected_warnings', 'ext', 'file', 'food', 'foodnetwork', 'format', 'formats', 'fr', 'globaltv', 'id', 'image', 'info_dict', 'metadata', 'migration/', 'mp4', 'only_matching', 'params', 'pl1$', 'pl1$show', 'season', 'season_number', 'series', 'seriesplus', 'show', 'skip_download', 'sources', 'subtitles', 'thumbnail', 'timestamp', 'title', 'tracks', 'type', 'upload_date', 'url']

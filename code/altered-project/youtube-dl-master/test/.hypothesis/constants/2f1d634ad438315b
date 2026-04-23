@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\hidive.py
+# hypothesis_version: 6.135.16
+
+['%s said: %s', '%s-hls', '%s/%s', 'Email', 'Key', 'Logging in', 'None', 'Password', 'PlayerId', 'RegionRestricted', 'Title', 'bitrates', 'ccFiles', 'e(\\d+)', 'episode number', 'episode_number', 'ext', 'formats', 'hidive', 'hls', 'id', 'info_dict', 'key', 'login form', 'm3u8_native', 'mp4', 'params', 'renditions', 'restrictionReason', 's(\\d+)', 'season number', 'season_number', 'series', 'skip', 'skip_download', 'subtitles', 'title', 'url']

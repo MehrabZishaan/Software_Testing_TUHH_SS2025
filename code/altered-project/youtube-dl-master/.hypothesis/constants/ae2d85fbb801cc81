@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\hungama.py
+# hypothesis_version: 6.131.9
+
+[2000, '%s - %s', '2931166', 'Aks', 'Content-Type', 'IN', 'Kitni Haseen Zindagi', 'Lucky Ali', 'X-Requested-With', 'XMLHttpRequest', '_country', 'album', 'album_image', 'album_name', 'artist', 'c', 'common', 'content_id', 'date', 'ext', 'file', 'formats', 'get_video_mdn_url', 'hls', 'id', 'img_src', 'info_dict', 'm', 'm3u8_native', 'md5', 'media_url', 'mp4', 'only_matching', 'preview_link', 'release_year', 'response', 'singer_name', 'song_name', 'stream_url', 'thumbnail', 'title', 'track', 'url']

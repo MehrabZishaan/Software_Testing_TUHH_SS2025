@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\xvideos.py
+# hypothesis_version: 6.135.16
+
+[108, '%s said: %s', '%s-%s', '169', '4588838', 'Biker Takes his Girl', 'age_limit', 'duration', 'ext', 'flv', 'flv_url=(.+?)&', 'format_id', 'formats', 'hls', 'id', 'info_dict', 'low', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'preference', 'quality', 'thumbnail', 'thumbnails', 'title', 'url', 'urlhigh', 'urllow', 'video URL']

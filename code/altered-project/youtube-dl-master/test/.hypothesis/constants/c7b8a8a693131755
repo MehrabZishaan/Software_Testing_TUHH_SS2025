@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\vidlii.py
+# hypothesis_version: 6.135.16
+
+[212, 360, '%dp', '(\\d+)\\.mp4', '20171107', '20200927', '2Ng8Abj2Fkl', '<date>([^<]+)', '<h1>([^<]+)</h1>', 'APPle5auc31995', 'Film & Animation', 'Jan', 'News & Politics', 'VidLii', 'Videogames', 'Vidlii', 'Vidlii is against me', 'average rating', 'average_rating', 'categories', 'category', 'comment count', 'comment_count', 'datePublished', 'des_text', 'description', 'duration', 'duration\\s*:\\s*(\\d+)', 'ext', 'format_id', 'formats', 'height', 'id', 'info_dict', 'md5', 'mp4', 'only_matching', 're:https://.*.jpg', 'tJluaH4BJ3v', 'tags', 'test', 'thumbnail', 'title', 'twitter:description', 'twitter:image', 'upload date', 'upload_date', 'uploader', 'uploader_url', 'url', 'video:duration', 'view count', 'view_count']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\groupon.py
+# hypothesis_version: 6.135.16
+
+['%s', '20160405', 'Groupon', 'Ooyala', 'Youtube', '_type', 'add_ie', 'baseURL', 'carousel', 'dealVideos', 'description', 'duration', 'entries', 'ext', 'fk6OhWpXgIQ', 'groupon', 'id', 'info_dict', 'md5', 'media', 'mp4', 'ooyala', 'ooyala:%s', 'params', 'payload', 'playlist', 'provider', 'skip_download', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'youtube']

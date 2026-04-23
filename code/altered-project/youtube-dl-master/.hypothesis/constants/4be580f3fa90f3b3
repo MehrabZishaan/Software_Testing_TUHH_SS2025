@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/camwithher.py
+# hypothesis_version: 6.131.9
+
+[240, 2010, '20160322', '5644', 'Comments\\s*:\\s*(\\d+)', 'MileenaK', 'Periscope Tease', 'Views\\s*:\\s*(\\d+)', '[\\s-]', 'age_limit', 'comment count', 'comment_count', 'description', 'duration', 'ext', 'flv', 'id', 'info_dict', 'mp4:%s.mp4', 'no_resume', 'only_matching', 'params', 'skip_download', 'title', 'upload date', 'upload_date', 'uploader', 'url', 'video id', 'view count', 'view_count']

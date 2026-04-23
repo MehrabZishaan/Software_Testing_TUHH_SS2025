@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/sbs.py
+# hypothesis_version: 6.131.9
+
+[308, 1408613220, '%s said: %s', '20140821', 'ComingSoon', 'Expired', 'Forbidden', 'SBSC', 'ThePlatform', '_rFBPRPO4pMR', '_type', 'description', 'duration', 'error', 'errorCode', 'ext', 'force_smil_url', 'html', 'id', 'ie_key', 'info_dict', 'intranetAccessOnly', 'md5', 'mp4', 'only_matching', 'progressive', 're:http://.*\\.jpg', 'relatedItemsURL', 'releaseUrls', 'results', 'sbs.com.au', 'standard', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'url_transparent']

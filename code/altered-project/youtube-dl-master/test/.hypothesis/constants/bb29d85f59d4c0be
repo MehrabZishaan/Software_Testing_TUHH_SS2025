@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\voicerepublic.py
+# hypothesis_version: 6.135.16
+
+[1556, '2296', 'archived_duration', 'description', 'display_id', 'duration', 'ext', 'format_id', 'formats', 'id', 'image_url', 'info_dict', 'm4a', 'md5', 'media_links', 'none', 'only_matching', 'play_count', 'talk', 'teaser', 'thumbnail', 'title', 'url', 'vcodec', 'view_count']

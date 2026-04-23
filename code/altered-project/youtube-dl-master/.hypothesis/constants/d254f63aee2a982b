@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\lifenews.py
+# hypothesis_version: 6.131.9
+
+[1344154740, 1427961840, 1430825520, ' - Life.ru', '%s (Видео %s)', '%s-video%s', '152125', '153461', '153461-video1', '153461-video2', '20120805', '20150402', '20150505', '98736', 'Life.ru', '_type', 'description', 'ext', 'format_id', 'formats', 'http:', 'id', 'image', 'info_dict', 'life', 'life:embed', 'm3u8', 'm3u8_native', 'master', 'md5', 'mp4', 'only_matching', 'options', 'original', 'playlist', 'preference', 're:http://.*\\.jpg', 'thumbnail', 'timestamp', 'title', 'upload date', 'upload_date', 'url', 'url_transparent', 'value', 'view count', 'view_count', '{}']

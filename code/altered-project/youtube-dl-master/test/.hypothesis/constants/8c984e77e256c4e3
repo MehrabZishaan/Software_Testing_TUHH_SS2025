@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\gazeta.py
+# hypothesis_version: 6.135.16
+
+['%s?p=embed', '205566', '252048', 'EaglePlatform', 'add_ie', 'description', 'ext', 'id', 'info_dict', 'md5', 'mp4', 'only_matching', 're:^https?://.*\\.jpg', 'skip', 'thumbnail', 'title', 'url', 'video id', 'video not found']

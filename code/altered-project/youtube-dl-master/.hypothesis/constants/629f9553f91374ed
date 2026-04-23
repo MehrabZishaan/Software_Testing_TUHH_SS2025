@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\packtpub.py
+# hypothesis_version: 6.131.9
+
+[400, 401, 404, 1490918400, '%s/summary', '%s/toc', '/', '20170331', '20530', '9781787122215', 'Authorization', 'Bearer ', 'Project Intro', 'This video is locked', '_type', 'about', 'access', 'chapter', 'chapter_id', 'chapter_number', 'chapters', 'contentType', 'coverImage', 'data', 'description', 'ext', 'id', 'ie_key', 'info_dict', 'md5', 'message', 'mp4', 'only_matching', 'packtpub', 'password', 'playlist_count', 'publicationDate', 'sections', 'summary', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'url_transparent', 'username', 'video']

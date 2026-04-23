@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\cjsw.py
+# hypothesis_version: 6.135.16
+
+['%s/%s', '20170620', 'Freshly Squeezed', 'audio id', 'audio url', 'description', 'episode_id', 'ext', 'formats', 'id', 'info_dict', 'md5', 'mp3', 'name', 'none', 'only_matching', 'program', 'series', 'title', 'url', 'vcodec']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\sport5.py
+# hypothesis_version: 6.135.16
+
+[228, './Categories', './Category', './Description', './Duration', './Error', './Name', './PosterIMG', './PosterLinks', './Title', 'bitrate', 'categories', 'clipId=([\\w-]+)', 'description', 'duration', 'ext', 'formats', 'height', 'id', 'info_dict', 'mp4', 'name', 's5-SiXxx1-hKh2', 's5-Y59xx1-GUh2', 'skip', 'thumbnails', 'title', 'url', 'vbr', 'video id', 'width', 'ולנסיה-קורדובה 0:3']

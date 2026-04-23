@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rbmaradio.py
+# hypothesis_version: 6.131.9
+
+[128, 192, 256, 2452, 1307103164, '%s - %s', '20110603', 'abr', 'audioURL', 'cbr', 'description', 'duration', 'episodes', 'ext', 'format_id', 'formats', 'id', 'imageURL', 'info_dict', 'json data', 'landscape', 'longTeaser', 'md5', 'mp3', 'none', 'publishedAt', 're:^https?://.*\\.jpg', 'showTitle', 'show_id', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'vcodec']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/googlepodcasts.py
+# hypothesis_version: 6.131.9
+
+[2901, 1609606800, '(?s)(\\[.+\\])', '1', '20210102', 'WWDTM New Year 2021', 'creator', 'data', 'description', 'duration', 'ext', 'f.req', 'google:podcasts', 'google:podcasts:feed', 'id', 'info_dict', 'md5', 'mp3', 'ncqJEe', 'oNjqVe', 'playlist_mincount', 'series', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url']

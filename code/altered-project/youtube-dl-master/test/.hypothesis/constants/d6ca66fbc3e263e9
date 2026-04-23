@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\eroprofile.py
+# hypothesis_version: 6.135.16
+
+['1133519', '3733775', '<h1[^>]*>(.+?)</h1>', 'Requires login', 'Video not found', 'age_limit', 'display_id', 'eroprofile', 'ext', 'id', 'info_dict', 'login redirect url', 'm4v', 'md5', 'p/report/video/(\\d+)', 'password', 're:https?://.*\\.jpg', 'sexy babe softcore', 'sexy-babe-softcore', 'skip', 'thumbnail', 'title', 'url', 'username', 'video id']

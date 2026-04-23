@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\aws.py
+# hypothesis_version: 6.135.16
+
+['%Y%m%dT%H%M%SZ', '%s Credential=%s/%s', '%s:%s\n', ', ', '/', ';', '?', 'AWS4', 'AWS4-HMAC-SHA256', 'Accept', 'Authorization', 'GET', 'Host', 'Signature=%s', 'SignedHeaders=%s', 'X-Amz-Date', 'X-Amz-Security-Token', 'X-Api-Key', 'access_key', 'application/json', 'aws4_request', 'execute-api', 'https://%s%s%s', 'secret_key', 'session_token', 'uri', 'us-east-1', 'utf-8']

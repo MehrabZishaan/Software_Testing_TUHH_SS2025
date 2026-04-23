@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\yesjapan.py
+# hypothesis_version: 6.131.9
+
+[1416391590, '20141119', '726497834', 'Resolving final URL', 'class', 'datetime="([^"]+)"', 'description', 'ext', 'format_id', 'formats', 'id', 'info_dict', 'md5', 'mp4', 'pm-submit-data', 'sd', 'thumbnail', 'timestamp', 'title', 'upload date', 'upload_date', 'url']

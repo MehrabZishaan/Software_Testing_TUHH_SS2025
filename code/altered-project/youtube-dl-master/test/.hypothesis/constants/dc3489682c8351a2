@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\moviezine.py
+# hypothesis_version: 6.135.16
+
+['205866', 'Oculus - Trailer 1', 'description', 'ext', 'file', 'file: "(.+?)",', 'format_id', 'formats', 'id', 'image', 'image: "(.+?)",', 'info_dict', 'mp4', 'quality', 're:http://.*\\.jpg', 'sd', 'thumbnail', 'title', 'title: "(.+?)",', 'url']

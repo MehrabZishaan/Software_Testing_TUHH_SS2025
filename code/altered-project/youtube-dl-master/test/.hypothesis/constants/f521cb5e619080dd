@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\mediaset.py
+# hypothesis_version: 6.135.16
+
+[1414.26, 6565.007, 1478532900, 1527326245, '+', ',', './/video', '20161107', '20180526', 'C5', 'Canale 5', 'Episode', 'F309013801000501', 'FAFU000000661824', 'HD', 'Hello Goodbye', 'M3U+none', 'MPEG-DASH+none', 'MPEG4', 'Matrix', 'Quarta puntata', 'R4', 'Rete 4', 'SD', '\\1\\2', 'assetTypes', 'brandTitle', 'channel', 'description', 'duration', 'episode_number', 'eu', 'ext', 'fields', 'formats', 'id', 'info_dict', 'mbr', 'md5', 'mediasetprogram$%s', 'mp4', 'numberOfViews', 'only_matching', 'programGuid', 'publishInfo', 'quality', 'season_number', 'series', 'src', 'subtitles', 'thumbnail', 'timestamp', 'title', 'true', 'tvSeason%sNumber', 'tvSeasonNumber', 'upload_date', 'uploader', 'uploader_id', 'url', 'view_count']

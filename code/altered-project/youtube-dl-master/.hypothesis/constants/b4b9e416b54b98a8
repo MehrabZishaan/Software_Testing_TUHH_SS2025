@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/sky.py
+# hypothesis_version: 6.131.9
+
+[1567112345, '10871916', '20190829', '6058004172001', 'BrightcoveNew', 'Ooyala', 'RC9PQUaJ6', '_type', 'add_ie', 'brightcove', 'data-account-id', 'data-player-id', 'data-provider', 'data-sdc-video-id', 'data-token-required', 'data-video-id', 'description', 'embed_token', 'ext', 'id', 'ie_key', 'info_dict', 'md5', 'mp4', 'og:description', 'only_matching', 'ooyala', 'ooyala:%s', 'playlist_count', 'sdc element', 'sky:news', 'sky:sports', 'sky:sports:news', 'timestamp', 'title', 'true', 'upload_date', 'uploader_id', 'url', 'url_transparent', 'video data', '{}']

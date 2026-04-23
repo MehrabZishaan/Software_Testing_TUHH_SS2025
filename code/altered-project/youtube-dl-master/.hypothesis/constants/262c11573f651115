@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/audioboom.py
+# hypothesis_version: 6.131.9
+
+[4000.99, '7398103', 'Asim Chaudhry', 'audio', 'audio url', 'audio_artist', 'audio_title', 'audioboo:channel', 'author', 'author_url', 'clip store', 'clips', 'description', 'duration', 'ext', 'formattedDescription', 'id', 'info_dict', 'json', 'md5', 'mp3', 'og:audio:artist', 'og:audio:title', 'og:title', 'only_matching', 'title', 'uploader', 'uploader url', 'uploader_url', 'url', 'weibo:audio:duration', '{}']

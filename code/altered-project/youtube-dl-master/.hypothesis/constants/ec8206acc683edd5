@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/faz.py
+# hypothesis_version: 6.131.9
+
+[1000, ',', '.', '12610585', 'AVERAGEBITRATE', 'CODEC', 'DURATION', 'ENCODINGS', 'FILENAME', 'HIGH', 'HQ', 'LOW', 'STILL/STILL_BIG', 'description', 'duration', 'encodings', 'ext', 'extern', 'faz.net', 'format_id', 'formats', 'height', 'id', 'info_dict', 'media', 'mp4', 'only_matching', 'perform url', 'quality', 'tbr', 'thumbnail', 'title', 'url', 'vcodec', 'width']

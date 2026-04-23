@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/cnn.py
+# hypothesis_version: 6.131.9
+
+[135, '20130609', '20130821', '20140209', '20141221', '20141222', '20160819', 'CNN', 'add_ie', 'cnn url', 'cnn-vh.akamaihd.net', 'data-url="(.+?)"', 'data_src', 'default', 'description', 'duration', 'edition', 'expected_warnings', 'ext', 'f4m', 'host', 'id', 'info_dict', 'md5', 'media_src', 'money', 'mp4', 'only_matching', 'params', 'skip_download', 'title', 'upload_date', 'url', "video:\\s*'([^']+)'"]

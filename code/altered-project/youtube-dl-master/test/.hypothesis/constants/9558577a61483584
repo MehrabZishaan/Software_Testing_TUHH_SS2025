@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\atttechchannel.py
+# hypothesis_version: 6.135.16
+
+['11316', '20140127', 'description', 'display_id', 'ext', 'flv', 'id', 'info_dict', 'mediaid\\s*=\\s*(\\d+)', 'params', 'skip_download', 'thumbnail', 'title', 'upload date', 'upload_date', 'url', 'video URL', 'video id']

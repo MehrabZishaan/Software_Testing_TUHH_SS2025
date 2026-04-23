@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/sevenplus.py
+# hypothesis_version: 6.131.9
+
+[403, 1512106377, 5303576322001, '20171201', '5303576322001', '7plus', 'MTYS7-003', 'Mighty Ships', 'S7 E3 - Wind Surf', 'Wind Surf', 'accountId', 'appId', 'bestvideo', 'componentData', 'componentType', 'csai', 'deliveryId', 'description', 'deviceType', 'episode', 'episode_number', 'error_code', 'ext', 'format', 'id', 'infoPanel', 'info_dict', 'items', 'market-id', 'media', 'mp4', 'name', 'only_matching', 'params', 'platformType', 'ref:', 'referenceId', 'rule', 'season_number', 'series', 'seriesLogo', 'shortSynopsis', 'skip_download', 'sources', 'src', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'videoType', 'vod', 'web']

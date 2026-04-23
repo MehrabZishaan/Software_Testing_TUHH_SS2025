@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/ninecninemedia.py
+# hypothesis_version: 6.131.9
+
+['$include', '9c9media', 'BroadcastDateTime', 'CA', 'Constraints', 'ContentPackages', 'Desc', 'Duration', 'Episode', 'Genres', 'HasClosedCaptions', 'Height', 'Id', 'Images', 'Media', 'Name', 'Number', 'Season', 'Security', 'ShortDesc', 'Tags', 'Type', 'Url', 'Width', '[HasClosedCaptions]', 'categories', 'contentpackages/%s/', 'dash', 'description', 'duration', 'en', 'episode_number', 'ext', 'f4m', 'formats', 'hds', 'height', 'hls', 'id', 'm3u8', 'm3u8_native', 'manifest.', 'mp4', 'mpd', 'season', 'season_id', 'season_number', 'series', 'srt', 'subtitles', 'tags', 'thumbnails', 'timestamp', 'title', 'url', 'vtt', 'width']

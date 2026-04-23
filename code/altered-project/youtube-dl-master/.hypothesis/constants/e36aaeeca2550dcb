@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\freesound.py
+# hypothesis_version: 6.131.9
+
+[130.233, 1000, '-hq.mp3', '-lq.mp3', '194503', '20130715', '<a[^>]+>([^<]+)', 'audio', 'audio:artist', 'audio:title', 'channels info', 'description', 'duration', 'ext', 'format_note', 'formats', 'id', 'info_dict', 'md5', 'miklovan', 'mp3', 'quality', 'song title', 'song url', 'sound_date', 'tags', 'title', 'upload_date', 'uploader', 'url']

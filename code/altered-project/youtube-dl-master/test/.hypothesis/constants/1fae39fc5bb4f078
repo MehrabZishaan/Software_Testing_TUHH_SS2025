@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\ntvru.py
+# hypothesis_version: 6.135.16
+
+[136, 172, 1496, 2590, 5592, './%sfile', './%ssize', './data/description', './data/title', './data/video', './id', './splash', './totaltime', './views', '//', '1126480', '746000', '747480', '750370', '751482', 'description', 'duration', 'ext', 'filesize', 'formats', 'hi', 'http', 'id', 'info_dict', 'md5', 'mp4', 'ntv.ru', 'only_matching', 're:^http://.*\\.jpg', 'thumbnail', 'title', 'url', 'video', 'video id', 'video:iframe', 'view_count', 'webm']

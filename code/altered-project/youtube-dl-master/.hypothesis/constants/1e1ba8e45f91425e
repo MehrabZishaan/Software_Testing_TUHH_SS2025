@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/steam.py
+# hypothesis_version: 6.131.9
+
+['+', '-hd', '1', '105600', '20140617', '2029566', '2040428', 'AAD Productions', 'AtomicAgeDogGames', 'FILENAME', 'FRONTIERS - Trapping', 'MOVIE_NAME', 'Terraria', 'Terraria 1.2 Trailer', 'Terraria 1.3 Trailer', 'X8kpJBlzD2E', 'YOUTUBE_VIDEO_ID', 'Youtube', '_type', 'apphub_AppName', 'data-%s%s-source', 'data-poster', 'description', 'ext', 'fileID', 'flash vars', 'flv', 'format_id', 'formats', 'gameID', 'highlight element', 'id', 'ie_key', 'info_dict', 'mature_content', 'md5', 'movie_(\\d+)', 'mp4', 'params', 'playlist', 'playlist_index', 'playlistend', 'steampowered.com', 'thumbnail', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'video id', 'webm', 'workshopItemTitle']

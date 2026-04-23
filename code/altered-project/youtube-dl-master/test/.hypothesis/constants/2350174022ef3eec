@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\bpb.py
+# hypothesis_version: 6.135.16
+
+['%s-%s', '297', '_high', 'description', 'ext', 'format_id', 'format_note', 'formats', 'high', 'id', 'info_dict', 'low', 'md5', 'mp4', 'preference', 'src', 'title', 'url']

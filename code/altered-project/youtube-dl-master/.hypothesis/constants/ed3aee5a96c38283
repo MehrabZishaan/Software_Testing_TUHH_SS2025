@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/tv5unis.py
+# hypothesis_version: 6.131.9
+
+[10.01, 5587.034, 1370, 'CA', 'Le voyage de Fanny', 'LimelightMedia', 'Watatatow', '_type', 'age_limit', 'collection', 'count:1', 'count:3', 'count:4', 'data', 'description', 'duration', 'episodeNumber', 'episode_number', 'ext', 'fr', 'geo_countries', 'id', 'id: %s', 'ie_key', 'info_dict', 'limelight:media:', 'md5', 'mediaId', 'mp4', 'name', 'productById', 'query', 'rating', 'seasonNumber', 'season_number', 'series', 'subtitles', 'tags', 'title', 'tv5unis', 'tv5unis:video', 'url', 'url_transparent', 'videoElement']

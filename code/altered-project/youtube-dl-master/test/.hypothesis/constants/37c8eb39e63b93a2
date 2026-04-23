@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\gaia.py
+# hypothesis_version: 6.135.16
+
+[936, 1447707266, ', ', '20151116', '89351', '89356', 'Authorization', 'Bearer ', 'auth', 'bcHLS', 'body', 'captions', 'comment_count', 'created', 'description', 'dislike_count', 'display_id', 'down_count', 'duration', 'episode', 'episode_number', 'ext', 'fields', 'fivestar', 'formats', 'gaia', 'id', 'info_dict', 'jwt', 'like_count', 'mediaUrls', 'messages', 'mp4', 'nid', 'params', 'password', 'path', 'season', 'season_id', 'season_number', 'series', 'series_nid', 'skip_download', 'subtitles', 'success', 'teaser', 'textTracks', 'timestamp', 'title', 'up_count', 'upload_date', 'url', 'username', 'value', 'video/']

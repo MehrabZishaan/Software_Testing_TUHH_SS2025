@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\fifa.py
+# hypothesis_version: 6.131.9
+
+[902, 8165, 1404777600, '20140708', 'FIFA Tournaments', 'Goal', 'Highlights', 'Preconnect Link', '_match_valid_url', 'backgroundImage', 'categories', 'dateOfRelease', 'description', 'duration', 'ext', 'formats', 'id', 'info_dict', 'locale', 'm3u8', 'm3u8_native', 'mp4', 'params', 'playURL', 'preplayParameters', 'release_date', 'release_timestamp', 'skip_download', 'src', 'subtitles', 'thumbnail', 'title', 'url', 'videoCategory', 'videoSubcategory']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/internazionale.py
+# hypothesis_version: 6.131.9
+
+[1424354635, 1535528954, '-ita', '1', '20150219', '20180829', '265968', '761344', 'bestvideo', 'dash', 'description', 'display_id', 'ext', 'format', 'formats', 'hls', 'id', 'info_dict', 'job-id', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'mpd', 'params', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'value', 'video id', 'video path', 'video-path', 'video-title']

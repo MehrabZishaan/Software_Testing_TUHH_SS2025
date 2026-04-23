@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/fujitv.py
+# hypothesis_version: 6.131.9
+
+[180, 300, 320, 360, 640, 720, 800, 1200, 1280, 2000, 'abr/pc_html5/%s.m3u8', 'formats', 'height', 'id', 'mp4', 'tbr', 'thumbnail', 'title', 'width']

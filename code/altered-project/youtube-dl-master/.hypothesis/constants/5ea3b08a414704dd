@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/nintendo.py
+# hypothesis_version: 6.131.9
+
+[60.326, 2324.758, 'Ooyala', 'add_ie', 'code', 'duration', 'ext', 'flv', 'id', 'info_dict', 'mp4', 'params', 'playlist_count', 'skip_download', 'title', 'url']

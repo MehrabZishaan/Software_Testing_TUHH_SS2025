@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\nfl.py
+# hypothesis_version: 6.131.9
+
+[1608009755, '20201215', '899441', 'Anvato', 'NFL', 'audio', 'description', 'entityId', 'ext', 'formats', 'id', 'imageSrc', 'info_dict', 'is_live', 'jpg', 'live', 'm3u8', 'mcpID', 'md5', 'mp3', 'mp4', 'nfl-c-article__title', 'nfl.com', 'nfl.com:article', 'none', 'og:title', 'only_matching', 'playlist', 'playlist_count', 'posterImage', 'thumbnail', 'thumbnails', 'timestamp', 'title', 'twitter:title', 'upload_date', 'uploader', 'url', 'vcodec', 'video config']

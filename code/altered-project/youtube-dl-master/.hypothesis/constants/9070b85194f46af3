@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/xstream.py
+# hypothesis_version: 6.131.9
+
+[1430473209, './atom:entry', './atom:link', './atom:published', './atom:summary', './atom:title', './media:content', './media:group', './xt:splash', '20150501', '86588', 'Otto Wollertsen', 'app', 'atom', 'bitrate', 'description', 'ext', 'flv', 'format_id', 'formats', 'height', 'href', 'http://xstream.dk/', 'id', 'info_dict', 'md5', 'media', 'mov', 'mp4:%s', 'only_matching', 'original', 'partner_id', 'play_path', 'playpath', 'preference', 'rel', 'rtmp-%d', 'tbr', 'thumbnails', 'timestamp', 'title', 'upload date', 'upload_date', 'url', 'width', 'xt']

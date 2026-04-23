@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/tvn24.py
+# hypothesis_version: 6.131.9
+
+[',(\\d+)\\.html', '1584444', '1771763', 'data-quality', 'data-share-params', 'description', 'ext', 'format_id', 'formats', 'height', 'id', 'info_dict', 'json', 'md5', 'mp4', 'only_matching', 'p', 'params', 're:https?://.*', 'share params', 'skip_download', 'thumbnail', 'title', 'url', 'video id', '{}']

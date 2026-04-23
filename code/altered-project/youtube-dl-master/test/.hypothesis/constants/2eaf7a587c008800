@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\arcpublishing.py
+# hypothesis_version: 6.135.16
+
+[100, 1000, '%s-%d', '/cfx/st', '[_x]%d[_-](\\d+)', 'acodec', 'adn', 'advancelocal', 'answers', 'app', 'arcpublishing:%s:%s', 'basic', 'bitrate', 'bonnier', 'bostonglobe', 'cfx/st', 'cmg', 'created_date', 'data-org', 'data-uuid', 'demo', 'description', 'duration', 'en', 'ext', 'filesize', 'format_id', 'formats', 'gmg', 'gruponacion', 'headlines', 'height', 'hls', 'id', 'infobae', 'is_live', 'live', 'm3u8', 'm3u8_native', 'mco', 'mp4', 'mp4:', 'none', 'nzme', 'only_matching', 'play_path', 'pmn', 'preference', 'prisa', 'promo_image', 'raycom', 'rtmp-%d', 'smil', 'spectator', 'status', 'stream_type', 'streams', 'subheadlines', 'subtitles', 'tbr', 'tbt', 'tgam', 'thumbnail', 'timestamp', 'title', 'tronc', 'ts', 'url', 'urls', 'uuid', 'vbr', 'vcodec', 'wapo', 'washpost', 'width', 'wweek']

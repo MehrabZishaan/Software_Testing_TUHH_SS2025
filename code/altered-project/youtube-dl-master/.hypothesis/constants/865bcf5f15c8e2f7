@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\caffeine.py
+# hypothesis_version: 6.131.9
+
+[3145, 1654702180, '20220608', 'FOUR_PLUS', 'NINE_PLUS', 'SEVENTEEN_PLUS', 'TWELVE_PLUS', 'TsuSurf', 'age_limit', 'bestvideo', 'broadcast_info', 'broadcast_start_time', 'broadcast_title', 'comment_count', 'content_duration', 'content_rating', 'duration', 'ext', 'format', 'formats', 'id', 'info_dict', 'is_live', 'like_count', 'm3u8', 'mp4', 'name', 'params', 'preview_image_path', 'tags', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'user', 'username', 'video_url', 'view_count']

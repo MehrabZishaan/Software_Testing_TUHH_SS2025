@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/youjizz.py
+# hypothesis_version: 6.131.9
+
+[2874, '" controls', '"controls', '2189178', '<title>(.+?)</title>', 'Zeichentrick 1', '[]', '^(\\d+)[pP]', 'age_limit', 'duration', 'embed_id', 'encodings', 'ext', 'filename', 'format_id', 'formats', 'height', 'hls', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'name', 'only_matching', 'quality', 'title', 'uploader', 'url']

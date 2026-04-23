@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\coub.py
+# hypothesis_version: 6.131.9
+
+[4.6, 1428527772, '%s said: %s', '%s-%s-%s', '%s-audio', '20150408', '5u5n1', 'Artyom Loskutnikov', 'The Matrix Moonwalk', 'age_limit', 'age_restricted', 'artyom.loskutnikov', 'audio', 'audio_url', 'channel', 'coub:5u5n1', 'created_at', 'duration', 'error', 'ext', 'file_versions', 'filesize', 'format_id', 'formats', 'high', 'html5', 'id', 'info_dict', 'iphone', 'like_count', 'likes_count', 'low', 'med', 'mobile', 'mp4', 'none', 'only_matching', 'permalink', 'picture', 'preference', 'published_at', 'quality', 'recoubs_count', 'repost_count', 'size', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'vcodec', 'video', 'view_count', 'views_count', 'views_increase_count']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\izlesene.py
+# hypothesis_version: 6.135.16
+
+[95.395, 253.666, 1000, '%sp', '17997', '20061112', '20140702', '7599694', 'age_limit', 'comment_count', 'description', 'duration', 'ext', 'format_id', 'formats', 'height', 'http:', 'id', 'info_dict', 'level', 'md5', 'media', 'mp4', 'parlayankiz', 'pelikzzle', 'posterURL', 're:^https://.*\\.jpg', 're:^https?://.*\\.jpg', 'sd', 'source', 'streams', 'thumbnail', 'timestamp', 'title', 'upload date', 'uploadDate', 'upload_date', 'uploader', 'uploader_id', 'url', 'value', 'videoTitle', 'videoViewCount', 'view_count']

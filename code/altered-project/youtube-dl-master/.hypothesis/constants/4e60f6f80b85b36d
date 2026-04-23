@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\ntvde.py
+# hypothesis_version: 6.131.9
+
+[400, 4020, 1422892797, '14438086', '20150202', 'alt_title', 'description', 'duration', 'ext', 'flash', 'format_id', 'formats', 'headline', 'hls', 'html5VideoPoster', 'http://video.n-tv.de', 'id', 'info', 'info_dict', 'intro', 'kicker', 'm3u8_native', 'md5', 'mobile', 'mp4', 'n-tv.de', 'player data', 'tbr', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'video', 'videoM3u8', 'videoMp4']

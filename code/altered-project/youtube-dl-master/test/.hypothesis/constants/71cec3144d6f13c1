@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\discovery.py
+# hypothesis_version: 6.135.16
+
+[401, 403, '3020a40c2356a645b4b4', 'Authorization', 'Authorized Networks', 'Bearer ', 'US', 'a', 'access_token', 'authRel', 'authorization', 'client_id', 'content/videos', 'description', 'duration', 'embed', 'eosAf', 'eosAn', 'ext', 'fields', 'id', 'info_dict', 'mp4', 'nonce', 'only_matching', 'params', 'redirectUri', 'show.name', 'show_slug', 'skip_download', 'slug', 'streaming/video/', 'title', 'url']

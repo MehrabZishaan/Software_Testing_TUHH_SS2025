@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/bild.py
+# hypothesis_version: 6.131.9
+
+[196, ',view=json.bild.html', '.bild.html', '38184146', 'Bild.de', 'clipList', 'description', 'duration', 'durationSec', 'ext', 'id', 'info_dict', 'md5', 'mp4', 'poster', 'src', 'srces', 'thumbnail', 'title', 'url']

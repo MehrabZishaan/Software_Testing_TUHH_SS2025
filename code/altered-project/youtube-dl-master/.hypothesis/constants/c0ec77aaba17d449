@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/palcomp3.py
+# hypothesis_version: 6.131.9
+
+[188, 210, '20161107', '3162927', '358396', 'Conde do Forró', 'Maiara e Maraisa', 'PalcoMP3:artist', 'PalcoMP3:song', 'PalcoMP3:video', 'Youtube', '_pD1nR2qqPg', 'add_ie', 'artist', 'artistID', 'data', 'description', 'duration', 'ext', 'formats', 'hls', 'id', 'info_dict', 'm3u8_native', 'md5', 'mp3', 'mp3File', 'mp4', 'music', 'musicID', 'musics', 'name', 'nodes', 'playlist_mincount', 'plays', 'protocol', 'query', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'view_count', 'youtubeID']

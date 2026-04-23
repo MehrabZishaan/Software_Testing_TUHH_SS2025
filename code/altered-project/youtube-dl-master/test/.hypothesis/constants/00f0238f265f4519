@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\goshgay.py
+# hypothesis_version: 6.135.16
+
+['299069', '<h2>(.*?)<', 'DIESEL SFW XXX Video', 'age_limit', 'duration', 'ext', 'flashvars', 'flv', 'flv_url', 'id', 'info_dict', 'md5', 're:^http://.*\\.jpg$', 'thumbnail', 'title', 'url', 'url_bigthumb']

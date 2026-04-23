@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\bloomberg.py
+# hypothesis_version: 6.131.9
+
+[': Video$', 'TS', 'best[format_id^=hds]', 'description', 'ext', 'flv', 'format', 'formats', 'hds', 'hls', 'id', 'info_dict', 'mp4', 'muxing_format', 'only_matching', 'params', 'streams', 'thumbnail', 'title', 'url']

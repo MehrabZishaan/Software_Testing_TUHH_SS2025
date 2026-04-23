@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\amcnetworks.py
+# hypothesis_version: 6.135.16
+
+[1605904350, '$episode', '$episodeTitle', '$season', '$show', '$xmlns', '%s - %s', '-Auth', '20201120', '4Lq1dzOnZGt0', 'AMC', 'AMCN', 'BBCA', 'IFC', 'M_UwQC/media/', 'SUNDANCE', 'Season %d - %s', 'WETV', 'age_limit', 'amc', 'auth', 'bbcamerica', 'data', 'description', 'episode', 'episode_number', 'ext', 'formats', 'id', 'ifc', 'info_dict', 'm3u', 'manifest', 'mbr', 'mp4', 'only_matching', 'params', 'pid', 'properties', 'rating', 'ratings', 'season_number', 'series', 'skip_download', 'subtitles', 'sundancetv', 'timestamp', 'title', 'true', 'upload_date', 'uploader', 'url', 'videoCategory', 'videoPid', 'wetv']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/ivideon.py
+# hypothesis_version: 6.131.9
+
+['/tv/camera/%s/%s/', 'Ivideon TV', 'camera', 'camera name', 'camera_id', 'camera_name', 'config', 'currentCameraInfo', 'demo', 'description', 'ext', 'flv', 'format_id', 'formats', 'hi', 'id', 'info_dict', 'is_live', 'ivTvAppOptions', 'ivideon', 'low', 'mid', 'misc', 'name', 'only_matching', 'params', 'q', 'quality', 'server', 'sessionId', 'skip_download', 'title', 'url']

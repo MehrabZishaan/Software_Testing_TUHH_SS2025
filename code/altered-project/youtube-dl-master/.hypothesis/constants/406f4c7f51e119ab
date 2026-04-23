@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/abcotvs.py
+# hypothesis_version: 6.131.9
+
+[128, 360, 640, 1421118520, 1472756695, '20150113', '20160901', '214814', '472548', '6abc', '?', 'abc11', 'abc13', 'abc30', 'abc7', 'abc7chicago', 'abc7news', 'abc7ny', 'abcotvs', 'abcotvs:clips', 'abr', 'caption', 'data', 'date', 'description', 'display_id', 'duration', 'dynamicSource', 'ext', 'featuredMedia', 'format_id', 'formats', 'height', 'hls', 'https', 'id', 'image', 'info_dict', 'kabc', 'key', 'kfsn', 'kgo', 'ktrk', 'length', 'linkText', 'm3u8', 'meta', 'mp4', 'only_matching', 'otv.web.%s.story', 'params', 'pubDate', 'publishedKey', 'results', 'skip_download', 'source', 'station', 'thumbnail', 'thumbnailURL', 'timestamp', 'title', 'upload_date', 'url', 'video', 'videoURL', 'wabc', 'width', 'wls', 'wpvi', 'wtvd']

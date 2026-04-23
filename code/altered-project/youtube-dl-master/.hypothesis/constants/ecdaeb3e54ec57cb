@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\zingmp3.py
+# hypothesis_version: 6.131.9
+
+[207, 255, '://mp3.zing.vn/', '://zingmp3.vn/', 'Bảo Thy', 'K-ICM, RYO', 'Lâu Đài Tình Ái', 'Special Album', 'Sương Hoa Đưa Lối', 'VN', 'Xa Mãi Xa', 'ZO8ZF7C7', 'ZWZB9WAB', 'ZWZBWDAF', '^(\\d+)p', '_type', 'album', 'album_artist', 'album|playlist', 'artist', 'artists_names', 'bai-hat|video-clip', 'data', 'data path', 'data-xml="([^"]+)', 'duration', 'ext', 'format_id', 'formats', 'height', 'hls', 'id', 'info', 'info_dict', 'items', 'lrc', 'lyric', 'm3u8_native', 'md5', 'mp3', 'mp3.zing.vn', 'mp4', 'mp4-', 'msg', 'name', 'none', 'only_matching', 'origin', 'play_song', 'playlist', 'playlist_count', 're:^https?://.+\\.jpg', 'resolution', 'source', 'subtitles', 'tbr', 'thumbnail', 'title', 'track', 'url', 'vcodec', 'zingmp3', 'zingmp3:album']

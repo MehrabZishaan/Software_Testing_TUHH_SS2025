@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/cda.py
+# hypothesis_version: 6.131.9
+
+[126, 137, 720, 1080, 5554, '%s player_data', '%s player_json', '.2cda.pl', '.3cda.pl', '.cda.mp4', '.cda.pl', '.mp4', '.mp4/upstream', '/a/validatebirth', '/upstream', '/video/', '1273454c4', '57413289', '5749950c', 'Confirming age', 'Content-Type', 'Referer', '_ADC', '_CDA', '_CXD', '_IKSDE', '_Q5', '_QWE', '_XDDD', 'adc.mp4', 'age_limit', 'average_rating', 'boniek61', 'cda.pl', 'cda.player', 'crash404', 'default', 'description', 'duration', 'dzien', 'ext', 'file', 'format_id', 'formats', 'height', 'html5', 'http', 'http://www.cda.pl/', 'https://', 'id', 'info_dict', 'md5', 'miesiac', 'module', 'module_id', 'mp4', 'only_matching', 'player_data', 'rating', 'rating_value', 'return', 'rok', 'rot_13', 'thumbnail', 'title', 'uggc', 'uploader', 'url', 'video', 'view_count']

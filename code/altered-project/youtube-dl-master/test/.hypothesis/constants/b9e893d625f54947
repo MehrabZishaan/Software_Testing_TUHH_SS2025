@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\weibo.py
+# hypothesis_version: 6.135.16
+
+[480, 720, '%03d', '1440*900*24', '2', '4189191225395228', '<title>(.+?)</title>', 'Fp6RGfbff', 'Gecko57,0,0,0', 'Referer', 'Revisiting webpage', '_rand', 'a', 'browser', 'c', 'cb', 'confidence', 'cross_domain', 'data', 'ext', 'fonts', 'formats', 'fp', 'from', 'gen_callback', 'height', 'id', 'incarnate', 'info_dict', 'js_code', 'media_info', 'mp4', 'nick-name', 'os', 'page_info', 'passport.weibo.com', 'plugins', 'screenInfo', 'screen_name', 'status', 'status_title', 'stream_url', 't', 'tid', 'title', 'undefined', 'uploader', 'url', 'user', 'video_sources', 'visit the page', 'w', 'weibo', '午睡当然是要甜甜蜜蜜的啦', '柴犬柴犬']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\gamespot.py
+# hypothesis_version: 6.135.16
+
+['.m3u8', '.mp4', 'adaptive_dash', 'adaptive_stream', 'dash', 'description', 'display_id', 'ext', 'format_id', 'formats', 'gs-2300-6410818', 'gs-2300-6424837', 'guid', 'hls', 'hls-', 'http', 'http-', 'id', 'info_dict', 'm3u8_native', 'manifest_url', 'md5', 'mp4', 'only_matching', 'protocol', 'skip', 'thumbnail', 'title', 'url', 'video data', 'videoStreams']

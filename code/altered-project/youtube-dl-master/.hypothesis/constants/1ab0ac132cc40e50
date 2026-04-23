@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rtlnl.py
+# hypothesis_version: 6.131.9
+
+[30.474, 661.08, 1167.96, 1424039400, 1437233400, 1461951000, 1593293400, ' - %s', '"thumb_base_url"', '/sz=([0-9]+)', '/sz=[0-9]+x([0-9]+)', '20150215', '20150718', '20160429', '20200627', '404', 'RTL Nieuws', 'abstracts', 'description', 'duration', 'ext', 'formats', 'height', 'hls', 'id', 'info_dict', 'material', 'md5', 'meta', 'mp4', 'name', 'only_matching', 'original_date', 'params', 'poster_base_url', 'rtl.nl', 'rtl.nl and rtlxl.nl', 'skip', 'skip_download', 'synopsis', 'thumbnail', 'thumbnail height', 'thumbnail width', 'thumbnails', 'timestamp', 'title', 'upload_date', 'url', 'videohost', 'videopath', 'width']

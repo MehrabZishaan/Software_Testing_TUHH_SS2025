@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\drtuber.py
+# hypothesis_version: 6.135.16
+
+['%s count', '1740434', '<a title="([^"]+)"', '<title>([^<]+) - \\d+', 'Babe', 'Blonde', 'Erotic', 'Outdoor', 'Softcore', 'Solo', 'age_limit', 'aid', 'categories', 'comment', 'comment_count', 'comments_count', 'dislike', 'dislike_count', 'display_id', 'domain_id', 'duration', 'duration_format', 'embed', 'ext', 'files', 'format_id', 'formats', 'hq', 'id', 'info_dict', 'like', 'like_count', 'md5', 'mp4', 'only_matching', 'poster="([^"]+)"', 'quality', 'rate_dislikes', 'rate_likes', 're:https?://.*\\.jpg$', 'thumbnail', 'title', 'url', 'vid']

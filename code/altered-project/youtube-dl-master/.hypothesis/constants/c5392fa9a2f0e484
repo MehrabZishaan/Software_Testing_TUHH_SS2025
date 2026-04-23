@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\minoto.py
+# hypothesis_version: 6.131.9
+
+['1', 'bitrate', 'codecs', 'container', 'description', 'filesize', 'format_id', 'format_note', 'formats', 'height', 'hls', 'id', 'mp4', 'name', 'name-short', 'player_id', 'profile', 'tbr', 'thumbnail', 'title', 'url', 'video-files', 'video-metadata', 'video-poster', 'width']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\regiotv.py
+# hypothesis_version: 6.135.16
+
+['.//image', './/video', '395808', 'GetHTML5VideoData', 'Wir in Ludwigsburg', 'description', 'ext', 'http://v.telvi.de/', 'id', 'info_dict', 'key', 'mp4', 'only_matching', 'soap', 'thumbnail', 'title', 'url', 'utf-8', 'video url', 'xsi']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/trutv.py
+# hypothesis_version: 6.131.9
+
+['auth_required', 'description', 'display_id', 'episode', 'episodeNum', 'episode_number', 'ext', 'height', 'id', 'images', 'info', 'info_dict', 'isAuthRequired', 'mediaId', 'mp4', 'params', 'publicationDate', 'seasonNum', 'season_number', 'series', 'series/clip', 'showTitle', 'site_name', 'skip_download', 'srcUrl', 'thumbnails', 'timestamp', 'title', 'truTV', 'url', 'width']

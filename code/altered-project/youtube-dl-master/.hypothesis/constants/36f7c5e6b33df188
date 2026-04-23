@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\ustudio.py
+# hypothesis_version: 6.131.9
+
+['%s-%dp', '20111107', 'DeN7VdYRDKhP', 'Tony Farley', 'Uw7G1kMCe65T', 'Uxu2my9bgSph', 'description', 'display_id', 'duration', 'ext', 'format_id', 'formats', 'height', 'id', 'image', 'images', 'info_dict', 'keywords', 'md5', 'mp4', 'name', 'tags', 'thumbnail', 'thumbnails', 'title', 'transcodes', 'upload date', 'upload_date', 'uploader', 'uploader_id', 'url', 'ustudio', 'ustudio:embed', 'video', 'videos', 'width']

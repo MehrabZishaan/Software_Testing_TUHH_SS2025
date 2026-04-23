@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/r7.py
+# hypothesis_version: 6.131.9
+
+['description', 'duration', 'ext', 'format_id', 'formats', 'hls', 'http', 'id', 'info_dict', 'like_count', 'likes', 'm3u8_native', 'md5', 'media_duration', 'media_url', 'media_url_hls', 'mp4', 'none', 'only_matching', 'protocol', 'thumb', 'thumbnail', 'title', 'url', 'vcodec', 'video id', 'view_count', 'views']

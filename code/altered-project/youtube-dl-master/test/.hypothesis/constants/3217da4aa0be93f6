@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\mdr.py
+# hypothesis_version: 6.135.16
+
+[134, 250, 1000, 3239, 4628, 4876, 1482541200, 1607823300, '-', './%sUrl', './assets/asset', './bitrateAudio', './bitrateVideo', './duration', './fileSize', './frameHeight', './frameWidth', './mediaType', './rights', './title', './type', '/', '100', '128372', '1312272', '19636', '20161224', '20201213', '404 not found', '8182', 'DE', 'HDS', 'HLS', 'KIKA', 'MDR.DE and KiKA', 'MP4', 'ZDF', '\\/', 'abr', 'audio', 'data url', 'description', 'download', 'duration', 'ext', 'f4m', 'file size', 'filesize', 'format_id', 'formats', 'height', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'media type', 'mp3', 'mp4', 'none', 'only_matching', 'params', 'progressiveDownload', 'skip', 'skip_download', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'vbr', 'vcodec', 'width']

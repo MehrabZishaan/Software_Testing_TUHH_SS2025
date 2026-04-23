@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/npr.py
+# hypothesis_version: 6.131.9
+
+[402, '$text', '446928052', '446929930', '449974205', '533198237', '533201718', 'altImageUrl', 'apiKey', 'audio', 'duration', 'expected_warnings', 'ext', 'fields', 'format', 'format_id', 'formats', 'hls', 'hlsUrl', 'id', 'info_dict', 'json', 'list', 'm3u8', 'm3u8_native', 'md5', 'mp3', 'mp4', 'multimedia', 'only_matching', 'playlist', 'playlist_count', 'quality', 'smil', 'story', 'stream', 'threegp', 'thumbnail', 'title', 'url']

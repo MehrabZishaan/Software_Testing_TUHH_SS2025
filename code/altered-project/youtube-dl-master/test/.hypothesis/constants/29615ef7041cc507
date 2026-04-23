@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\threeqsdn.py
+# hypothesis_version: 6.135.16
+
+[888.032, 401, 1500334803, '%dp', '-', '20170717', '3Q SDN', '3qsdn', 'Video Ads', 'Video Ads Demo', 'abr', 'acodec', 'aspect', 'count:1', 'dash', 'description', 'duration', 'eng', 'expected_warnings', 'ext', 'format_id', 'formats', 'height', 'hls', 'http', 'id', 'info_dict', 'is_live', 'label', 'live', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'mpd', 'none', 'only_matching', 'params', 'poster', 'preference', 'progressive', 'skip_download', 'source_preference', 'sources', 'src', 'streamContent', 'subtitles', 'tbr', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'vbr', 'vcodec', 'vlength', 'width']

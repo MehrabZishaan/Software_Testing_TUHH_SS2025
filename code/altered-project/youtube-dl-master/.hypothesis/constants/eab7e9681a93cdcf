@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\audimedia.py
+# hypothesis_version: 6.131.9
+
+[74022, 1448354940, '(\\d+)k', '-', '1565', '20151124', '?hdcore=3.4.0', 'abr', 'audio_bitrate', 'bitrate', 'description', 'download_url', 'duration', 'e', 'embed[]', 'ext', 'file', 'format_id', 'formats', 'hds', 'height', 'hls', 'http-%s', 'id', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'publication_date', 'raw payload', 'results', 's', 'stream_url', 'stream_url_hds', 'stream_url_hls', 'subtitle', 'thumbnail', 'thumbnail_image', 'timestamp', 'title', 'upload_date', 'url', 'vbr', 'video_bitrate', 'video_versions', 'view_count', 'width']

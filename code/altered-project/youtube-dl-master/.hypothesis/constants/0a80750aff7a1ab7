@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rbgtum.py
+# hypothesis_version: 6.131.9
+
+['(https://.+?\\.m3u8)', '2022/S/fpv', '2022/W/set', 'I2DL/12349/PRES', 'SET FSMPIC', 'cpp/22128', 'ext', 'formats', 'fvv-info/16130/CAM', 'hls', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'noplaylist', 'params', 'playlist_count', 'series', 'title', 'url']

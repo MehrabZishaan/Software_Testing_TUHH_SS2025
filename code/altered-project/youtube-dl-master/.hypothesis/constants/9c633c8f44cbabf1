@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\sportdeutschland.py
+# hypothesis_version: 6.131.9
+
+[16106.36, 31397, ' - ', '.m3u8', '.smil', 'Teil %d', '_type', 'access_token', 'asset', 'body', 'categories', 'date', 'description', 'display_id', 'duration', 'entries', 'ext', 'formats', 'id', 'images', 'info_dict', 'is_live', 'label', 'mp4', 'multi_video', 'noplaylist', 'only_matching', 'params', 'permalink', 'playlistId', 'playlist_count', 'published_at', 'seconds', 'section', 'skip_download', 'teaser', 'thumbnail', 'timestamp', 'title', 'true', 'url', 'uuid', 'videos', 'view_count', 'views']

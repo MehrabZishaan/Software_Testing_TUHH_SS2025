@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\newstube.py
+# hypothesis_version: 6.135.16
+
+[31.05, '-', '-%dp', 'Height', 'Src', 'Type', 'Width', 'codecs', 'codecs="([^"]+)"', 'description', 'duration', 'ext', 'ff', 'format_id', 'formats', 'guid', 'height', 'http', 'id', 'info_dict', 'md5', 'mp4', 'og:description', 'og:image', 'og:image:secure_url', 'og:title', 'sha1', 'thumbnail', 'title', 'twitter:image', 'twitter:title', 'url', 'video GUID', 'width']

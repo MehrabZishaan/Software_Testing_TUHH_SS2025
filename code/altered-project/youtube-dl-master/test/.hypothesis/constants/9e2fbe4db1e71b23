@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\xboxclips.py
+# hypothesis_version: 6.135.16
+
+[26800000, '%s%.2d%s', '/video.php', '20140807', '>Size: ([^<]+)<', '>Views: (\\d+)<', 'duration', 'ext', 'file size', 'filesize_approx', 'gamertag', 'id', 'info_dict', 'md5', 'mp4', 'og:title', 'only_matching', 'title', 'twitter:title', 'upload_date', 'url', 'vid', 'view count', 'view_count']

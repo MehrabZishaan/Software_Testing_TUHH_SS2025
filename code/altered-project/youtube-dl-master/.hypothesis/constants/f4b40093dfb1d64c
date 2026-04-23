@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/discoverynetworks.py
+# hypothesis_version: 6.131.9
+
+[1554069600, '%s/%s', '.', '20190331', '78867', 'DE', 'Die Welt da draußen', 'GB', 'bestvideo', 'description', 'dplay.co.uk', 'ext', 'format', 'id', 'info_dict', 'mp4', 'only_matching', 'params', 'questuk', 'skip_download', 'timestamp', 'title', 'upload_date', 'url']

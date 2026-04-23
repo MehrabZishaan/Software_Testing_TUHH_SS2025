@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/arnes.py
+# hypothesis_version: 6.131.9
+
+[596.75, 1000, 1585063725, '/?channel=', '/api/public/video/', '20200324', 'Arnes Video', 'FORMAT_', 'PRIVATE', 'Polona Oblak', 'a1qrWTOQfVoU', 'author', 'channel', 'channel_id', 'channel_url', 'creationTime', 'creator', 'data', 'description', 'duration', 'ext', 'format', 'formatTranslation', 'format_id', 'format_note', 'formats', 'hashtags', 'height', 'id', 'info_dict', 'license', 'linearna_algebra', 'md5', 'media', 'mp4', 'name', 'only_matching', 'q6pc04hw24cj', 'start_time', 't', 'tags', 'thumbnail', 'thumbnailUrl', 'timestamp', 'title', 'upload_date', 'url', 'video.arnes.si', 'view_count', 'views', 'width']

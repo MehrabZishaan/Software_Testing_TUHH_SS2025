@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\teamcoco.py
+# hypothesis_version: 6.135.16
+
+[495.0, 288, 1320405840, 1396407600, 1429088400, '(\\d+)k\\.mp4', '/', '/mp4:protected/', '19705', '20111104', '20140402', '20150415', '80187', '88748', '89341', 'Content-Type', 'Record', 'Slug', 'US', 'accessToken', 'accessTokenType', 'application/json', 'child', 'countries', 'data', 'description', 'display_id', 'duration', 'ext', 'find', 'format_id', 'formats', 'hd', 'hls', 'id', 'info_dict', 'jws', 'label', 'low', 'm3u8', 'md5', 'meta', 'mp4', 'only_matching', 'params', 'preview', 'publishOn', 'quality', 'query', 'record', 'sd', 'skip', 'skip_download', 'src', 'status', 'tbr', 'teaser', 'thumb', 'thumbnail', 'timestamp', 'title', 'turnerMediaAuthToken', 'turnerMediaId', 'type', 'uhd', 'upload_date', 'url']

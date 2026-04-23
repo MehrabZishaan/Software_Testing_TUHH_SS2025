@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/playplustv.py
+# hypothesis_version: 6.131.9
+
+[401, 1000, 1529992740, '20180626', 'Authorization', 'BR', 'Bearer ', 'Capítulo 179 - Final', 'Content-Type', 'Media', 'Profiles', '_id', 'comment_count', 'description', 'email', 'errorMessage', 'ext', 'fileInfo', 'files', 'formats', 'height', 'id', 'info_dict', 'list', 'md5', 'mediaId', 'mp4', 'numberOfComments', 'numberOfViews', 'obj', 'password', 'playplustv', 'profileId', 'projectId', 'publishDate', 'shortDescription', 'skip', 'tags', 'thumbnails', 'thumbs', 'timestamp', 'title', 'token', 'upload_date', 'url', 'view_count', 'width']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\hellporno.py
+# hypothesis_version: 6.135.16
+
+[240, 1398762720, ' - Hell Porno', ',', '149116', '20140429', '>Views\\s+(\\d+)', 'age_limit', 'categories', 'description', 'display_id', 'duration', 'ext', 'formats', 'id', 'info_dict', 'keywords', 'md5', 'mp4', 'only_matching', 're:https?://.*\\.jpg$', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'video id', 'video:duration', 'video:release_date', 'view count', 'view_count']

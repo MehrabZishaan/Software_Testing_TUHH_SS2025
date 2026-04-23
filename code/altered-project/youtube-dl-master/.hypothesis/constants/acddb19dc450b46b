@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/sverigesradio.py
+# hypothesis_version: 6.131.9
+
+[128, 132, 192, 3307, '1140922', '7038546', 'Konflikt', 'Metoo och valen', 'Nyheter (Ekot)', '_a(\\d+)\\.m4a', 'aac', 'abr', 'acodec', 'audio bitrate', 'audioUrl', 'audiometadata', 'codingFormat', 'description', 'displayimageurl', 'duration', 'episode', 'ext', 'format', 'format_id', 'formats', 'getaudiourl', 'high', 'id', 'iis', 'info_dict', 'items', 'low', 'm4a', 'md5', 'medium', 'mp3', 'none', 'only_matching', 'publication', 'quality', 're:^https?://.*\\.jpg', 'series', 'subtitle', 'thumbnail', 'title', 'type', 'url', 'vcodec']

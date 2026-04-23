@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\espn.py
+# hypothesis_version: 6.135.16
+
+[1390936111, 1489539155, '%s-%s', '(\\d+)p(\\d+)_(\\d+)k\\.', '10365079', '18910086', '20140128', '20170315', '56032156', 'AbcNewsVideo', 'alert', 'caption', 'description', 'duration', 'embed url', 'expected_warnings', 'ext', 'f4m', 'flv', 'format_id', 'formats', 'fps', 'headline', 'height', 'id', 'info_dict', 'links', 'm3u8', 'm3u8_native', 'mezzanine', 'mobile', 'mp4', 'only_matching', 'originalPublishDate', 'params', 'preference', 'skip_download', 'smil', 'source', 'tbr', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'video id', 'videos']

@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\storyfire.py
+# hypothesis_version: 6.131.9
+
+[151, 418, 1576129028, '-Lq6MsuIHLODO6d2dDkr', '20191212', '378954662', 'Referer', '_type', 'comment_count', 'commentsCount', 'description', 'duration', 'episodeNumber', 'episode_number', 'expected_warnings', 'ext', 'generic/video-detail', 'hasVideo', 'hostID', 'http_headers', 'id', 'info_dict', 'like_count', 'likesCount', 'md5', 'mp4', 'page %d', 'params', 'playlist_count', 'playlist_mincount', 'publicVideos', 'publishDate', 'series stories', 'seriesStories', 'skip', 'skip_download', 'storyImage', 'the_mortal_one', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'uploader_url', 'url', 'url_transparent', 'username', 'video', 'videoDuration', 'videos', 'view_count', 'views', 'vimeo id', 'vimeoVideoURL', 'whang!']

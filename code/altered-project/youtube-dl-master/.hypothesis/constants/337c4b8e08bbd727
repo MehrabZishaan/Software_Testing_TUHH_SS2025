@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\apa.py
+# hypothesis_version: 6.131.9
+
+['%s/player/%s', '(\\d+)\\.mp4', 'JWPlatform', 'base_url', 'description', 'ext', 'format_id', 'formats', 'height', 'hls', 'id', 'info_dict', 'jwplatform id', 'jwplatform:', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'poster', 'progressive', 'thumbnail', 'title', 'url', 'value']

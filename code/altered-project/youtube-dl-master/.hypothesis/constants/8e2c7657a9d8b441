@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\disney.py
+# hypothesis_version: 6.131.9
+
+[99999, '"\\s*\\+\\s*"', '%s said: %s', '-', '/fpshls/', '20170104', '20170112', 'Moana - Trailer', 'Vevo', 'applehttp', 'bitrate', 'captions', 'data', 'data_id', 'description', 'duration', 'duration_sec', 'embed data', 'en', 'expired', 'ext', 'externals', 'flavors', 'format', 'format_id', 'formats', 'grill data', 'height', 'http://%s/embed/%s', 'https?://', 'id', 'info_dict', 'ks', 'language', 'm3u8', 'mp4', 'mp4_access', 'none', 'only_matching', 'params', 'publish_date', 'short_desc', 'skip_download', 'source', 'stack', 'subtitles', 'tbr', 'thumb', 'thumb_secure', 'thumbnail', 'title', 'translations', 'type', 'unknown', 'upload_date', 'url', 'vcodec', 'vevo', 'vevo:', 'video', 'video_expired', 'vtt', 'webvtt', 'width']

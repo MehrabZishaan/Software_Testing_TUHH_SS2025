@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rutv.py
+# hypothesis_version: 6.135.16
+
+[279, 2539, 2906, 3096, '%s said: %s', '%s-%s', '21', '51499', '766888', '771852', '774016', '774471', 'Downloading JSON', 'RUTV.RU', 'anons', 'app', 'count_views', 'data', 'description', 'duration', 'errors', 'ext', 'flash\\d+v', 'flv', 'format_id', 'formats', 'height', 'hls', 'id', 'iframe', 'index/iframe/cast_id', 'info_dict', 'is_live', 'live', 'm3u8', 'medialist', 'mp4', 'only_matching', 'page_url', 'params', 'path', 'picture', 'play_path', 'player_url', 'playlist', 'playpath', 'preference', 'priority_transport', 'rtmp', 'rtmp_live', 'skip', 'skip_download', 'sources', 'swf', 'thumbnail', 'title', 'type', 'url', 'vbr', 'video', 'view_count', 'width']

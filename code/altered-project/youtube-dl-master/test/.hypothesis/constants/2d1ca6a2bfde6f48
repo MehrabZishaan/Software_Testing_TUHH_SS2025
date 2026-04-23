@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\eyedotv.py
+# hypothesis_version: 6.135.16
+
+['16301', '8023', 'Afnic Live', 'Cdn', 'ChapitreId', 'ChapitreTitre', 'Createur', 'CreateurId', 'Description', 'Duration', 'StateLiveCode', 'Titre', 'avenir', 'chapter', 'chapter_id', 'description', 'duration', 'ext', 'formats', 'id', 'info_dict', 'live', 'm3u8_native', 'md5', 'mp4', 'title', 'true', 'uploader', 'uploader_id', 'url']

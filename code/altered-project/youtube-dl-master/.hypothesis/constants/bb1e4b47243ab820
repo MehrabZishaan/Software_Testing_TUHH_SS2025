@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/sohu.py
+# hypothesis_version: 6.131.9
+
+[150, 294, 300, ' (retry #%d)', ' - 搜狐视频$', '%sVid', '%s_part%d', '382479172', '409385080', '78693464', '78910339', '78910339_part1', '78910339_part2', '78910339_part3', '78932792', 'Multipart video', '_type', 'allot', 'clipsBytes', 'clipsDuration', 'clipsURL', 'data', 'duration', 'entries', 'ext', 'file', 'filesize', 'flash', 'format_id', 'formats', 'fps', 'h2644k', 'h2654k', 'height', 'high', 'http://%s/?%s', 'id', 'idc', 'info_dict', 'mp4', 'multi_video', 'mytv', 'new', 'nid', 'nor', 'note', 'ori', 'params', 'play', 'playlist', 'prod', 'prot', 'rb', 'skip', 'skip_download', 'status', 'su', 'super', 'title', 'totalBlocks', 'url', 'video path', 'width']

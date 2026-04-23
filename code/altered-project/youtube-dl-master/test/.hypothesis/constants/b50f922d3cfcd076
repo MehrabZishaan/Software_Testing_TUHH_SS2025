@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\m6.py
+# hypothesis_version: 6.135.16
+
+[100, '11323908', '6play:%s', 'SixPlay', 'description', 'duration', 'ext', 'id', 'info_dict', 'm6', 'md5', 'mp4', 'title', 'url']

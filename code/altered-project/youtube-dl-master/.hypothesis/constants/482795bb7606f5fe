@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/hotnewhiphop.py
+# hypothesis_version: 6.131.9
+
+['.html', '1435540', 'Content-Type', 'Redirect failed', 'Requesting media key', 'Resolving final URL', 'Youtube', 'content URL', 'data-path="(.*?)"', 'ext', 'id', 'info_dict', 'md5', 'mediaId', 'mediaKey', 'mediaType', 'mp3', 's', 'thumbnail', 'title', 'url', 'utf-8', 'video URL']

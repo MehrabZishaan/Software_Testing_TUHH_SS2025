@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\canalplus.py
+# hypothesis_version: 6.135.16
+
+['%s - %s', '1108190', '1397061', '20140724', '20160602', '?hdcore=2.11.3', 'BAS_DEBIT', 'DATE', 'DESCRIPTION', 'DURATION', 'FR', 'HAUT_DEBIT', 'HD', 'HDS', 'HLS', 'ID', 'INFOS', 'MEDIA', 'MOBILE', 'NB_COMMENTS', 'NB_LIKES', 'NB_VUES', 'PUBLICATION', 'SOUS_TITRE', 'TITRAGE', 'TITRE', 'VIDEOS', 'comment_count', 'cplus', 'description', 'display_id', 'duration', 'expected_warnings', 'ext', 'format_id', 'formats', 'id', 'images', 'info_dict', 'like_count', 'lolywood', 'm3u8_native', 'mp4', 'mycanal', 'piwiplus', 'preference', 'teletoon', 'thumbnails', 'title', 'upload_date', 'url', 'view_count']

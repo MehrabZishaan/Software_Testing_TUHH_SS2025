@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/nerdcubed.py
+# hypothesis_version: 6.131.9
+
+[1300, '%Y%m%d', '%Y-%m-%d', '_type', 'date', 'entries', 'id', 'info_dict', 'name', 'nerdcubed-feed', 'nerdcubed.co.uk feed', 'playlist', 'playlist_mincount', 'source', 'title', 'upload_date', 'uploader', 'url', 'youtube_id']

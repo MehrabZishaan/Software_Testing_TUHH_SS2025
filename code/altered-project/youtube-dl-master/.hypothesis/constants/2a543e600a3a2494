@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/iprima.py
+# hypothesis_version: 6.131.9
+
+['1', '<h1>([^<]+)', '>GEO_IP_NOT_ALLOWED<', 'CZ', 'Downloading player', 'Partička (92)', 'Referer', '_infuse', '_ts', 'dash', 'description', 'ext', 'formats', 'hls', 'id', 'info_dict', 'lang', 'language', 'm3u8', 'm3u8_native', 'mp4', 'mpd', 'only_matching', 'ott_adult_confirmed', 'p51388', 'p681554', 'params', 'play.iprima.cz', 'player options', 'productId', 'real id', 'skip_download', 'src', 'thumbnail', 'title', 'tracks', 'url', '{}']

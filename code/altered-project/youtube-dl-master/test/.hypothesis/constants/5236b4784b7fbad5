@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\dctp.py
+# hypothesis_version: 6.135.16
+
+[71.24, 1000, 1302172322, '%s/%s/restapi', '%s/media/%s.json', '%s/slugs/%s.json', '%s/version.json', '/playlist.m3u8', '0500_', '16x9', '20110407', '4x3', '720p', 'Kurzfilm', 'alt_title', 'cdn-media.dctp.tv', 'cdn-segments.dctp.tv', 'created', 'description', 'display_id', 'duration', 'duration_in_ms', 'ext', 'format_id', 'formats', 'height', 'hls-', 'http-', 'id', 'images', 'info_dict', 'is_wide', 'm3u8_native', 'm4v', 'md5', 'object_id', 'only_matching', 'protocol', 's3-', 'subtitle', 'teaser', 'thumbnail', 'thumbnails', 'timestamp', 'title', 'upload_date', 'url', 'uuid', 'version_name', 'width']

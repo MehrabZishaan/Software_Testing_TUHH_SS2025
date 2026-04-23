@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\downloader\rtsp.py
+# hypothesis_version: 6.131.9
+
+['\r[%s] %s bytes', '--stream-dump=', '--vo=null', '-dumpfile', '-dumpstream', '-h', '-really-quiet', '-vc', '-vo', 'downloaded_bytes', 'dummy', 'filename', 'finished', 'mplayer', 'mpv', 'null', 'status', 'total_bytes', 'url']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/giantbomb.py
+# hypothesis_version: 6.131.9
+
+[2399, '2300-9782', '?hdcore=3.3.1', 'Youtube', 'data-video', 'data-video="([^"]+)"', 'description', 'display_id', 'duration', 'ext', 'f4m', 'f4m_hd', 'f4m_high', 'f4m_low', 'f4m_stream', 'format_id', 'formats', 'hls', 'id', 'info_dict', 'lengthSeconds', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'progressive_hd', 'progressive_high', 'progressive_low', 'quality', 'thumbnail', 'title', 'url', 'videoStreams', 'youtubeID']

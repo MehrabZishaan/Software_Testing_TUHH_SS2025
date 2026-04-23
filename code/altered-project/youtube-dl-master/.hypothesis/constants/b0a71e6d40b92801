@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\freshlive.py
+# hypothesis_version: 6.131.9
+
+[1511, 1483619655, '20170105', '74712', 'ProgramStore', 'airTime', 'archiveStreamUrl', 'channel', 'code', 'commentCount', 'comment_count', 'context', 'createdAt', 'description', 'dispatcher', 'duration', 'ext', 'formats', 'hls', 'id', 'info_dict', 'initial context', 'is_live', 'liveStreamUrl', 'm3u8_native', 'md5', 'mp4', 'permalink', 'programs', 'satotv', 'status', 'stores', 'tags', 'thumbnail', 'thumbnailUrl', 'timestamp', 'title', 'upcoming', 'upload_date', 'uploader', 'uploader_id', 'uploader_url', 'url', 'viewCount', 'view_count', 'サトTV', 'テスト']

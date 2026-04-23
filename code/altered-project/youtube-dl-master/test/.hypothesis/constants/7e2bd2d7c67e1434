@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\thisamericanlife.py
+# hypothesis_version: 6.135.16
+
+['487', 'aac', 'abr', 'acodec', 'description', 'ext', 'id', 'info_dict', 'm3u8_native', 'm4a', 'md5', 'none', 'only_matching', 'protocol', 'thumbnail', 'title', 'twitter:title', 'url', 'vcodec']

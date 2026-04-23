@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\newgrounds.py
+# hypothesis_version: 6.131.9
+
+[143, 360, 720, 1080, 1378878540, 1460256780, 1487965140, '%dp', '%s.%dp.mp4', '.', '20130911', '20160410', '20170224', '549479', '673111', '689400', '<dd>Song', 'B7 - BusMode', 'BennettTheSage', 'Burn7', 'Cats', 'Dancin', 'Squirrelman82', 'ZONE-SAMA', 'ZTV News Episode 8', 'cats', 'class', 'duration', 'ext', 'filesize', 'filesize_approx', 'format_id', 'formats', 'height', 'id', 'info_dict', 'item-audiosubmission', 'max resolution', 'md5', 'mp3', 'mp4', 'none', 'only_matching', 'params', 'playlist_mincount', 'quality', 'skip_download', 'source', 'timestamp', 'title', 'upload_date', 'uploader', 'url', 'vcodec', 'wide column']

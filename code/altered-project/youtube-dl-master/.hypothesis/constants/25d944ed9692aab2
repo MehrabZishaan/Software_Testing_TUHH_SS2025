@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/sixplay.py
+# hypothesis_version: 6.131.9
+
+['.m3u8', '.mpd', '12041051', '6play', '6play.fr', '_drmnp.ism/', '_sd%d/', '_sd1/', '_unpnp.ism/', 'assets', 'clips', 'csa', 'dash', 'description', 'duration', 'ext', 'format_id', 'formats', 'fr', 'full_physical_path', 'hd', 'hls', 'hq', 'http_subtitle', 'id', 'info_dict', 'lq', 'm3u8', 'm3u8_native', 'm6web', 'md5', 'mp4', 'only_matching', 'play.rtl.hr', 'primetime', 'program', 'protocol', 'quality', 'rtlbe', 'rtlbe_rtl_play', 'rtlhr', 'rtlhr_rtl_play', 'rtlhu', 'rtlhu_rtl_most', 'rtlmost.hu', 'rtlplay.be', 'sd', 'series', 'subtitles', 'title', 'token', 'type', 'url', 'usp', 'usp_hlsfp_h264', 'video_container', 'video_quality', 'vtt', 'with', 'x-customer-name']

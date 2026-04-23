@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\servus.py
+# hypothesis_version: 6.135.16
+
+[62.442, 1000, 1605193976, '%s %s', '20201112', 'AA-1T6VBU5PW1W12', 'Authorization', 'Bearer', 'Downloading token', 'Episode (\\d+)', 'Season (\\d+)', 'Season 9', 'Talk im Hangar-7', 'access_token', 'alt_title', 'attributes', 'chapter', 'client_credentials', 'dash', 'description', 'duration', 'episode', 'episode number', 'episode_number', 'ext', 'extension', 'fieldKey', 'fieldValue', 'format_id', 'formats', 'grant_type', 'height', 'hls', 'id', 'info_dict', 'jpg', 'label', 'lastPublished', 'long_description', 'm3u8', 'm3u8_native', 'md5', 'mp4', 'mpd', 'only_matching', 're:^https?://.*\\.jpg', 'reference_keyframe', 'resources', 'season', 'season number', 'season_number', 'series', 'short_description', 'thumbnail', 'timestamp', 'title', 'title_stv', 'token_type', 'type', 'upload_date', 'url', 'width']

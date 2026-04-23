@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\streetvoice.py
+# hypothesis_version: 6.131.9
+
+[270, 1285261661, '/', '/%s/', '123688', '2010', '20100923', '627810', 'Crispy脆樂團', '\\.mp3\\.(\\d+)k', '_count', 'abr', 'album', 'bitrate', 'comment_count', 'comments', 'created_at', 'description', 'duration', 'ext', 'fields', 'file', 'file/original', 'format_id', 'formats', 'hls', 'hls/file', 'http', 'id', 'image', 'info_dict', 'length', 'like_count', 'likes', 'm3u8_native', 'md5', 'mp3', 'name', 'nickname', 'none', 'only_matching', 'original', 'plays', 'profile', 'protocol', 're:^https?://.*\\.jpg', 'repost_count', 'share', 'synopsis', 'tbr', 'thumbnail', 'timestamp', 'title', 'track', 'track_id', 'upload_date', 'uploader', 'uploader_id', 'uploader_url', 'url', 'user', 'username', 'vcodec', 'view_count', '流浪']

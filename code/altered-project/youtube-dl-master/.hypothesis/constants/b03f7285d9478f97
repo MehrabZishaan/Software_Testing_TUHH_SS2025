@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/uplynk.py
+# hypothesis_version: 6.131.9
+
+['% said: %s', '?pbs=', 'asset', 'default_poster_url', 'desc', 'duration', 'error', 'ext', 'formats', 'id', 'info_dict', 'm3u8_native', 'mp4', 'msg', 'owner', 'params', 'pbs=', 'sid', 'skip_download', 'thumbnail', 'title', 'uploader_id', 'uplynk', 'uplynk:preplay', 'url']

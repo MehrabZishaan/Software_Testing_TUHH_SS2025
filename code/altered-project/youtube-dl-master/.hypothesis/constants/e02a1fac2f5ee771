@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\patreon.py
+# hypothesis_version: 6.131.9
+
+[1406473987, '20140727', '20150211', '743933', '754133', '87145', 'CD 167 Extra', "I'm on Patreon!", 'Patron-only content', 'SU4fj_aEMVw', 'TraciJHines', '_type', 'attributes', 'comment_count', 'content', 'data', 'description', 'download_url', 'embed', 'ext', 'false', 'fields[media]', 'fields[post]', 'fields[user]', 'filesize', 'full_name', 'full_name,url', 'id', 'image', 'include', 'included', 'info_dict', 'large_url', 'like_count', 'md5', 'media', 'media,user', 'mimetype', 'mp3', 'mp4', 'name', 'noplaylist', 'only_matching', 'params', 'post_file', 'published_at', 're:^https?://.*$', 'size_bytes', 'skip', 'skip_download', 'thumbnail', 'timestamp', 'title', 'type', 'upload_date', 'uploader', 'uploader_id', 'uploader_url', 'url', 'user']

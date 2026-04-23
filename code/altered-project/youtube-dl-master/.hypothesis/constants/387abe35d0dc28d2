@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/moviezine.py
+# hypothesis_version: 6.131.9
+
+['205866', 'Oculus - Trailer 1', 'description', 'ext', 'file', 'file: "(.+?)",', 'format_id', 'formats', 'id', 'image', 'image: "(.+?)",', 'info_dict', 'mp4', 'quality', 're:http://.*\\.jpg', 'sd', 'thumbnail', 'title', 'title: "(.+?)",', 'url']

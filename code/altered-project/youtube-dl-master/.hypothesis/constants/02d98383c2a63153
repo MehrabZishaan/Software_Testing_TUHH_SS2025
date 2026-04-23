@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/samplefocus.py
+# hypothesis_version: 6.131.9
+
+['40316', '<h1>(.+?)</h1>', 'BreadcrumbList', 'CapsCtrl', 'Electric guitar', 'Guitar', 'Samples', 'Standard License', 'author', 'author_id', 'capsctrl', 'categories', 'comment_count', 'comments', 'content', 'display_id', 'ext', 'id', 'info_dict', 'license', 'like_count', 'md5', 'mp3', 'mp3 url', 'only_matching', 're:^https?://.+\\.png', 'sample id', 'sample-%s-favorites', 'text', 'thumbnail', 'title', 'typeof', 'uploader', 'uploader_id', 'url']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\esri.py
+# hypothesis_version: 6.135.16
+
+[185, '%s-%s', '1124', '20120419', '_[st]\\.jpg$', '_x.jpg', 'description', 'duration', 'ext', 'filesize_approx', 'format_id', 'formats', 'height', 'id', 'info_dict', 'last-modified', 'md5', 'mp4', 'thumbnail', 'title', 'upload date', 'upload_date', 'url', 'width']

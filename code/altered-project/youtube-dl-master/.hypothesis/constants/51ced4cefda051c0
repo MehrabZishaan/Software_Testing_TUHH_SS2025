@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\teamtreehouse.py
+# hypothesis_version: 6.131.9
+
+[1000, ' Course', 'Application Overview', 'Logging in', '_type', 'chapter', 'chapter_number', 'data-preview="true"', 'description', 'duration', 'error-message', 'expected_warnings', 'ext', 'id', 'id_key', 'info_dict', 'mp4', 'new_user_session', 'og:description', 'og:title', 'playlist_mincount', 'srt', 'stages path', 'subtitles', 'teamtreehouse', 'title', 'twitter:description', 'twitter:title', 'url', 'url_transparent', 'user_session[email]', 'video-duration', 'workshop videos']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/nhk.py
+# hypothesis_version: 6.131.9
+
+[360, 640, 720, 1280, 1565965194, 1623722008, '%dp', '%s - %s', '-', '/all', '20190816', '20210615', '9999', 'Piksel', '_clean', '_l', '_type', 'a95j5iza', 'apikey', 'audio', 'clip', 'data', 'description', 'episode', 'episodes', 'esd', 'ext', 'formats', 'height', 'hls', 'id', 'ie_key', 'image', 'info_dict', 'japanrailway', 'language', 'm3u8_native', 'm4a', 'md5', 'mp4', 'only_matching', 'params', 'playlist_mincount', 'program', 'qfjay6cg', 'r', 'series', 'skip_download', 'sub_title', 'sub_title_clean', 'thumbnail', 'thumbnails', 'timestamp', 'title', 'upload_date', 'url', 'url_transparent', 'v', 'video', 'vod_id', 'width']

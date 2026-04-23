@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\heise.py
+# hypothesis_version: 6.135.16
+
+[1512470717, 1512734959, 1517567237, '%s_%s', '1_59mk80sf', '1_kkrq94sm', '1_ntrmio2s', '20170830', '20171205', '20171208', '20180202', '6kmWbXleKW4', '^(.*?_)?([0-9]+)p$', '_type', "c't", 'container', 'container ID', 'date', 'description', 'ext', 'file', 'format_id', 'format_note', 'formats', 'fulltitle', 'height', 'id', 'ie_key', 'info_dict', 'kaltura id', 'kaltura:2238431:%s', 'label', 'md5', 'mp4', 'netflixdach', 'only_matching', 'params', 'sequenz', 'sequenz ID', 'skip_download', 'source_url', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url', 'url_transparent']

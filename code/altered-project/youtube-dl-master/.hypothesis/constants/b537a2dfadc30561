@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/manyvids.py
+# hypothesis_version: 6.131.9
+
+[' (Preview)', '/preview/', '133957', '935718', 'MY FACE REVEAL', 'Referer', 'Sarah Calanthe', 'X-Requested-With', 'XMLHttpRequest', '^\\s*%s\\s+[|-]', '_', '_(\\d{2,3}[02468])_', '_preview.mp4', 'data-likes', 'data-meta-author', 'data-meta-image', 'data-meta-title', 'data-meta-video', 'data-video-filepath', 'description', 'ellyxxix', 'ext', 'filepath', 'format_id', 'formats', 'height', 'hls', 'id', 'info_dict', 'like_count', 'likes', 'm3u8', 'm3u8_native', 'md5', 'meta details', 'mp4', 'mv token', 'mvtoken', 'og_video', 'player details', 'preference', 'preview', 'preview_videos', 'thumbnail', 'title', 'transcoded', 'twitter:title', 'uploader', 'url', 'value', 'vid', 'video', 'video height', 'view count', 'view_count']

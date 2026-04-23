@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/jeuxvideo.py
+# hypothesis_version: 6.131.9
+
+['114765', 'config URL', 'description', 'ext', 'file', 'format_id', 'formats', 'id', 'id=(\\d+)', 'image', 'info_dict', 'label', 'md5', 'mp4', 'name', 'only_matching', 'resolution', 'sources', 'thumbnail', 'title', 'url', 'video ID']

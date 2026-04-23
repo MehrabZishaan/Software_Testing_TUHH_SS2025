@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\firsttv.py
+# hypothesis_version: 6.131.9
+
+[179, 2694, ',', '.mp4', '//[^/]+/(.+?$)', '14:00', '1tv', '20150212', '20160407', '364746', '40049', '_(\\d{3,})\\.mp4', '_,%s,%s', 'description', 'duration', 'ext', 'format_id', 'formats', 'hd', 'hls', 'id', 'info_dict', 'ld', 'm3u8 path', 'm3u8_native', 'mbr', 'md5', 'mincount:3', 'mp4', 'name', 'news_ids[]', 'only_matching', 'params', 'playlist url', 'playlist_count', 'poster', 'preference', 'sd', 'skip_download', 'source_preference', 'src', 'tbr', 'thumbnail', 'title', 'uid', 'upload date', 'upload_date', 'url', 'video duration', 'video:duration', 'videos_ids[]', 'ya:ovs:upload_date', 'Первый канал']

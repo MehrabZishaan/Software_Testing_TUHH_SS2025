@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/cammodels.py
+# hypothesis_version: 6.131.9
+
+['%dp', '-', 'abr', 'acodec', 'age_limit', 'audioCodec', 'audioKbps', 'encodings', 'ext', 'flv', 'format_id', 'formats', 'fps', 'height', 'hls', 'id', 'is_live', 'jpeg', 'location', 'mp4', 'only_matching', 'preference', 'rtmp', 'thumbnails', 'title', 'url', 'vbr', 'vcodec', 'videoCodec', 'videoHeight', 'videoKbps', 'videoWidth', 'width']

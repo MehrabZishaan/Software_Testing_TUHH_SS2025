@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\dailymail.py
+# hypothesis_version: 6.131.9
+
+[1000, '-%d', '1295863', 'M2TS', 'body', 'container', "data-opts='({.+?})'", 'descr', 'description', 'encodingRate', 'ext', 'format_id', 'formats', 'frameHeight', 'frameWidth', 'height', 'hls', 'id', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'only_matching', 'plugins', 'poster', 'protocol', 'renditions', 'sources', 'tbr', 'thumbnail', 'title', 'url', 'vcodec', 'video data', 'videoCodec', 'videoContainer', 'width']

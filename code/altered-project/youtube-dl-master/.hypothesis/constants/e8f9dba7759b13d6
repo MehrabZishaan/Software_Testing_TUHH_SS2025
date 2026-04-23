@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/stitcher.py
+# hypothesis_version: 6.131.9
+
+[106, 1604, 2235, 10000, 1444285800, '20151008', '40789481', '40846275', 'Page Not Found', 'Talking Machines', 'audio_url', 'count', 'data', 'date_published', 'description', 'display_id', 'duration', 'episode_ids', 'episodes', 'errors', 'ext', 'guid', 'html_description', 'id', 'image_base_url', 'info_dict', 'md5', 'message', 'mp3', 'none', 'only_matching', 'params', 'playlist_mincount', 're:^https?://.*\\.jpg', 'season', 'season_id', 'season_number', 'series', 'shows', 'shows/episodes', 'skip', 'skip_download', 'slug', 'the-talking-machines', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'vcodec']

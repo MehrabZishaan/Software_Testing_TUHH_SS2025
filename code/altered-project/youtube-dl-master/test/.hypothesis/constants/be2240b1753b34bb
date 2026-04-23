@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\roxwel.py
+# hypothesis_version: 6.135.16
+
+['20120928', 'Passion Pit', 'Take A Walk (live)', 'artist', 'artistname', 'dbdate', 'description', 'ext', 'f4v', 'filename', 'flv', 'flv_', 'id', 'image_url_large', 'info_dict', 'media_rates', 'mp4:%s', 'params', 'passionpit', 'player_image_url', 'skip_download', 'thumbnail', 'title', 'upload_date', 'uploader', 'uploader_id', 'url']

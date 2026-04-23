@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\gedidigital.py
+# hypothesis_version: 6.131.9
+
+[125, '-mp3-audio-(\\d+)', '-video-rrtv-(\\d+)', '-vod-ak', '121559', 'abr', 'description', 'duration', 'ext', 'format', 'format_id', 'formats', 'height', 'http', 'id', 'image', 'image_full', 'info_dict', 'm3u8', 'm3u8_native', 'md5', 'media.gedidigital.it', 'mp3', 'mp4', 'none', 'og:description', 'og:title', 'only_matching', 'param', 'tbr', 'thumbnail', 'title', 'twitter:description', 'twitter:title', 'url', 'vbr', 'vcodec', 'video-hds-vod-ec', 'video-hls-vod-ec', 'video-viralize', 'video-youtube-pfp', 'videoDuration']

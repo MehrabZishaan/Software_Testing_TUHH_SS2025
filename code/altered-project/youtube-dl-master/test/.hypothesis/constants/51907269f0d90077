@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\alsace20tv.py
+# hypothesis_version: 6.135.16
+
+[1073, '/(\\d{6})_', '/smil:_', '20%s-%s-%s', '20220203', 'bestvideo', 'description', 'duration', 'ext', 'files', 'format', 'formats', 'id', 'image', 'info_dict', 'lyNHCXpYJh', 'mp4', 'nb_vues', 'params', 'preview', 're:https?://.+\\.jpg', 'thumbnail', 'title', 'titre', 'upload_date', 'url', 'video:duration', 'view_count', 'wysiwyg']

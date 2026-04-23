@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/mwave.py
+# hypothesis_version: 6.131.9
+
+[206, 3634, '&hdcore=3.0.3', '168859', '173294', 'Download vod JSON', 'M COUNTDOWN', 'Mwave', 'cdn', 'clip ID', 'cover', 'duration', 'ext', 'fileurl', 'flv', 'formats', 'hit', 'id', 'info_dict', 'name', 'only_matching', 'program_title', 'thumbnail', 'time', 'title', 'uploader', 'url', 'view_count']

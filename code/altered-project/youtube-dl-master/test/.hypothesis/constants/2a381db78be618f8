@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\netzkino.py
+# hypothesis_version: 6.135.16
+
+[1344858571, '.mp4', '.mp4/manifest.f4m', '.mp4/master.m3u8', '20120813', 'FSK', 'Streaming', 'URL templates', 'age_limit', 'author', 'category', 'comments', 'content', 'custom_fields', 'date', 'description', 'ext', 'format_id', 'formats', 'hds', 'hls', 'html', 'id', 'info_dict', 'md5', 'mincount:3', 'mp4', 'name', 'params', 'parent', 'playlist_id', 'playlist_title', 'pmd', 'posts', 'rakete-zum-mond', 're:https?://.*\\.jpg$', 'root', 'skip_download', 'slug', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', '{}']

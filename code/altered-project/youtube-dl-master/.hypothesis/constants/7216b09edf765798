@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/rtbf.py
+# hypothesis_version: 6.131.9
+
+[3099.54, 1398456300, '%s said: %s', '(du 25/04/2014)', '-%dp.', '-(\\d+)p\\.', '//rtbf-vod.', '//rtbf.', '/geo/drm/', '1921274', '20140425', 'DAILYMOTION', 'Dailymotion', 'HD', 'MD', 'SD', 'VIMEO', 'Vimeo', 'YOUTUBE', 'Youtube', 'audio', 'dash', 'data-media="([^"]+)"', 'description', 'direct', 'drm', 'duration', 'error', 'ext', 'format_id', 'formats', 'fr', 'height', 'high', 'hls', 'hls-', 'http-', 'id', 'info_dict', 'isLive', 'is_live', 'lang', 'liveFrom', 'md5', 'media', 'media data', 'mobile', 'mp4', 'none', 'only_matching', 'programLabel', 'protocol', 'provider', 'realDuration', 'series', 'sources', 'subtitles', 'thumbnail', 'timestamp', 'title', 'tracks', 'upload_date', 'url', 'urlAudio', 'urlDash', 'urlHls', 'urlHlsAes128', 'vcodec', 'web']

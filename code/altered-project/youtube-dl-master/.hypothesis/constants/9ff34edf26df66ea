@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/nowness.py
+# hypothesis_version: 6.131.9
+
+[1407315371, 1446745676, '130020913', '20140806', '20150607', '20151105', '2385340575001', '2520295746001', '3286', '3716354522001', '60', '60 Seconds', 'BrightcoveNew', 'Cinema Sem Lei', 'Vimeo', 'X-Nowness-Language', 'Youtube', 'add_ie', 'brightcove', 'cinemasemlei', 'cinematique', 'cn.nowness.com', 'content', 'description', 'en-us', 'ext', 'http://vimeo.com/%s', 'id', 'info_dict', 'items', 'md5', 'media', 'mp4', 'nowness', 'nowness:playlist', 'nowness:series', 'playlist_mincount', 'post/getBySlug/%s', 'post?PlaylistId=%s', 'posts', 're:^https?://.*\\.jpg', 'seoDescription', 'seoTitle', 'series/getBySlug/%s', 'source', 'thumbnail', 'timestamp', 'title', 'translations', 'type', 'upload_date', 'uploader', 'uploader_id', 'url', 'video', 'vimeo', 'youtube', 'zh-cn']

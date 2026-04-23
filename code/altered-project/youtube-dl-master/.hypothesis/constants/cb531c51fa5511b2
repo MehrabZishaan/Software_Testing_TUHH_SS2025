@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/ntvcojp.py
+# hypothesis_version: 6.131.9
+
+[1544669941, '20181213', '3855502814001', '5978891207001', 'BrightcoveNew', 'JP', '_type', 'account', 'cu.ntv.co.jp', 'description', 'display_id', 'ext', 'geo_countries', 'id', 'ie_key', 'info_dict', 'mp4', 'og:description', 'params', 'player config', 'skip_download', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'url_transparent', 'videoId']

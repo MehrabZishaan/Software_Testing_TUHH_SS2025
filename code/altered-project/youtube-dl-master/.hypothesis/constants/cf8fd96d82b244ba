@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/canalc2.py
+# hypothesis_version: 6.131.9
+
+[122, '12163', 'app', 'canalc2.tv', 'duration', 'ext', 'flv', 'format_id', 'formats', 'http', 'id', 'info_dict', 'md5', 'mp4', 'only_matching', 'page_url', 'play_path', 'rtmp', 'rtmp://', 'title', 'url']

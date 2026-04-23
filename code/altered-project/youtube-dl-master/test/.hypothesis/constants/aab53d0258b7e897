@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\downloader\fragment.py
+# hypothesis_version: 6.135.16
+
+['%d', '%s-Frag%d', '-', 'ab', 'ad_frags', 'continuedl', 'current_fragment', 'dest_stream', 'dl', 'downloaded_bytes', 'downloader', 'downloading', 'elapsed', 'eta', 'filename', 'filetime', 'finished', 'frag_resume_len', 'fragment_count', 'fragment_filetime', 'fragment_index', 'fragment_started', 'http_headers', 'index', 'keep_fragments', 'live', 'nopart', 'noprogress', 'quiet', 'r', 'ratelimit', 'rb', 'retries', 'speed', 'started', 'status', 'test', 'tmpfilename', 'total_bytes', 'total_bytes_estimate', 'total_frags', 'unknown (live)', 'updatetime', 'url', 'w', 'wb', 'ytdl_corrupt']

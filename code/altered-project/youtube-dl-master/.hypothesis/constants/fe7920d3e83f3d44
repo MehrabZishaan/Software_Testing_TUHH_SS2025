@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/vzaar.py
+# hypothesis_version: 6.131.9
+
+['%s=%s', '&', '/.m3u8', '11379930', '1152805', '27272', 'MP3', 'Videoaula', '_decryption_key_url', 'aes', 'audio', 'duration', 'ext', 'fable', 'format_id', 'formats', 'fps', 'goose', 'guid', 'height', 'hls', 'hlsAes', 'http', 'id', 'info_dict', 'm3u8_native', 'md5', 'mp3', 'mp4', 'none', 'only_matching', 'params', 'poster', 'preference', 'skip_download', 'sourceUrl', 'thumbnail', 'timestamp', 'title', 'ts', 'url', 'usp', 'uspEnabled', 'vcodec', 'videoDuration', 'videoTitle', 'width']

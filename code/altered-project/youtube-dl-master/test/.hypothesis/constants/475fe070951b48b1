@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\urplay.py
+# hypothesis_version: 6.135.16
+
+[865, 2269, 1440086400, 1513292400, '%s : %s', '190031', '20150820', '20171214', '203704', 'Kritiskt tänkande', 'Sova', 'Sovkudde', 'Tripp, Trapp, Träd', 'Vetenskap', 'Vetenskap & teknik', 'accessibleEpisodes', 'ageRanges', 'age_limit', 'categories', 'description', 'duration', 'episode', 'episodeNumber', 'episode_number', 'ext', 'f4m', 'formats', 'from', 'hd', 'height', 'id', 'image', 'info_dict', 'keywords', 'label', 'language', 'location', 'mainTitle', 'md5', 'mp4', 'only_matching', 'pageProps', 'play.se/program', 'program', 'props', 'publishedAt', 'raw', 'redirect', 'rtmp', 'rtsp', 'sd', 'season', 'series', 'seriesTitle', 'skola.se/Produkter', 'streamingInfo', 'subtitles', 'sweComplete', 'tags', 'thumbnails', 'timestamp', 'title', 'upload_date', 'url', 'urplayer data', 'urplayer next data', 'width', 'x']

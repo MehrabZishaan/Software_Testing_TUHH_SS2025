@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\rice.py
+# hypothesis_version: 6.135.16
+
+[1402926346, './/Source', './/contentAssets', './/encodings', './/metaData', '.m3u8', '20140616', ':', 'ContentID', 'DestinationID', 'File', 'ID', 'Invalid URL', 'PortalID', 'RtspPath', 'abstract', 'app', 'contentId', 'dateUpdated', 'description', 'dimensions', 'duration', 'ext', 'flv', 'format_id', 'formats', 'height', 'hls', 'httpPath', 'id', 'image', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'play_path', 'playlistId', 'playpath', 'portalId', 'primaryTitle', 'query', 'rtsp', 'temporaryLinkId', 'thumbnails', 'timestamp', 'title', 'type', 'upload_date', 'url', 'width', 'x']

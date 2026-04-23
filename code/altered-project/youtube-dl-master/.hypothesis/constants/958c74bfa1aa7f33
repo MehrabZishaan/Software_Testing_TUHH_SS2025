@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/sina.py
+# hypothesis_version: 6.131.9
+
+['%s said: %s', '101314253', '250576622', '250587748', 'Getting video id', 'NA', 'cif', 'class', 'code', 'create_time', 'data', 'description', 'duration', 'errtitle', 'ext', 'ffd', 'fhd', 'file_api', 'file_id', 'flv', 'format_id', 'formats', 'hd', 'id', 'image', 'info_dict', 'length', 'md5', 'message', 'mp4', 'preference', 'pseudo_id', 'sd', 'skip', 'thumbnail', 'timestamp', 'title', 'token', 'url', 'vid', 'video id', 'video_id', 'videos', '军方提高对朝情报监视级别', '现场:克鲁兹宣布退选 特朗普将稳获提名', '瞬间泪目：8年前汶川地震珍贵视频首曝光']

@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\theintercept.py
+# hypothesis_version: 6.131.9
+
+[1450429239, '20151218', '46214', 'ID', '_type', 'comment_count', 'comments_number', 'date', 'description', 'display_id', 'excerpt', 'ext', 'fov_videoid', 'id', 'info_dict', 'initialStoreTree', 'jwplatform:%s', 'md5', 'mp4', 'posts', 'resources', 'slug', 'timestamp', 'title', 'upload_date', 'url', 'url_transparent']

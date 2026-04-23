@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\discoverygo.py
+# hypothesis_version: 6.135.16
+
+[2519, ' | Discovery GO', '%s%s', '(?:[^/]+/)+', 'Bering Sea Gold', 'Reaper Madness', 'US', 'age_limit', 'authenticated', 'bering-sea-gold', 'captions', 'data-json', 'data-video', 'description', 'detailed', 'display_id', 'duration', 'en', 'episode', 'episodeNumber', 'episode_number', 'ext', 'fileLang', 'fileUrl', 'formats', 'hds', 'hls', 'http', 'id', 'info_dict', 'json', 'm3u8_native', 'mp4', 'name', 'number', 'parental', 'playlist_mincount', 'rating', 'season', 'season_number', 'series', 'show', 'socialUrl', 'stream', 'streamUrl', 'subtitles', 'tags', 'title', 'ttml', 'type', 'url', 'video container', 'xml']

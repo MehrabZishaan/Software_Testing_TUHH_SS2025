@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\tvigle.py
+# hypothesis_version: 6.135.16
+
+[186.08, 1000, 6586, '%s-%s', '1848932', '5142516', 'RU', '^(\\d+)[pP]$', 'ageRestrictions', 'age_limit', 'dash', 'description', 'display_id', 'duration', 'durationMilliseconds', 'errorMessage', 'ext', 'filesize', 'flv', 'format_id', 'formats', 'georestricted', 'height', 'hls', 'id', 'info_dict', 'isGeoBlocked', 'items', 'm3u8', 'm3u8_native', 'mp4', 'only_matching', 'playlist', 'skip', 'sokrat', 'thumbnail', 'title', 'tvigle', 'url', 'vcodec', 'video id', 'video_files_size', 'videos', 'Сократ']

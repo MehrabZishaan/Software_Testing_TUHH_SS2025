@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\pinkbike.py
+# hypothesis_version: 6.135.16
+
+[100, ' Video - Pinkbike', '. ', '20150406', '402811', 'Comments', 'Views', '^(\\d+)[pP]$', 'comment_count', 'description', 'duration', 'ext', 'format_id', 'formats', 'height', 'id', 'info_dict', 'location', 'md5', 'mp4', 'only_matching', 'revelco', 'thumbnail', 'title', 'upload date', 'upload_date', 'uploader', 'url', 'video:duration', 'view_count']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\tv2dk.py
+# hypothesis_version: 6.135.16
+
+[1347, 1572290248, 1635345229, '/p/(\\d+)/', '0_52jmwa0p', '12Nyheder-27.11.19', '1_7iwll9n0', '20191028', '20211027', '781021', 'Content-Type', 'Kaltura', 'X-Requested-With', 'XMLHttpRequest', 'add_ie', 'application/dash+xml', 'd', 'dash', 'data-entryid', 'data-partnerid', 'duration', 'ext', 'formats', 'hls', 'id', 'info_dict', 'kaltura id', 'kaltura:%s:%s', 'm3u8', 'm3u8_native', 'mp4', 'mpd', 'only_matching', 'params', 'partner id', 'playlist_id', 'serienavn', 'skip_download', 'sources', 'src', 'timestamp', 'title', 'tv2lorry', 'tvsyd', 'type', 'upload_date', 'uploader_id', 'url', 'value', 'view_count']

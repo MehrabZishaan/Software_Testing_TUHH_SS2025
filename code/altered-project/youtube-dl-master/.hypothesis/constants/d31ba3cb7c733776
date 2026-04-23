@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/ina.py
+# hypothesis_version: 6.131.9
+
+[300, 384, 400, 512, 576, 768, 'I12055569', 'bq', 'channel/item', 'content', 'description', 'ext', 'format_id', 'formats', 'height', 'hq', 'id', 'info_dict', 'md5', 'mp3', 'mp4', 'mq', 'none', 'only_matching', 'player', 'thumbnail', 'thumbnails', 'title', 'url', 'vcodec', 'width']

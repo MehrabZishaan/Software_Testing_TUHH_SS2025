@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\massengeschmacktv.py
+# hypothesis_version: 6.135.16
+
+['<h3>([^<]+)</h3>', 'Audio', 'ext', 'filesize', 'fktv202', 'format_id', 'formats', 'height', 'hls', 'id', 'info_dict', 'm3u8', 'm3u8_native', 'massengeschmack.tv', 'md5', 'media', 'mp4', 'none', 'src', 'tbr', 'thumbnail', 'title', 'type', 'url', 'vcodec', 'width']

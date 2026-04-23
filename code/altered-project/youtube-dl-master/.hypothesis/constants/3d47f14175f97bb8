@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\melonvod.py
+# hypothesis_version: 6.131.9
+
+[203, ', ', '20161212', '50158734', 'ARTISTNAMEWEBLIST', 'Jessica (제시카)', 'MVTITLE', 'VIDEO', 'artist', 'artistList', 'contsId', 'contsType', 'duration', 'encUrl', 'ext', 'formats', 'hls', 'id', 'imgPath', 'info_dict', 'm3u8 download', 'mp4', 'mvId', 'mvInfo', 'mvSvcOpenDt', 'params', 'playTime', 'skip_download', 'staticDomain', 'streamingInfo', 'thumbnail', 'title', 'upload_date', 'url']

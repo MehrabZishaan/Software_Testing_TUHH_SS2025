@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\socks.py
+# hypothesis_version: 6.135.16
+
+[b'\x00', 254, 255, '!B', '!BBB', '!BBBB', '!BBH', '!BBHI', '!H', '!{0}B', 'Connection refused', 'Host unreachable', 'Network unreachable', 'Proxy', 'TTL expired', 'host', 'password', 'port', 'remote_dns', 'type', 'unknown error', 'username', 'utf-8', '{0} bytes missing']

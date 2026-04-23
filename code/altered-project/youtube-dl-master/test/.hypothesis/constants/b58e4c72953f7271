@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\nrl.py
+# hypothesis_version: 6.135.16
+
+['(?s)q-data="({.+?})"', 'Ooyala', 'bestvideo', 'ext', 'format', 'id', 'info_dict', 'mp4', 'ooyala:', 'params', 'player data', 'skip_download', 'title', 'url', 'videoId']

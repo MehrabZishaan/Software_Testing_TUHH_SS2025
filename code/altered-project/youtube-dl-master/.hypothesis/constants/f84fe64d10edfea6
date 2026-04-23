@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/carambatv.py
+# hypothesis_version: 6.131.9
+
+[2678.31, '%sp', '191910501', '475222', '_type', 'add_ie', 'annotations', 'carambatv:%s', 'carambatv:191910501', 'duration', 'end_time', 'ext', 'flv', 'fn', 'format_id', 'formats', 'height', 'id', 'ie_key', 'info_dict', 'md5', 'mp4', 'only_matching', 'qualities', 're:^https?://.*\\.jpg', 'splash', 'thumbnail', 'title', 'url', 'url_transparent', 'video', 'video id', 'video:iframe', 'videomore id', 'videomore:%s']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/tv4.py
+# hypothesis_version: 6.131.9
+
+['.f4m', '.ism/Manifest', '.m3u8', '.mpd', '20131125', '20150130', '2491650', '3054113', 'SE', '\\.ism/.*?\\.m3u8', 'broadcast_date_time', 'browser', 'dash', 'description', 'device', 'drm', 'duration', 'episode', 'episodeNumber', 'episodeTitle', 'episode_number', 'ext', 'formats', 'hds', 'hls', 'hls,dash', 'id', 'image', 'info_dict', 'isLive', 'is_geo_restricted', 'is_live', 'm3u8_native', 'manifestUrl', 'md5', 'metadata', 'mp4', 'mss', 'only_matching', 'playbackItem', 'protocol', 'seasonNumber', 'season_number', 'series', 'seriesTitle', 'service', 'thumbnail', 'timestamp', 'title', 'tv4', 'upload_date', 'url', 'widevine']

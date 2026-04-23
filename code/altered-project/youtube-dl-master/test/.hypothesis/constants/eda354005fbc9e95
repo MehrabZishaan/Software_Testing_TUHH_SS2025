@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\phoenix.py
+# hypothesis_version: 6.135.16
+
+[1691, 3509, 1613902500, '20201219', '20210221', 'Phoenix', '^([0-9]+)x([0-9]+)$', 'absaetze', 'ak', 'assetid', 'basename', 'content', 'contentType', 'corona nachgehakt', 'description', 'duration', 'editorialDate', 'episode', 'ext', 'hMQtqFYjomk', 'height', 'id', 'info_dict', 'layouts', 'leadParagraph', 'length', 'md5', 'mp4', 'nielsen', 'only_matching', 'params', 'phoenix', 'phoenix.de', 'player2', 'profile', 'program', 'ptmd', 'series', 'skip_download', 'subtitel', 'teaserImageRef', 'thumbnails', 'timestamp', 'titel', 'title', 'tracking', 'true', 'tvService', 'typ', 'upload_date', 'uploader', 'uploader_id', 'url', 'video-youtube', 'web', 'width']

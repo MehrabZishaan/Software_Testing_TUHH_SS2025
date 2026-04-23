@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\amp.py
+# hypothesis_version: 6.131.9
+
+['%s said: %s', '@attributes', 'bitrate', 'channel', 'content', 'dc-date', 'description', 'duration', 'en', 'error', 'ext', 'f4m', 'fileSize', 'filesize', 'format_id', 'formats', 'guid', 'hds', 'height', 'hls', 'href', 'http:', 'id', 'item', 'label', 'lang', 'm3u8', 'media-%s', 'media-category', 'media-group', 'mp4', 'pubDate', 'subTitle', 'subtitles', 'tbr', 'thumbnail', 'thumbnails', 'timestamp', 'title', 'type', 'url', 'width']

@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\porncom.py
+# hypothesis_version: 6.135.16
+
+[551, '%sp', '2603339', '<a[^>]+>([^<]+)</a>', '^(\\d+)[pP]', 'age_limit', 'categories', 'config', 'display_id', 'duration', 'ext', 'filesize_approx', 'format_id', 'formats', 'height', 'id', 'info_dict', 'length', 'md5', 'mp4', 'only_matching', 'poster', 'streams', 'tags', 'thumbCDN', 'thumbnail', 'title', 'url', 'view count', 'view_count', '{}']

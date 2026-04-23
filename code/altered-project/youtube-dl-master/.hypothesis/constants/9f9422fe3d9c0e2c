@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\giga.py
+# hypothesis_version: 6.131.9
+
+[578, 1414749706, '%s-%s', '/', '20141031', '2622086', 'Robin Schweiger', 'datetime="([^"]+)"', 'description', 'display_id', 'duration', 'ext', 'format_id', 'formats', 'hd720', 'id', 'info_dict', 'md5', 'mp4', 'normal', 'only_matching', 'quality', 'src', 'thumbnail', 'timestamp', 'title', 'type', 'upload date', 'upload_date', 'uploader', 'url', 'video id', 'view count', 'view_count']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/lemonde.py
+# hypothesis_version: 6.131.9
+
+[309, 325, 1453194778, 1477044540, '20160119', '20161021', '3pmkp', 'Digiteka', 'Generic', 'digiteka url', 'duration', 'ext', 'id', 'info_dict', 'lqm3kl', 'md5', 'mp4', 'only_matching', 'params', 're:^https?://.*\\.jpg', 'skip_download', 'thumbnail', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'uzsxms']

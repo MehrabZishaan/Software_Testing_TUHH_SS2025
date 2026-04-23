@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\airmozilla.py
+# hypothesis_version: 6.135.16
+
+[3780, 1422487800, '20150128', '6x4q2w', 'Location: (.*)', 'Main', 'Privacy', 'SFO Commons', 'categories', 'config', 'description', 'display_id', 'duration', 'ext', 'id', 'info_dict', 'location', 'md5', 'metadata', 'mp4', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'view count', 'view_count']

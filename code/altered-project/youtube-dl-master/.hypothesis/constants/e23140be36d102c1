@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/msn.py
+# hypothesis_version: 6.131.9
+
+['%s said: %s', '.ism', '/manifest', '1001', '3100', 'AOL', 'Aol', 'BBPrMqa', 'BBPxU6d', 'BBpc7Nl', 'Dailymotion', 'Health', 'NBCSports', 'NBCSportsVPlayer', 'YouTube', 'Youtube', '_(\\d+)\\.mp4', 'aol-video:', 'creator', 'culture', 'dash', 'description', 'display_id', 'duration', 'durationSecs', 'en', 'error', 'ext', 'files', 'format=m3u8-aapl', 'format=mpd-time-csf', 'formatCode', 'format_id', 'formats', 'headlineImage', 'height', 'hls', 'http', 'id', 'info_dict', 'md5', 'mp4', 'mss', 'only_matching', 'playerName', 'playlist_mincount', 'preference', 'providerId', 'sourceFriendly', 'subtitles', 'thumbnail', 'title', 'ttml', 'uploader', 'uploader_id', 'url', 'uuid', 'vbr', 'videoFiles', 'vidible id', 'width']

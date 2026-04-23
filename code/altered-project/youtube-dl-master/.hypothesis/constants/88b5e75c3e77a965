@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\bostonglobe.py
+# hypothesis_version: 6.131.9
+
+[1486877593, '(?i)(<video[^>]+>)', '20170212', '20170217', '245991542', '404', '5320421710001', 'BrightcoveNew', 'Generic', 'TheLateLateShow', 'ZW1QCnlA6Qc', 'data-account', 'data-embed', 'data-player', 'description', 'expected_warnings', 'ext', 'id', 'info_dict', 'md5', 'mp4', 'timestamp', 'title', 'upload_date', 'uploader', 'uploader_id', 'url']

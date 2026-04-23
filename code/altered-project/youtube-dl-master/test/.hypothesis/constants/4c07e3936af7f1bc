@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\teletask.py
+# hypothesis_version: 6.135.16
+
+['%s-%s', '20141218', '26168', '26168-slides', '26168-speaker', 'Duplicate Detection', 'date', 'ext', 'id', 'info_dict', 'md5', 'mp4', 'playlist', 'title', 'upload_date', 'url']

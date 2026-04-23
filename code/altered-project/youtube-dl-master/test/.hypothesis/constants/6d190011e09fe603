@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\stanfordoc.py
+# hypothesis_version: 6.135.16
+
+['./title', './videoFile', '.xml', '/videos/', '<h1>([^<]+)</h1>', 'Intro Environment', '_', '_type', 'course', 'description', 'entries', 'ext', 'id', 'info_dict', 'md5', 'mp4', 'playlist', 'stanfordoc', 'title', 'upload_date', 'uploader', 'url', 'video']

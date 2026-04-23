@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/malltv.py
+# hypothesis_version: 6.131.9
+
+[216, 1538870400, '.m3u8', '/([\\da-z]+)/index\\b', '20181007', 'AvarageRate', 'Comment', 'Count', 'Description', 'Dislike', 'Duration', 'DurationSeconds', 'EntityCounts', 'EntityRating', 'Language', 'Like', 'StrCount', 'Subtitles', 'ThumbnailUrl', 'Title', 'Url', 'VideoSource', 'View', 'average_rating', 'comment_count', 'cz', 'description', 'dislike_count', 'display_id', 'duration', 'ext', 'formats', 'id', 'info_dict', 'like_count', 'm3u8_native', 'md5', 'mp4', 'only_matching', 's', 'subtitles', 't0zzt0', 'thumbnail', 'timestamp', 'title', 'upload_date', 'url', 'video id', 'video object', 'view_count']

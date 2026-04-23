@@ -1,0 +1,13 @@
+{
+  "test/test_utils_prepend_ext.py::test_add_ext": true,
+  "test/test_utils_prepend_ext.py::test_no_double": true,
+  "test/test_utils_prepend_ext.py::test_dot_ext": true,
+  "test/test_utils_prepend_ext.py::test_type_str": true,
+  "test/test_utils_prepend_ext.py::test_does_not_duplicate_extension": true,
+  "test/test_utils_prepend_ext.py::test_dot_or_no_dot_ext_equivalence": true,
+  "test/test_utils_prepend_extension.py::test_filename_no_ext_ext_with_dot_ends_with_dot": true,
+  "test/test_utils_prepend_extension.py::test_filename_has_other_ext_ext_no_dot": true,
+  "test/test_utils_prepend_extension.py::test_filename_contains_dot_ext_no_dot": true,
+  "test/test_utils_prepend_extension.py::test_ext_is_empty": true,
+  "test/test_utils_prepend_extension.py::test_empty_filename_valid_ext_with_dot": true
+}

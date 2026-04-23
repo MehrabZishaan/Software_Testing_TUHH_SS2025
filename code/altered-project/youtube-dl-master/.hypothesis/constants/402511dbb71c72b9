@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\downloader\common.py
+# hypothesis_version: 6.131.9
+
+[0.0, 0.001, 1.0, 2.0, 100.0, 1024.0, 100, 10241, 4194304, '\r\x1b[K', ' in %(_elapsed_str)s', '%.0f', '%.2f', '%02d:%02d', '%02d:%02d:%02d', '%10s', '%3.1f%%', '%6s', '%s/s', '-', '---.-%', '---b/s', '--:--', '--:--:--', '.part', '.ytdl', '100%%', 'Unknown %', 'Unknown ETA', 'Unknown speed', '[download] ', '_elapsed_str', '_eta_str', '_percent_str', '_speed_str', '_total_bytes_str', 'bkmgtpezy', 'continuedl', 'downloaded_bytes', 'downloading', 'elapsed', 'eta', 'filename', 'finished', 'inf', 'max_sleep_interval', 'nooverwrites', 'nopart', 'noprogress', 'nt', 'ratelimit', 'sleep_interval', 'speed', 'status', 'total_bytes', 'total_bytes_estimate', 'verbose', 'write', 'youtube-dl ']

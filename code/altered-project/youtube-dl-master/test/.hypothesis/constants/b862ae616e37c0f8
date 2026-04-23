@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\turbo.py
+# hypothesis_version: 6.135.16
+
+[3715, './channel/item', './durate', './title', './visuel_clip', '3g', '454443', 'description', 'duration', 'ext', 'format_id', 'formats', 'hq', 'id', 'info_dict', 'md5', 'mp4', 'quality', 'sd', 'thumbnail', 'title', 'url']

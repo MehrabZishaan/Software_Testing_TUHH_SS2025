@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\cloudy.py
+# hypothesis_version: 6.135.16
+
+['([\\d,.]+) views<', '20130913', '<h\\d[^>]*>([^<]+)<', 'af511e2527aac', 'autoplay', 'cloudy.ec', 'ext', 'id', 'info_dict', 'md5', 'mp4', 'only_matching', 'playerPage', 'title', 'upload date', 'upload_date', 'url', 'view count', 'view_count']

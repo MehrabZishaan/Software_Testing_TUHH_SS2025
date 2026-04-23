@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\dfb.py
+# hypothesis_version: 6.131.9
+
+['&area=&format=iphone', '&hdcore=3.2.0', '.f4m', '11633', '20150714', '?', 'auth', 'display_id', 'ext', 'formats', 'hdnea=', 'hds', 'hls', 'id', 'info_dict', 'm3u8_native', 'md5', 'mp4', 'thumbnail', 'time_date', 'title', 'token', 'tv.dfb.de', 'upload_date', 'url', 'video']

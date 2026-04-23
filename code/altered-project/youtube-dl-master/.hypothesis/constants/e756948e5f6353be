@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/tbs.py
+# hypothesis_version: 6.131.9
+
+[1508175329, '(\\d+)x(\\d+)', '1', '20171016', 'Monster', 'authRequired', 'auth_required', 'created', 'description', 'descriptionNoTags', 'drupal setting', 'duration', 'episode', 'episode_number', 'ext', 'height', 'id', 'images', 'info_dict', 'mediaID', 'mp4', 'ngtv_token_url', 'only_matching', 'params', 'season', 'season_number', 'site_name', 'skip_download', 'thumbnails', 'timestamp', 'title', 'turner_playlist', 'type', 'upload_date', 'url', 'video', 'width']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/openload.py
+# hypothesis_version: 6.131.9
+
+[10000, '"', '%s', '%s: %s', '([0-9.]+)', '--ssl-protocol=any', '-v', '/', 'HttpOnly', 'User-Agent', '\\', '\\"', '\\\\', 'cookies', 'discard', 'domain', 'expire_time', 'expires', 'expiry', 'html', 'httpOnly', 'httponly', 'jscode', 'name', 'path', 'phantomjs', 'port', 'rb', 'rest', 'saveAndExit();', 'script', 'secure', 'timeout', 'ua', 'url', 'utf-8', 'value', 'wb']

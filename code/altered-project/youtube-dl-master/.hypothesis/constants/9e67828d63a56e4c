@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\ninegag.py
+# hypothesis_version: 6.131.9
+
+[1573237208, '-', '-webp', '20191108', '9gag', 'Animated', 'Awesome', 'Count', 'Url', 'Weimaraner', 'acodec', 'ae5Ag7B', 'age_limit', 'categories', 'comment_count', 'comments', 'creationTs', 'data', 'dislike_count', 'downVote', 'duration', 'ext', 'format_id', 'formats', 'h265', 'hasAudio', 'height', 'id', 'image', 'images', 'info_dict', 'jpg', 'key', 'like_count', 'mp4', 'name', 'none', 'nsfw', 'only_matching', 'png', 'post', 'postSection', 'tags', 'thumbnails', 'timestamp', 'title', 'type', 'upVote', 'upload_date', 'url', 'vcodec', 'vp8', 'vp9', 'webm', 'webpUrl', 'width']

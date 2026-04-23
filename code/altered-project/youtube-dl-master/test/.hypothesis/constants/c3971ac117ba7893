@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\xiami.py
+# hypothesis_version: 6.135.16
+
+[200, 265, 683, '%s - %s', '%s/%s%s', '/type/%s', '0', '1', '156527391', '1775256504', '1775610518', '1775953850', '2', '2100300444', '2132', '3', ';', 'Georestricted', 'HONNE', 'HONNE - Woman', 'Referer', 'Woman', '^', 'album', 'album_name', 'album_pic', 'artist', 'artist_name', 'creator', 'data', 'duration', 'ext', 'http', 'id', 'info_dict', 'length', 'location', 'lrc', 'lyric', 'lyric_url', 'md5', 'mp3', 'name', 'only_matching', 'origin', 'params', 'pic', 'playlist_count', 'playlist_mincount', 'singers', 'skip', 'skip_download', 'songName', 'song_id', 'subName', 'subtitles', 'thumbnail', 'title', 'track', 'trackList', 'track_number', 'url', 'xiami:album', 'xiami:artist', 'xiami:collection', 'xiami:song', 'Ад', 'До Скону', 'Чума Пожирает Землю', '悟空', '戴荃', '戴荃 - 悟空', '虾米音乐', '虾米音乐 - 专辑', '虾米音乐 - 歌手', '虾米音乐 - 精选集']

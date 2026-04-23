@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\mgtv.py
+# hypothesis_version: 6.135.16
+
+[b'did=%s|pno=1030|ver=0.3.0301|clit=%d', 401, 7461, 40005, '3116640', 'Referer', '_(\\d+)_mp4/', 'atc', 'code', 'data', 'desc', 'description', 'duration', 'ext', 'filebitrate', 'format_id', 'format_note', 'formats', 'http_headers', 'id', 'info', 'info_dict', 'm3u8_native', 'mp4', 'msg', 'name', 'only_matching', 'pm2', 'protocol', 'stream', 'stream_domain', 'tbr', 'thumb', 'thumbnail', 'title', 'tk2', 'url', 'video_id', '我是歌手 第四季', '我是歌手第四季双年巅峰会', '芒果TV']

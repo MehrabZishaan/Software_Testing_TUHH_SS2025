@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\raywenderlich.py
+# hypothesis_version: 6.135.16
+
+[133, 1513906277, '%s/%s', '/videos/(\\d+)/', '20171222', '248377018', '3530-testing-in-ios', '>Subscribe to unlock', 'Introduction', 'Ray Wenderlich', 'Referer', 'Testing in iOS', 'X-CSRF-Token', 'X-Requested-With', 'XMLHttpRequest', '_type', 'add_ie', 'clips', 'contents', 'course_id', 'created_at', 'csrf token', 'csrf-token', 'data', 'data collection', 'description', 'duration', 'expected_warnings', 'ext', 'groups', 'id', 'identifier', 'info_dict', 'meta_description', 'mp4', 'name', 'noplaylist', 'only_matching', 'ordinal', 'params', 'playlist_count', 'provider_id', 'skip_download', 'thumbnail', 'timestamp', 'title', 'twitter:image', 'twitter:title', 'upload_date', 'uploader', 'uploader_id', 'url', 'url_transparent', 'user3304672', 'video', 'video id', 'vimeo id', '{}']

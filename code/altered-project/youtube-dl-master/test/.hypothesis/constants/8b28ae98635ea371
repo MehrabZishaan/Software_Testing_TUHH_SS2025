@@ -1,0 +1,4 @@
+# file: C:\Users\user\Desktop\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\bleacherreport.py
+# hypothesis_version: 6.135.16
+
+[3992341, 6466954, 1434380212, 1437679032, 1446839961, '20150615', '20150723', '20151011', '2496438', '2586817', 'Ooyala', 'Sean Fay', 'Team Stream Now ', 'Youtube', '_type', 'add_ie', 'article', 'author', 'authorId', 'comment_count', 'commentsCount', 'createdAt', 'description', 'expected_warnings', 'ext', 'height', 'hitCount', 'https://vine.co/v/%s', 'id', 'info_dict', 'md5', 'mp4', 'name', 'ooyala.com', 'ooyala:%s', 'primaryPhoto', 'thumbnails', 'timestamp', 'title', 'type', 'upload_date', 'uploader', 'uploader_id', 'url', 'url_transparent', 'video', 'view_count', 'vine.co', 'webm', 'width', 'youtube.com']

@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/gdcvault.py
+# hypothesis_version: 6.131.9
+
+[1554401811, 1554764629, '%s/xml/%s', '0_h1fg8j3p', '0_zagynv0a', '1015301', '201311826596_AWNY', '20190404', '20190408', '840376_BQRC', 'Content-Type', 'Could not login.', 'DigitallySpeaking', 'GDC Vault - ', 'It looks like ', 'Kaltura', 'Logging in', 'Logging out', 'Requires login', 'Tech Toolbox', '_type', 'api/login.php', 'display_id', 'email', 'ext', 'flv', 'format', 'gdcvault', 'id', 'ie_key', 'info_dict', 'logout', 'md5', 'mp4', 'mp4-408', 'only_matching', 'params', 'password', 'root_url', 'skip', 'skip_download', 'source_url', 'timestamp', 'title', 'upload_date', 'uploader_id', 'url', 'url_transparent', 'xml filename', 'xml root']

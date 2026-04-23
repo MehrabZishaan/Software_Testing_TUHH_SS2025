@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/ora.py
+# hypothesis_version: 6.131.9
+
+['"id"\\s*:\\s*(\\d+)', '%s', '((,[a-z]+\\d+)+,?)', ',', '.csmil/master.m3u8', '/', '50178', 'Youtube', 'basic400', 'basic600', 'class', 'current video', 'description', 'display_id', 'ext', 'format_id', 'formats', 'hd1080', 'hd720', 'hls', 'id', 'info_dict', 'm3u8 url', 'm3u8_native', 'md5', 'mobile400', 'mp4', 'only_matching', 'preference', 'qualities', 'sd1200', 'sd1500', 'sd900', 'thumbnail', 'title', 'url', 'video id', 'video_txt_decription', 'youtube id']

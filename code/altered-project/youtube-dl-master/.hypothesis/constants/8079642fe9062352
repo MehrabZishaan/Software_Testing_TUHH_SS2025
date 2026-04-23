@@ -1,0 +1,4 @@
+# file: C:\Users\mdrow\Desktop\TUHH\Second Semester\Software Testing\group-06\code\altered-project\youtube-dl-master\youtube_dl\extractor\chirbit.py
+# hypothesis_version: 6.131.9
+
+[306, '//chirb.it/', 'Gerryaudio', 'ScarletBeauty', 'be2abG', 'chirbit', 'chirbit:profile', 'data fd', 'description', 'duration', 'ext', 'http://chirb.it/%s', 'id', 'info_dict', 'mp3', 'only_matching', 'params', 'playlist_mincount', 'skip_download', 'title', 'uploader', 'url', 'utf-8']

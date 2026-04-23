@@ -1,0 +1,4 @@
+# file: /Users/shohanrahman/Documents/TUHH/group-06/code/altered-project/youtube-dl-master/youtube_dl/extractor/rds.py
+# hypothesis_version: 6.131.9
+
+[773.039, 1606129030, '20201123', '2083309', '9c9media:rds_web:%s', 'NineCNineMedia', 'RDS.ca', '_type', 'age_limit', 'description', 'display_id', 'duration', 'ext', 'flv', 'id', 'ie_key', 'info_dict', 'item', 'only_matching', 'thumbnail', 'timestamp', 'title', 'upload date', 'upload_date', 'url', 'urlImageBig', 'url_transparent']
